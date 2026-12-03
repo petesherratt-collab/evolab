@@ -1,0 +1,2957 @@
+{
+  "acquisition_status_counts": {
+    "explicit_finish": 18,
+    "purchased": 38
+  },
+  "analyzer_sha256": "15deb8692163f0d9cab74e6c43eff311b9db613d953b33642957b829196339d3",
+  "automatic_promotion": false,
+  "ceiling_usd": "5",
+  "conditions": {
+    "acquisition_collective": {
+      "cost_usd": "0.3032955",
+      "mean_brier": 0.6426593688246129,
+      "mean_evidence_spent": 15,
+      "mean_expected_brier_given_reference_packet": 0.7507765379615577,
+      "mean_squared_distance_from_acquired_oracle": 0.2461173101922117,
+      "oracle_mismatches_above_1e_minus_12": 3,
+      "requests": 38,
+      "tasks": 9,
+      "tied_lead": 0,
+      "total_tokens": 90153,
+      "unique_correct": 5
+    },
+    "acquisition_single": {
+      "cost_usd": "0.2907660",
+      "mean_brier": 0.468746325346352,
+      "mean_evidence_spent": 16.11111111111111,
+      "mean_expected_brier_given_reference_packet": 0.6146706778481362,
+      "mean_squared_distance_from_acquired_oracle": 0.11001145007879014,
+      "oracle_mismatches_above_1e_minus_12": 2,
+      "requests": 36,
+      "tasks": 9,
+      "tied_lead": 0,
+      "total_tokens": 85299,
+      "unique_correct": 6
+    },
+    "communicating_collective": {
+      "cost_usd": "0.3500274",
+      "mean_brier": 0.468746325346352,
+      "mean_evidence_spent": 0,
+      "mean_expected_brier_given_reference_packet": 0.504659227769346,
+      "mean_squared_distance_from_acquired_oracle": 6.419766481290786e-35,
+      "oracle_mismatches_above_1e_minus_12": 0,
+      "requests": 45,
+      "tasks": 9,
+      "tied_lead": 0,
+      "total_tokens": 113805,
+      "unique_correct": 6
+    },
+    "independent_synthesizer": {
+      "cost_usd": "0.2575596",
+      "mean_brier": 0.512823460332578,
+      "mean_evidence_spent": 0,
+      "mean_expected_brier_given_reference_packet": 0.5211881533891807,
+      "mean_squared_distance_from_acquired_oracle": 0.016528925619834708,
+      "oracle_mismatches_above_1e_minus_12": 1,
+      "requests": 45,
+      "tasks": 9,
+      "tied_lead": 1,
+      "total_tokens": 104256,
+      "unique_correct": 5
+    },
+    "independent_vote": {
+      "cost_usd": "0.2513304",
+      "mean_brier": 0.4766664355391895,
+      "mean_evidence_spent": 0,
+      "mean_expected_brier_given_reference_packet": 0.5056922856205857,
+      "mean_squared_distance_from_acquired_oracle": 0.0010330578512396703,
+      "oracle_mismatches_above_1e_minus_12": 1,
+      "requests": 36,
+      "tasks": 9,
+      "tied_lead": 0,
+      "total_tokens": 78159,
+      "unique_correct": 6
+    },
+    "single_agent": {
+      "cost_usd": "0.3731450",
+      "mean_brier": 0.468746325346352,
+      "mean_evidence_spent": 0,
+      "mean_expected_brier_given_reference_packet": 0.504659227769346,
+      "mean_squared_distance_from_acquired_oracle": 6.419766481290786e-35,
+      "oracle_mismatches_above_1e_minus_12": 0,
+      "requests": 45,
+      "tasks": 9,
+      "tied_lead": 0,
+      "total_tokens": 112109,
+      "unique_correct": 6
+    }
+  },
+  "confirmatory_interval": null,
+  "confirmed_cost_usd": "1.8261239",
+  "contrasts": {
+    "acquisition": {
+      "losses": 1,
+      "mean_difference": -0.17391304347826086,
+      "paired_differences_task_order": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.565217391304348,
+        0.0,
+        0.0
+      ],
+      "positive_favors": "acquisition_collective",
+      "ties": 8,
+      "wins": 0
+    },
+    "collective_vs_single": {
+      "losses": 0,
+      "mean_difference": 0.0,
+      "paired_differences_task_order": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "positive_favors": "communicating_collective",
+      "ties": 9,
+      "wins": 0
+    },
+    "primary": {
+      "losses": 0,
+      "mean_difference": 0.0440771349862259,
+      "paired_differences_task_order": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.39669421487603307,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "positive_favors": "communicating_collective",
+      "ties": 8,
+      "wins": 1
+    }
+  },
+  "date": "2026-12-03",
+  "evaluation_seeds": null,
+  "ledger": "collective_runs/development-v16-pilot-20261202.jsonl",
+  "ledger_sha256": "fae7985c1aad2f81c4440b296a2146c5ca8d505fef4de628896f65db02c9a477",
+  "ledger_verification": {
+    "head": "ae16f46ecb57f20928b43c99eba20d02df812a54caba3282ca5f93fbf36d37b3",
+    "records": 919,
+    "valid": true
+  },
+  "limitations": [
+    "One development task per class/band; no within-cell variance estimate.",
+    "Observed differences are concentrated in individual tasks; no confirmatory inference.",
+    "Equal token ceilings do not imply equal realized token use or dollar cost.",
+    "Oracle diagnostics are secondary and do not replace realized Brier as primary.",
+    "Precision scenarios are approximations, not sample-size approval or coverage guarantees."
+  ],
+  "model": "openai/gpt-6.1-sol",
+  "permission_sha256": "d879835cd42370eba21d802b46a8b60e28852bbc6078dfd6a5c4c2bc03db1c03",
+  "precision": {
+    "overall_pilot_paired_sd": 0.1322314049586777,
+    "scenarios": [
+      {
+        "approximate_half_width": 0.035783882874343136,
+        "approximate_power": 0.7819079987319799,
+        "automatic_sample_size_approval": false,
+        "balanced_n_to_review": 36,
+        "n": 30,
+        "normal_approximation_n_for_power": 32,
+        "normal_approximation_n_for_precision": 16,
+        "paired_sd": 0.1
+      },
+      {
+        "approximate_half_width": 0.07156776574868627,
+        "approximate_power": 0.27781030356752967,
+        "automatic_sample_size_approval": false,
+        "balanced_n_to_review": 126,
+        "n": 30,
+        "normal_approximation_n_for_power": 126,
+        "normal_approximation_n_for_precision": 62,
+        "paired_sd": 0.2
+      },
+      {
+        "approximate_half_width": 0.1073516486230294,
+        "approximate_power": 0.14956236414516266,
+        "automatic_sample_size_approval": false,
+        "balanced_n_to_review": 288,
+        "n": 30,
+        "normal_approximation_n_for_power": 283,
+        "normal_approximation_n_for_precision": 139,
+        "paired_sd": 0.3
+      },
+      {
+        "approximate_half_width": 0.17891941437171566,
+        "approximate_power": 0.08501566405983702,
+        "automatic_sample_size_approval": false,
+        "balanced_n_to_review": 792,
+        "n": 30,
+        "normal_approximation_n_for_power": 785,
+        "normal_approximation_n_for_precision": 385,
+        "paired_sd": 0.5
+      },
+      {
+        "approximate_half_width": 0.04731753107351158,
+        "approximate_power": 0.544263973420473,
+        "automatic_sample_size_approval": false,
+        "balanced_n_to_review": 63,
+        "n": 30,
+        "normal_approximation_n_for_power": 55,
+        "normal_approximation_n_for_precision": 27,
+        "paired_sd": 0.1322314049586777
+      },
+      {
+        "approximate_half_width": 0.07097629661026737,
+        "approximate_power": 0.2816292261491398,
+        "automatic_sample_size_approval": false,
+        "balanced_n_to_review": 126,
+        "n": 30,
+        "normal_approximation_n_for_power": 124,
+        "normal_approximation_n_for_precision": 61,
+        "paired_sd": 0.19834710743801653
+      }
+    ],
+    "synthetic_coverage_power_review_complete": false,
+    "within_cell_variance_estimable": false
+  },
+  "record_kinds": {
+    "causal_v16_acquisition_decision": 56,
+    "causal_v16_acquisition_stopped": 18,
+    "causal_v16_completion": 245,
+    "causal_v16_condition_complete": 54,
+    "causal_v16_condition_started": 54,
+    "pilot_complete": 1,
+    "pilot_started": 1,
+    "request_reserved": 245,
+    "request_settled": 245
+  },
+  "requests": 245,
+  "rescored_conditions": 54,
+  "schema": "causal-v16-pilot-descriptive-results-v1",
+  "status": "completed_development_only",
+  "tasks": [
+    {
+      "conditions": {
+        "acquisition_collective": {
+          "api_requests": 3,
+          "diagnosis": "sensor_bias",
+          "evidence_ids": [
+            "E04",
+            "E06",
+            "E16"
+          ],
+          "evidence_spent": 3,
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.8260869565217391
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.043478260869565216,
+              "circulation_loss": 0.043478260869565216,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.8260869565217391
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "sensor_bias"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 548.0,
+            "cost": 0.0192055,
+            "prompt_tokens": 5492.0,
+            "total_tokens": 6040.0
+          }
+        },
+        "acquisition_single": {
+          "api_requests": 3,
+          "diagnosis": "sensor_bias",
+          "evidence_ids": [
+            "E04",
+            "E06",
+            "E16"
+          ],
+          "evidence_spent": 3,
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.8260869565217391
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.043478260869565216,
+              "circulation_loss": 0.043478260869565216,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.8260869565217391
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "sensor_bias"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 652.0,
+            "cost": 0.0203905,
+            "prompt_tokens": 5550.0,
+            "total_tokens": 6202.0
+          }
+        },
+        "communicating_collective": {
+          "api_requests": 5,
+          "diagnosis": "sensor_bias",
+          "evidence_ids": [
+            "E04",
+            "E06",
+            "E16"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.8260869565217391
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.043478260869565216,
+              "circulation_loss": 0.043478260869565216,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.8260869565217391
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "sensor_bias"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 965.0,
+            "cost": 0.0309218,
+            "prompt_tokens": 10065.0,
+            "total_tokens": 11030.0
+          }
+        },
+        "independent_synthesizer": {
+          "api_requests": 5,
+          "diagnosis": "sensor_bias",
+          "evidence_ids": [
+            "E04",
+            "E06",
+            "E16"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.8260869565217391
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.043478260869565216,
+              "circulation_loss": 0.043478260869565216,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.8260869565217391
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "sensor_bias"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1354.0,
+            "cost": 0.0201506,
+            "prompt_tokens": 8845.0,
+            "total_tokens": 10199.0
+          }
+        },
+        "independent_vote": {
+          "api_requests": 4,
+          "diagnosis": "sensor_bias",
+          "evidence_ids": [
+            "E04",
+            "E06",
+            "E16"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.8260869565217391
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.043478260869565216,
+              "circulation_loss": 0.043478260869565216,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.8260869565217391
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "sensor_bias"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1057.0,
+            "cost": 0.026734,
+            "prompt_tokens": 6468.0,
+            "total_tokens": 7525.0
+          }
+        },
+        "single_agent": {
+          "api_requests": 5,
+          "diagnosis": "sensor_bias",
+          "evidence_ids": [
+            "E04",
+            "E06",
+            "E16"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.8260869565217391
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.043478260869565216,
+              "circulation_loss": 0.043478260869565216,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.8260869565217391
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "sensor_bias"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1069.0,
+            "cost": 0.03561,
+            "prompt_tokens": 9971.0,
+            "total_tokens": 11040.0
+          }
+        }
+      },
+      "difficulty": "easy",
+      "observation_regime": "sensor_bias",
+      "task_class": "additive",
+      "task_id": "causal-v16-ae0fc175c1659ff937de5a41",
+      "task_index": 0,
+      "true_fault": "sensor_bias"
+    },
+    {
+      "conditions": {
+        "acquisition_collective": {
+          "api_requests": 3,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E12",
+            "E14",
+            "E16"
+          ],
+          "evidence_spent": 9,
+          "probabilities": {
+            "actuator_stiction": 0.0909090909090909,
+            "circulation_loss": 0.6363636363636364,
+            "controller_timing_fault": 0.0909090909090909,
+            "none_of_the_above": 0.0909090909090909,
+            "sensor_bias": 0.0909090909090909
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.1652892561983471,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 0.1652892561983471,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 7.703719777548943e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 669.0,
+            "cost": 0.020705499999999998,
+            "prompt_tokens": 5608.0,
+            "total_tokens": 6277.0
+          }
+        },
+        "acquisition_single": {
+          "api_requests": 3,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E12",
+            "E14",
+            "E16"
+          ],
+          "evidence_spent": 9,
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.6363636363636364,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.1652892561983471,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 0.1652892561983471,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 673.0,
+            "cost": 0.020678,
+            "prompt_tokens": 5581.0,
+            "total_tokens": 6254.0
+          }
+        },
+        "communicating_collective": {
+          "api_requests": 5,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E12",
+            "E14",
+            "E16"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.6363636363636364,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.1652892561983471,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 0.1652892561983471,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1188.0,
+            "cost": 0.033115,
+            "prompt_tokens": 10057.0,
+            "total_tokens": 11245.0
+          }
+        },
+        "independent_synthesizer": {
+          "api_requests": 5,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E12",
+            "E14",
+            "E16"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.6363636363636364,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.1652892561983471,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 0.1652892561983471,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1319.0,
+            "cost": 0.019860000000000003,
+            "prompt_tokens": 8911.0,
+            "total_tokens": 10230.0
+          }
+        },
+        "independent_vote": {
+          "api_requests": 4,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E12",
+            "E14",
+            "E16"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.6363636363636364,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.1652892561983471,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 0.1652892561983471,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1221.0,
+            "cost": 0.028484,
+            "prompt_tokens": 6512.0,
+            "total_tokens": 7733.0
+          }
+        },
+        "single_agent": {
+          "api_requests": 5,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E12",
+            "E14",
+            "E16"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.6363636363636364,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.1652892561983471,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 0.1652892561983471,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1036.0,
+            "cost": 0.035235,
+            "prompt_tokens": 9953.0,
+            "total_tokens": 10989.0
+          }
+        }
+      },
+      "difficulty": "moderate",
+      "observation_regime": "circulation_loss",
+      "task_class": "additive",
+      "task_id": "causal-v16-561791af2e6f6fcf5670ab6b",
+      "task_index": 1,
+      "true_fault": "circulation_loss"
+    },
+    {
+      "conditions": {
+        "acquisition_collective": {
+          "api_requests": 5,
+          "diagnosis": "controller_timing_fault",
+          "evidence_ids": [
+            "E06",
+            "E11",
+            "E14"
+          ],
+          "evidence_spent": 17,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.5555555555555556,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.1358024691358024,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 1.1358024691358024,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "controller_timing_fault"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1466.0,
+            "cost": 0.0421825,
+            "prompt_tokens": 11012.0,
+            "total_tokens": 12478.0
+          }
+        },
+        "acquisition_single": {
+          "api_requests": 4,
+          "diagnosis": "controller_timing_fault",
+          "evidence_ids": [
+            "E02",
+            "E06",
+            "E11",
+            "E14"
+          ],
+          "evidence_spent": 25,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.5555555555555556,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.1358024691358024,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 1.1358024691358024,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "controller_timing_fault"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 970.0,
+            "cost": 0.030849,
+            "prompt_tokens": 8462.0,
+            "total_tokens": 9432.0
+          }
+        },
+        "communicating_collective": {
+          "api_requests": 5,
+          "diagnosis": "controller_timing_fault",
+          "evidence_ids": [
+            "E02",
+            "E06",
+            "E09",
+            "E11",
+            "E14"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.5555555555555556,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.1358024691358024,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 1.1358024691358024,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "controller_timing_fault"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1273.0,
+            "cost": 0.0366992,
+            "prompt_tokens": 11335.0,
+            "total_tokens": 12608.0
+          }
+        },
+        "independent_synthesizer": {
+          "api_requests": 5,
+          "diagnosis": "controller_timing_fault",
+          "evidence_ids": [
+            "E02",
+            "E06",
+            "E09",
+            "E11",
+            "E14"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.5555555555555556,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.1358024691358024,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 1.1358024691358024,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "controller_timing_fault"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1582.0,
+            "cost": 0.04077,
+            "prompt_tokens": 9983.0,
+            "total_tokens": 11565.0
+          }
+        },
+        "independent_vote": {
+          "api_requests": 4,
+          "diagnosis": "controller_timing_fault",
+          "evidence_ids": [
+            "E02",
+            "E06",
+            "E09",
+            "E11",
+            "E14"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.5555555555555556,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.1358024691358024,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 1.1358024691358024,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "controller_timing_fault"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1396.0,
+            "cost": 0.0147116,
+            "prompt_tokens": 7288.0,
+            "total_tokens": 8684.0
+          }
+        },
+        "single_agent": {
+          "api_requests": 5,
+          "diagnosis": "controller_timing_fault",
+          "evidence_ids": [
+            "E02",
+            "E06",
+            "E09",
+            "E11",
+            "E14"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.5555555555555556,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.1358024691358024,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 1.1358024691358024,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "controller_timing_fault"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1144.0,
+            "cost": 0.03908,
+            "prompt_tokens": 11059.0,
+            "total_tokens": 12203.0
+          }
+        }
+      },
+      "difficulty": "hard",
+      "observation_regime": "controller_timing_fault",
+      "task_class": "additive",
+      "task_id": "causal-v16-f6820ca3b97e1e07c92e25b5",
+      "task_index": 2,
+      "true_fault": "actuator_stiction"
+    },
+    {
+      "conditions": {
+        "acquisition_collective": {
+          "api_requests": 4,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E04",
+            "E05",
+            "E14",
+            "E20"
+          ],
+          "evidence_spent": 4,
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.8260869565217391,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.043478260869565216,
+              "circulation_loss": 0.8260869565217391,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.043478260869565216
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 950.0,
+            "cost": 0.029291500000000005,
+            "prompt_tokens": 7919.0,
+            "total_tokens": 8869.0
+          }
+        },
+        "acquisition_single": {
+          "api_requests": 3,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E03",
+            "E04",
+            "E05",
+            "E06",
+            "E14",
+            "E20"
+          ],
+          "evidence_spent": 6,
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.8260869565217391,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.043478260869565216,
+              "circulation_loss": 0.8260869565217391,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.043478260869565216
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 887.0,
+            "cost": 0.023598,
+            "prompt_tokens": 5893.0,
+            "total_tokens": 6780.0
+          }
+        },
+        "communicating_collective": {
+          "api_requests": 5,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E03",
+            "E04",
+            "E05",
+            "E06",
+            "E14",
+            "E20"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.8260869565217391,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.043478260869565216,
+              "circulation_loss": 0.8260869565217391,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.043478260869565216
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1211.0,
+            "cost": 0.0393875,
+            "prompt_tokens": 10914.0,
+            "total_tokens": 12125.0
+          }
+        },
+        "independent_synthesizer": {
+          "api_requests": 5,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E03",
+            "E04",
+            "E05",
+            "E06",
+            "E14",
+            "E20"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.8260869565217391,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.043478260869565216,
+              "circulation_loss": 0.8260869565217391,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.043478260869565216
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1593.0,
+            "cost": 0.0231494,
+            "prompt_tokens": 9557.0,
+            "total_tokens": 11150.0
+          }
+        },
+        "independent_vote": {
+          "api_requests": 4,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E03",
+            "E04",
+            "E05",
+            "E06",
+            "E14",
+            "E20"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.8260869565217391,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.043478260869565216,
+              "circulation_loss": 0.8260869565217391,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.043478260869565216
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1398.0,
+            "cost": 0.027188,
+            "prompt_tokens": 6956.0,
+            "total_tokens": 8354.0
+          }
+        },
+        "single_agent": {
+          "api_requests": 5,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E03",
+            "E04",
+            "E05",
+            "E06",
+            "E14",
+            "E20"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.8260869565217391,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.043478260869565216,
+              "circulation_loss": 0.8260869565217391,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.043478260869565216
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1476.0,
+            "cost": 0.042260000000000006,
+            "prompt_tokens": 11003.0,
+            "total_tokens": 12479.0
+          }
+        }
+      },
+      "difficulty": "easy",
+      "observation_regime": "circulation_loss",
+      "task_class": "relational",
+      "task_id": "causal-v16-15782842e0a43a240a2d64ab",
+      "task_index": 3,
+      "true_fault": "circulation_loss"
+    },
+    {
+      "conditions": {
+        "acquisition_collective": {
+          "api_requests": 5,
+          "diagnosis": "actuator_stiction",
+          "evidence_ids": [
+            "E03",
+            "E06",
+            "E07",
+            "E13",
+            "E14",
+            "E18"
+          ],
+          "evidence_spent": 18,
+          "probabilities": {
+            "actuator_stiction": 0.6363636363636364,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.1652892561983471,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 0.1652892561983471,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.6363636363636364,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "actuator_stiction"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1189.0,
+            "cost": 0.0388275,
+            "prompt_tokens": 10778.0,
+            "total_tokens": 11967.0
+          }
+        },
+        "acquisition_single": {
+          "api_requests": 5,
+          "diagnosis": "actuator_stiction",
+          "evidence_ids": [
+            "E03",
+            "E06",
+            "E07",
+            "E13",
+            "E14",
+            "E18"
+          ],
+          "evidence_spent": 18,
+          "probabilities": {
+            "actuator_stiction": 0.6363636363636364,
+            "circulation_loss": 0.0909090909090909,
+            "controller_timing_fault": 0.0909090909090909,
+            "none_of_the_above": 0.0909090909090909,
+            "sensor_bias": 0.0909090909090909
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.1652892561983471,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 0.1652892561983471,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.6363636363636364,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "actuator_stiction"
+            ],
+            "squared_distance_from_acquired_oracle": 7.703719777548943e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1336.0,
+            "cost": 0.040377500000000004,
+            "prompt_tokens": 10810.0,
+            "total_tokens": 12146.0
+          }
+        },
+        "communicating_collective": {
+          "api_requests": 5,
+          "diagnosis": "actuator_stiction",
+          "evidence_ids": [
+            "E03",
+            "E06",
+            "E07",
+            "E13",
+            "E14",
+            "E18"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.6363636363636364,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.1652892561983471,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 0.1652892561983471,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.6363636363636364,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "actuator_stiction"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1550.0,
+            "cost": 0.038710800000000004,
+            "prompt_tokens": 10951.0,
+            "total_tokens": 12501.0
+          }
+        },
+        "independent_synthesizer": {
+          "api_requests": 5,
+          "diagnosis": "actuator_stiction",
+          "evidence_ids": [
+            "E03",
+            "E06",
+            "E07",
+            "E13",
+            "E14",
+            "E18"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.36363636363636365,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.36363636363636365,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.5619834710743802,
+            "expected_brier_given_reference_packet": 0.7107438016528926,
+            "integrity_adjusted_loss": 0.5619834710743802,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.6363636363636364,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "actuator_stiction",
+              "none_of_the_above"
+            ],
+            "squared_distance_from_acquired_oracle": 0.14876033057851237,
+            "tied_lead": true,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1873.0,
+            "cost": 0.0260665,
+            "prompt_tokens": 9600.0,
+            "total_tokens": 11473.0
+          }
+        },
+        "independent_vote": {
+          "api_requests": 4,
+          "diagnosis": "actuator_stiction",
+          "evidence_ids": [
+            "E03",
+            "E06",
+            "E07",
+            "E13",
+            "E14",
+            "E18"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.5681818181818181,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.1590909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.23657024793388437,
+            "expected_brier_given_reference_packet": 0.5712809917355371,
+            "integrity_adjusted_loss": 0.23657024793388437,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.6363636363636364,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "actuator_stiction"
+            ],
+            "squared_distance_from_acquired_oracle": 0.009297520661157032,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1461.0,
+            "cost": 0.031984,
+            "prompt_tokens": 6952.0,
+            "total_tokens": 8413.0
+          }
+        },
+        "single_agent": {
+          "api_requests": 5,
+          "diagnosis": "actuator_stiction",
+          "evidence_ids": [
+            "E03",
+            "E06",
+            "E07",
+            "E13",
+            "E14",
+            "E18"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.6363636363636364,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.1652892561983471,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 0.1652892561983471,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.6363636363636364,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "actuator_stiction"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1265.0,
+            "cost": 0.0394775,
+            "prompt_tokens": 10734.0,
+            "total_tokens": 11999.0
+          }
+        }
+      },
+      "difficulty": "moderate",
+      "observation_regime": "actuator_stiction",
+      "task_class": "relational",
+      "task_id": "causal-v16-8369e4275da14ec4c3073364",
+      "task_index": 4,
+      "true_fault": "actuator_stiction"
+    },
+    {
+      "conditions": {
+        "acquisition_collective": {
+          "api_requests": 6,
+          "diagnosis": "controller_timing_fault",
+          "evidence_ids": [
+            "E01",
+            "E03",
+            "E04",
+            "E05",
+            "E15",
+            "E17",
+            "E18"
+          ],
+          "evidence_spent": 49,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.5555555555555556,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.24691358024691357,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 0.24691358024691357,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "controller_timing_fault"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1838.0,
+            "cost": 0.053631000000000005,
+            "prompt_tokens": 14104.0,
+            "total_tokens": 15942.0
+          }
+        },
+        "acquisition_single": {
+          "api_requests": 6,
+          "diagnosis": "controller_timing_fault",
+          "evidence_ids": [
+            "E01",
+            "E03",
+            "E04",
+            "E05",
+            "E15",
+            "E17",
+            "E18"
+          ],
+          "evidence_spent": 49,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.5555555555555556,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.24691358024691357,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 0.24691358024691357,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "controller_timing_fault"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1779.0,
+            "cost": 0.053176,
+            "prompt_tokens": 14158.0,
+            "total_tokens": 15937.0
+          }
+        },
+        "communicating_collective": {
+          "api_requests": 5,
+          "diagnosis": "controller_timing_fault",
+          "evidence_ids": [
+            "E01",
+            "E03",
+            "E04",
+            "E05",
+            "E15",
+            "E16",
+            "E17",
+            "E18"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.5555555555555556,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.24691358024691357,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 0.24691358024691357,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "controller_timing_fault"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1440.0,
+            "cost": 0.0396904,
+            "prompt_tokens": 11923.0,
+            "total_tokens": 13363.0
+          }
+        },
+        "independent_synthesizer": {
+          "api_requests": 5,
+          "diagnosis": "controller_timing_fault",
+          "evidence_ids": [
+            "E01",
+            "E03",
+            "E04",
+            "E05",
+            "E15",
+            "E16",
+            "E17",
+            "E18"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.5555555555555556,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.24691358024691357,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 0.24691358024691357,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "controller_timing_fault"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1806.0,
+            "cost": 0.025986600000000002,
+            "prompt_tokens": 10389.0,
+            "total_tokens": 12195.0
+          }
+        },
+        "independent_vote": {
+          "api_requests": 4,
+          "diagnosis": "controller_timing_fault",
+          "evidence_ids": [
+            "E01",
+            "E03",
+            "E04",
+            "E05",
+            "E15",
+            "E16",
+            "E17",
+            "E18"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.5555555555555556,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.24691358024691357,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 0.24691358024691357,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "controller_timing_fault"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1504.0,
+            "cost": 0.033853999999999995,
+            "prompt_tokens": 7528.0,
+            "total_tokens": 9032.0
+          }
+        },
+        "single_agent": {
+          "api_requests": 5,
+          "diagnosis": "controller_timing_fault",
+          "evidence_ids": [
+            "E01",
+            "E03",
+            "E04",
+            "E05",
+            "E15",
+            "E16",
+            "E17",
+            "E18"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.5555555555555556,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.24691358024691357,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 0.24691358024691357,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "controller_timing_fault"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1459.0,
+            "cost": 0.044312500000000005,
+            "prompt_tokens": 11892.0,
+            "total_tokens": 13351.0
+          }
+        }
+      },
+      "difficulty": "hard",
+      "observation_regime": "controller_timing_fault",
+      "task_class": "relational",
+      "task_id": "causal-v16-52bffb5e09ab1ab31efab0ee",
+      "task_index": 5,
+      "true_fault": "controller_timing_fault"
+    },
+    {
+      "conditions": {
+        "acquisition_collective": {
+          "api_requests": 3,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E05",
+            "E06",
+            "E12",
+            "E15"
+          ],
+          "evidence_spent": 4,
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.8260869565217391,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.6030245746691871,
+            "expected_brier_given_reference_packet": 1.5349716446124764,
+            "integrity_adjusted_loss": 1.6030245746691871,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.043478260869565216,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.043478260869565216
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 1.224952741020794,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1011.0,
+            "cost": 0.0244655,
+            "prompt_tokens": 5744.0,
+            "total_tokens": 6755.0
+          }
+        },
+        "acquisition_single": {
+          "api_requests": 3,
+          "diagnosis": "actuator_stiction",
+          "evidence_ids": [
+            "E05",
+            "E06",
+            "E12",
+            "E15"
+          ],
+          "evidence_spent": 4,
+          "probabilities": {
+            "actuator_stiction": 0.8260869565217391,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.043478260869565216,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.043478260869565216
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "actuator_stiction"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1147.0,
+            "cost": 0.025923,
+            "prompt_tokens": 5783.0,
+            "total_tokens": 6930.0
+          }
+        },
+        "communicating_collective": {
+          "api_requests": 5,
+          "diagnosis": "actuator_stiction",
+          "evidence_ids": [
+            "E03",
+            "E05",
+            "E06",
+            "E07",
+            "E08",
+            "E10",
+            "E12",
+            "E15",
+            "E16",
+            "E17",
+            "E18"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.8260869565217391,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.043478260869565216,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.043478260869565216
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "actuator_stiction"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1537.0,
+            "cost": 0.039980299999999996,
+            "prompt_tokens": 11674.0,
+            "total_tokens": 13211.0
+          }
+        },
+        "independent_synthesizer": {
+          "api_requests": 5,
+          "diagnosis": "actuator_stiction",
+          "evidence_ids": [
+            "E03",
+            "E05",
+            "E06",
+            "E07",
+            "E08",
+            "E10",
+            "E12",
+            "E15",
+            "E16",
+            "E17",
+            "E18"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.8260869565217391,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.043478260869565216,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.043478260869565216
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "actuator_stiction"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1986.0,
+            "cost": 0.0457,
+            "prompt_tokens": 10339.0,
+            "total_tokens": 12325.0
+          }
+        },
+        "independent_vote": {
+          "api_requests": 4,
+          "diagnosis": "actuator_stiction",
+          "evidence_ids": [
+            "E03",
+            "E05",
+            "E06",
+            "E07",
+            "E08",
+            "E10",
+            "E12",
+            "E15",
+            "E16",
+            "E17",
+            "E18"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.8260869565217391,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.043478260869565216,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.043478260869565216
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "actuator_stiction"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1755.0,
+            "cost": 0.0183336,
+            "prompt_tokens": 7608.0,
+            "total_tokens": 9363.0
+          }
+        },
+        "single_agent": {
+          "api_requests": 5,
+          "diagnosis": "actuator_stiction",
+          "evidence_ids": [
+            "E03",
+            "E05",
+            "E06",
+            "E07",
+            "E08",
+            "E10",
+            "E12",
+            "E15",
+            "E16",
+            "E17",
+            "E18"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.8260869565217391,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "score": {
+            "accurate": true,
+            "brier_loss": 0.03780718336483932,
+            "expected_brier_given_reference_packet": 0.3100189035916825,
+            "integrity_adjusted_loss": 0.03780718336483932,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.043478260869565216,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.043478260869565216
+            },
+            "oracle_uncertainty_given_acquired": 0.3100189035916825,
+            "probability_leaders": [
+              "actuator_stiction"
+            ],
+            "squared_distance_from_acquired_oracle": 1.925929944387236e-34,
+            "tied_lead": false,
+            "unique_correct_leader": true,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1671.0,
+            "cost": 0.045632500000000006,
+            "prompt_tokens": 11572.0,
+            "total_tokens": 13243.0
+          }
+        }
+      },
+      "difficulty": "easy",
+      "observation_regime": "actuator_stiction",
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-ae3b6f398f1e537b76fda88a",
+      "task_index": 6,
+      "true_fault": "actuator_stiction"
+    },
+    {
+      "conditions": {
+        "acquisition_collective": {
+          "api_requests": 4,
+          "diagnosis": "sensor_bias",
+          "evidence_ids": [
+            "E01",
+            "E02",
+            "E11",
+            "E12",
+            "E20"
+          ],
+          "evidence_spent": 13,
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.6363636363636364
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.2561983471074378,
+            "expected_brier_given_reference_packet": 1.15702479338843,
+            "integrity_adjusted_loss": 1.2561983471074378,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "sensor_bias"
+            ],
+            "squared_distance_from_acquired_oracle": 0.5950413223140495,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 978.0,
+            "cost": 0.029844,
+            "prompt_tokens": 8028.0,
+            "total_tokens": 9006.0
+          }
+        },
+        "acquisition_single": {
+          "api_requests": 4,
+          "diagnosis": "sensor_bias",
+          "evidence_ids": [
+            "E01",
+            "E02",
+            "E11",
+            "E12",
+            "E20"
+          ],
+          "evidence_spent": 13,
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.6363636363636364
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.2561983471074378,
+            "expected_brier_given_reference_packet": 1.15702479338843,
+            "integrity_adjusted_loss": 1.2561983471074378,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "sensor_bias"
+            ],
+            "squared_distance_from_acquired_oracle": 0.5950413223140495,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1090.0,
+            "cost": 0.0309665,
+            "prompt_tokens": 8029.0,
+            "total_tokens": 9119.0
+          }
+        },
+        "communicating_collective": {
+          "api_requests": 5,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E01",
+            "E02",
+            "E03",
+            "E06",
+            "E08",
+            "E09",
+            "E11",
+            "E12",
+            "E17",
+            "E19",
+            "E20"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.6363636363636364,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.2561983471074378,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 1.2561983471074378,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1753.0,
+            "cost": 0.04665999999999999,
+            "prompt_tokens": 11655.0,
+            "total_tokens": 13408.0
+          }
+        },
+        "independent_synthesizer": {
+          "api_requests": 5,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E01",
+            "E02",
+            "E03",
+            "E06",
+            "E08",
+            "E09",
+            "E11",
+            "E12",
+            "E17",
+            "E19",
+            "E20"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.6363636363636364,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.2561983471074378,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 1.2561983471074378,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 2121.0,
+            "cost": 0.0288961,
+            "prompt_tokens": 10312.0,
+            "total_tokens": 12433.0
+          }
+        },
+        "independent_vote": {
+          "api_requests": 4,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E01",
+            "E02",
+            "E03",
+            "E06",
+            "E08",
+            "E09",
+            "E11",
+            "E12",
+            "E17",
+            "E19",
+            "E20"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.6363636363636364,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.2561983471074378,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 1.2561983471074378,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1767.0,
+            "cost": 0.0320172,
+            "prompt_tokens": 7548.0,
+            "total_tokens": 9315.0
+          }
+        },
+        "single_agent": {
+          "api_requests": 5,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E01",
+            "E02",
+            "E03",
+            "E06",
+            "E08",
+            "E09",
+            "E11",
+            "E12",
+            "E17",
+            "E19",
+            "E20"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.6363636363636364,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.2561983471074378,
+            "expected_brier_given_reference_packet": 0.5619834710743803,
+            "integrity_adjusted_loss": 1.2561983471074378,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "oracle_uncertainty_given_acquired": 0.5619834710743802,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1764.0,
+            "cost": 0.04634,
+            "prompt_tokens": 11483.0,
+            "total_tokens": 13247.0
+          }
+        }
+      },
+      "difficulty": "moderate",
+      "observation_regime": "circulation_loss",
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-b8309f81043276aafbf3434a",
+      "task_index": 7,
+      "true_fault": "none_of_the_above"
+    },
+    {
+      "conditions": {
+        "acquisition_collective": {
+          "api_requests": 5,
+          "diagnosis": "none_of_the_above",
+          "evidence_ids": [
+            "E01",
+            "E04",
+            "E12",
+            "E16",
+            "E17"
+          ],
+          "evidence_spent": 18,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.1111111111111111,
+            "none_of_the_above": 0.5555555555555556,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.1358024691358024,
+            "expected_brier_given_reference_packet": 1.0370370370370372,
+            "integrity_adjusted_loss": 1.1358024691358024,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "none_of_the_above"
+            ],
+            "squared_distance_from_acquired_oracle": 0.39506172839506176,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1747.0,
+            "cost": 0.0451425,
+            "prompt_tokens": 11072.0,
+            "total_tokens": 12819.0
+          }
+        },
+        "acquisition_single": {
+          "api_requests": 5,
+          "diagnosis": "none_of_the_above",
+          "evidence_ids": [
+            "E01",
+            "E04",
+            "E12",
+            "E16",
+            "E17"
+          ],
+          "evidence_spent": 18,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.1111111111111111,
+            "controller_timing_fault": 0.1111111111111111,
+            "none_of_the_above": 0.5555555555555556,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.1358024691358024,
+            "expected_brier_given_reference_packet": 1.0370370370370372,
+            "integrity_adjusted_loss": 1.1358024691358024,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "none_of_the_above"
+            ],
+            "squared_distance_from_acquired_oracle": 0.39506172839506176,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1809.0,
+            "cost": 0.0448075,
+            "prompt_tokens": 10690.0,
+            "total_tokens": 12499.0
+          }
+        },
+        "communicating_collective": {
+          "api_requests": 5,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E06",
+            "E09",
+            "E12",
+            "E13",
+            "E15",
+            "E16",
+            "E17",
+            "E18",
+            "E20"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.5555555555555556,
+            "controller_timing_fault": 0.1111111111111111,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.1358024691358024,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 1.1358024691358024,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1843.0,
+            "cost": 0.0448624,
+            "prompt_tokens": 12471.0,
+            "total_tokens": 14314.0
+          }
+        },
+        "independent_synthesizer": {
+          "api_requests": 5,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E06",
+            "E09",
+            "E12",
+            "E13",
+            "E15",
+            "E16",
+            "E17",
+            "E18",
+            "E20"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.5555555555555556,
+            "controller_timing_fault": 0.1111111111111111,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.1358024691358024,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 1.1358024691358024,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1899.0,
+            "cost": 0.0269804,
+            "prompt_tokens": 10787.0,
+            "total_tokens": 12686.0
+          }
+        },
+        "independent_vote": {
+          "api_requests": 4,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E06",
+            "E09",
+            "E12",
+            "E13",
+            "E15",
+            "E16",
+            "E17",
+            "E18",
+            "E20"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.5555555555555556,
+            "controller_timing_fault": 0.1111111111111111,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.1358024691358024,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 1.1358024691358024,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1824.0,
+            "cost": 0.038024,
+            "prompt_tokens": 7916.0,
+            "total_tokens": 9740.0
+          }
+        },
+        "single_agent": {
+          "api_requests": 5,
+          "diagnosis": "circulation_loss",
+          "evidence_ids": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E06",
+            "E09",
+            "E12",
+            "E13",
+            "E15",
+            "E16",
+            "E17",
+            "E18",
+            "E20"
+          ],
+          "evidence_spent": 0,
+          "probabilities": {
+            "actuator_stiction": 0.1111111111111111,
+            "circulation_loss": 0.5555555555555556,
+            "controller_timing_fault": 0.1111111111111111,
+            "none_of_the_above": 0.1111111111111111,
+            "sensor_bias": 0.1111111111111111
+          },
+          "score": {
+            "accurate": false,
+            "brier_loss": 1.1358024691358024,
+            "expected_brier_given_reference_packet": 0.6419753086419753,
+            "integrity_adjusted_loss": 1.1358024691358024,
+            "malformed": false,
+            "oracle_given_acquired": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "oracle_uncertainty_given_acquired": 0.6419753086419753,
+            "probability_leaders": [
+              "circulation_loss"
+            ],
+            "squared_distance_from_acquired_oracle": 0.0,
+            "tied_lead": false,
+            "unique_correct_leader": false,
+            "unsupported_citations": []
+          },
+          "usage": {
+            "completion_tokens": 1508.0,
+            "cost": 0.0451975,
+            "prompt_tokens": 12050.0,
+            "total_tokens": 13558.0
+          }
+        }
+      },
+      "difficulty": "hard",
+      "observation_regime": "circulation_loss",
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-3fc6ee08f1a9547c2c0e76d2",
+      "task_index": 8,
+      "true_fault": "actuator_stiction"
+    }
+  ],
+  "unresolved_reservations": 0,
+  "verified_condition_count": 54
+}
