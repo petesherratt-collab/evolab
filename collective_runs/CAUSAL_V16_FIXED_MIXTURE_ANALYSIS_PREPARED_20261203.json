@@ -1,0 +1,135 @@
+{
+  "payload": {
+    "anytime_valid": false,
+    "artifact_sha256": {
+      "CAUSAL_V16_EVALUATION_ANALYSIS_PREPARED_20261119.json": "579eaaf18df0abdd049d3ab4176fb2224fe4a4281b4b608f1c9d13ef934735ca",
+      "CAUSAL_V16_FIXED_MIXTURE_EXACT_CHECK_20261203.json": "1bf4092159e350e0fec29ce7b0da778f036ec41e60a021cb042f35e61bc96f85",
+      "CAUSAL_V16_FIXED_MIXTURE_VALIDATION_20261203.json": "a067056db51c0958212d628a7f3a376d86bde853f156f4f98a295ec0f95f5a23",
+      "CAUSAL_V16_FIXED_MIXTURE_VALIDATION_PLAN_20261203.json": "aff3df7d74ec2cdd3e70ba66e99bc09a87456293c8cb5ac2f2154cf62e27fa17",
+      "CAUSAL_V16_PILOT_RESULTS_20261203.json": "114b66bdf93f7f63f2997aa5370d9bcb627fd104c0acc46f90ccb6b979bfcb50",
+      "CAUSAL_V16_ROBUST_ANALYSIS_VALIDATION_20261203.json": "47c453cc9436fe30e18308584a2d4a0e9dcad0db4385a233378be52e072b8327",
+      "CAUSAL_V16_ROBUST_ANALYSIS_VALIDATION_PLAN_20261203.json": "9928c0ca9f9b52734556b142ac190ee8b9ae9a02f079e46b1be836cf2107598a"
+    },
+    "authorized_spend_usd": 0,
+    "automatic_promotion": false,
+    "cell_order": [
+      [
+        "additive",
+        "easy"
+      ],
+      [
+        "additive",
+        "moderate"
+      ],
+      [
+        "additive",
+        "hard"
+      ],
+      [
+        "relational",
+        "easy"
+      ],
+      [
+        "relational",
+        "moderate"
+      ],
+      [
+        "relational",
+        "hard"
+      ],
+      [
+        "coordination_trap",
+        "easy"
+      ],
+      [
+        "coordination_trap",
+        "moderate"
+      ],
+      [
+        "coordination_trap",
+        "hard"
+      ]
+    ],
+    "cell_weights": [
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111
+    ],
+    "confidence": 0.95,
+    "date": "2026-12-03",
+    "evaluation_seed_generation_allowed": false,
+    "evaluation_seeds": null,
+    "exact_binomial_checks_passed": 48,
+    "execution_authorized": false,
+    "final_allocation": null,
+    "final_sample_size": null,
+    "future_release_requirements": [
+      "signed task-identity and completeness validation",
+      "fixed sample size and allocation",
+      "model/provider/settings",
+      "analysis environment",
+      "explicit dollar ceiling"
+    ],
+    "historical_manifests_superseded_in_place": false,
+    "mixture_fractions": [
+      0.01,
+      0.03,
+      0.1,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      0.95
+    ],
+    "mixture_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "new_simulated_studies": 3536000,
+    "original_analysis_prepared_sha256": "579eaaf18df0abdd049d3ab4176fb2224fe4a4281b4b608f1c9d13ef934735ca",
+    "practical_effect": 0.05,
+    "precision_max_endpoint_distance": 0.05,
+    "primary_contrast": "independent_synthesizer Brier minus communicating_collective Brier",
+    "primary_method": "equal-cell-fixed-mixture-evalue-v1",
+    "public_key_sha256": "feaff55bcad52df45db44af2efef2f424712fad1a1877d798f195a85027a345d",
+    "recommended_next_stage": "Separately bounded balanced 36-task exploratory study; no powered-confirmation claim or execution authority here.",
+    "requires_complete_fixed_sample": true,
+    "requires_independent_tasks": true,
+    "schema": "causal-v16-fixed-mixture-analysis-prepared-v1",
+    "score_difference_support": [
+      -2,
+      2
+    ],
+    "source_sha256": {
+      "CAUSAL_1_6_FIXED_MIXTURE_ANALYSIS.md": "3d9175dfaec3261f1305fc175f4130e94f1e8b5f67914059ed38462afa0f7ece",
+      "CAUSAL_1_6_ROBUST_ANALYSIS_AMENDMENT.md": "064139995ed141cfb1610fcba3ee2e493d61a691ab6b778de7034cb1abbc94f3",
+      "collective_lab/betting_exact_check_v16.py": "526547e3a915e4f43d3e3a05a288f59e99165a753a9278dc898eab0f0727045b",
+      "collective_lab/betting_precision_review_v16.py": "ef3cc7e2008ef7d06ea54535b3307a790cf31178be25254e6c7f048dde627a73",
+      "collective_lab/betting_precision_v16.py": "0013abd0f68f0a909af33ed8257244770dc281a32dcef066b7dba30f2e93f5ac",
+      "collective_lab/precision_review_v16.py": "7955b6cc784a852c971dd384603896a9ba446ab48c594aa915f744a91db47b83",
+      "collective_lab/precision_v16.py": "36fd060c4a701dd2d5f3d58cb81df364137b52855e06b6fe86636b61a4c1be8d",
+      "collective_lab/robust_precision_review_v16.py": "28f040e058d234daa152c1615f280488dbed6bd80f83a0a4d0bfe81fbd2fff83",
+      "collective_lab/robust_precision_v16.py": "24657d78afe80338fc046354f8319dc70b8c803da6d7f81ad8f90a5655fd93bd",
+      "collective_runs/CAUSAL_V16_REVISED_ANALYSIS_REPORT_20261203.md": "8a2933c17bb13e03e05599d53c42e681caada470511436ce790117ad7fe7a879",
+      "requirements-precision-review-v16.txt": "1aea18d879100de847cbb016cbe96ea73adc88d252ab504fc8c27e0074d403ad",
+      "tests/test_betting_precision_v16.py": "6927e896c44a2b0d45f5088e7944d09cd62b4fe97452a3c94b989f0029761d8a",
+      "tests/test_robust_precision_v16.py": "b901eea1111b4dce80984c71539e0e0d319e0fd0dc85932b00e668bc2369ad81"
+    },
+    "status": "prepared_analysis_only_not_campaign_release",
+    "target_power": 0.8,
+    "unit_tests_passed": 26
+  },
+  "payload_sha256": "9093c2b6226b21a29a1869274d7cab1f79ac6c1dab35553caf3f041829ee985d"
+}

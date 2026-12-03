@@ -1,0 +1,395 @@
+{
+  "checks": 48,
+  "evaluation_seeds": null,
+  "limitation": "Exact floating-point binomial summation for no-jitter two-point laws only; not the continuous-noise simulation scenarios.",
+  "passed": true,
+  "provider_requests": 0,
+  "rows": [
+    {
+      "false_positive_probability": 0.0,
+      "jump": -1.8,
+      "log_expected_evalue": -1.8596235662471372e-15,
+      "n": 126,
+      "probability": 0.001,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0,
+      "jump": -1.8,
+      "log_expected_evalue": -2.958744360626042e-14,
+      "n": 288,
+      "probability": 0.001,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0,
+      "jump": -1.8,
+      "log_expected_evalue": -6.661338147750939e-15,
+      "n": 504,
+      "probability": 0.001,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0,
+      "jump": -1.8,
+      "log_expected_evalue": -5.688782778179302e-13,
+      "n": 792,
+      "probability": 0.001,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0,
+      "jump": -1.8,
+      "log_expected_evalue": 2.2160051571518125e-13,
+      "n": 1260,
+      "probability": 0.001,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0,
+      "jump": -1.8,
+      "log_expected_evalue": -7.240874566605271e-13,
+      "n": 1800,
+      "probability": 0.001,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 1.482081948343714e-14,
+      "jump": 1.8,
+      "log_expected_evalue": -4.191091917959966e-15,
+      "n": 126,
+      "probability": 0.001,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 2.5762013399950746e-11,
+      "jump": 1.8,
+      "log_expected_evalue": -5.6343818499726694e-14,
+      "n": 288,
+      "probability": 0.001,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 3.4498049357692647e-09,
+      "jump": 1.8,
+      "log_expected_evalue": -2.7977620220553945e-14,
+      "n": 504,
+      "probability": 0.001,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 1.2438708540685895e-08,
+      "jump": 1.8,
+      "log_expected_evalue": -9.072742557236779e-13,
+      "n": 792,
+      "probability": 0.001,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 9.739732149474213e-08,
+      "jump": 1.8,
+      "log_expected_evalue": 3.113065361048939e-13,
+      "n": 1260,
+      "probability": 0.001,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 3.0578185852693588e-06,
+      "jump": 1.8,
+      "log_expected_evalue": -9.050538096744276e-13,
+      "n": 1800,
+      "probability": 0.001,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0,
+      "jump": -1.8,
+      "log_expected_evalue": -2.731148640577885e-14,
+      "n": 126,
+      "probability": 0.01,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0,
+      "jump": -1.8,
+      "log_expected_evalue": -8.570921750106208e-14,
+      "n": 288,
+      "probability": 0.01,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0,
+      "jump": -1.8,
+      "log_expected_evalue": -5.639932965095795e-14,
+      "n": 504,
+      "probability": 0.01,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.00034919990851860444,
+      "jump": -1.8,
+      "log_expected_evalue": -8.886225089099753e-13,
+      "n": 792,
+      "probability": 0.01,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0013844015072456046,
+      "jump": -1.8,
+      "log_expected_evalue": 2.1760371282653068e-14,
+      "n": 1260,
+      "probability": 0.01,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0010008425359430426,
+      "jump": -1.8,
+      "log_expected_evalue": -1.580957587066223e-13,
+      "n": 1800,
+      "probability": 0.01,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 6.711845224521153e-07,
+      "jump": 1.8,
+      "log_expected_evalue": -4.75175454539567e-14,
+      "n": 126,
+      "probability": 0.01,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 8.962873145941225e-06,
+      "jump": 1.8,
+      "log_expected_evalue": -5.084821452783217e-14,
+      "n": 288,
+      "probability": 0.01,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 6.740728357144097e-05,
+      "jump": 1.8,
+      "log_expected_evalue": -5.839773109528323e-14,
+      "n": 504,
+      "probability": 0.01,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0005365156153341575,
+      "jump": 1.8,
+      "log_expected_evalue": -8.08242361927114e-13,
+      "n": 792,
+      "probability": 0.01,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0005807729572125636,
+      "jump": 1.8,
+      "log_expected_evalue": -6.084022174945858e-14,
+      "n": 1260,
+      "probability": 0.01,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0009011254191818044,
+      "jump": 1.8,
+      "log_expected_evalue": -2.842170943040401e-14,
+      "n": 1800,
+      "probability": 0.01,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.00156017841942957,
+      "jump": -1.8,
+      "log_expected_evalue": -4.4853010194856324e-14,
+      "n": 126,
+      "probability": 0.05,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0010980745709811429,
+      "jump": -1.8,
+      "log_expected_evalue": -3.197442310920451e-14,
+      "n": 288,
+      "probability": 0.05,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.001012807858840288,
+      "jump": -1.8,
+      "log_expected_evalue": -1.5143442055887135e-13,
+      "n": 504,
+      "probability": 0.05,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0007045686764921432,
+      "jump": -1.8,
+      "log_expected_evalue": -9.490186414495838e-13,
+      "n": 792,
+      "probability": 0.05,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0006159688937319501,
+      "jump": -1.8,
+      "log_expected_evalue": -3.8191672047105385e-14,
+      "n": 1260,
+      "probability": 0.05,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0005890584217338262,
+      "jump": -1.8,
+      "log_expected_evalue": -1.7319479184152442e-14,
+      "n": 1800,
+      "probability": 0.05,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.00019072119124631678,
+      "jump": 1.8,
+      "log_expected_evalue": -4.04121180963557e-14,
+      "n": 126,
+      "probability": 0.05,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0006845200606972633,
+      "jump": 1.8,
+      "log_expected_evalue": -3.552713678800501e-14,
+      "n": 288,
+      "probability": 0.05,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0010069765494552434,
+      "jump": 1.8,
+      "log_expected_evalue": -1.1812772982011666e-13,
+      "n": 504,
+      "probability": 0.05,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.001133926600989129,
+      "jump": 1.8,
+      "log_expected_evalue": -8.779643678735738e-13,
+      "n": 792,
+      "probability": 0.05,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0008644260027378068,
+      "jump": 1.8,
+      "log_expected_evalue": 7.993605777301127e-14,
+      "n": 1260,
+      "probability": 0.05,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0005627512285310146,
+      "jump": 1.8,
+      "log_expected_evalue": -8.881784197001252e-16,
+      "n": 1800,
+      "probability": 0.05,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.00045263873153931914,
+      "jump": -4,
+      "log_expected_evalue": -4.75175454539567e-14,
+      "n": 126,
+      "probability": 0.5,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.00037735473494254345,
+      "jump": -4,
+      "log_expected_evalue": -1.4210854715202004e-14,
+      "n": 288,
+      "probability": 0.5,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0004093069837047421,
+      "jump": -4,
+      "log_expected_evalue": -1.412203687323199e-13,
+      "n": 504,
+      "probability": 0.5,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0003632351523749104,
+      "jump": -4,
+      "log_expected_evalue": -8.588685318500211e-13,
+      "n": 792,
+      "probability": 0.5,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0003972229067969481,
+      "jump": -4,
+      "log_expected_evalue": 6.128431095930864e-14,
+      "n": 1260,
+      "probability": 0.5,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0002635499100077117,
+      "jump": -4,
+      "log_expected_evalue": -1.021405182655144e-13,
+      "n": 1800,
+      "probability": 0.5,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0004526387315393191,
+      "jump": 4,
+      "log_expected_evalue": -4.6629367034256575e-14,
+      "n": 126,
+      "probability": 0.5,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0003773547349425434,
+      "jump": 4,
+      "log_expected_evalue": -1.509903313490213e-14,
+      "n": 288,
+      "probability": 0.5,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.00040930698370474354,
+      "jump": 4,
+      "log_expected_evalue": -1.4033219031261979e-13,
+      "n": 504,
+      "probability": 0.5,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.00036323515237490973,
+      "jump": 4,
+      "log_expected_evalue": -8.570921750106208e-13,
+      "n": 792,
+      "probability": 0.5,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.0003972229067969473,
+      "jump": 4,
+      "log_expected_evalue": 6.394884621840902e-14,
+      "n": 1260,
+      "probability": 0.5,
+      "true_mean": 0.0
+    },
+    {
+      "false_positive_probability": 0.00026354991000771016,
+      "jump": 4,
+      "log_expected_evalue": -1.0302869668521453e-13,
+      "n": 1800,
+      "probability": 0.5,
+      "true_mean": 0.0
+    }
+  ],
+  "schema": "v16-fixed-mixture-exact-binomial-check-v1",
+  "source_sha256": "526547e3a915e4f43d3e3a05a288f59e99165a753a9278dc898eab0f0727045b"
+}
