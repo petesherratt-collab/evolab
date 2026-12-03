@@ -1,0 +1,4 @@
+# Offline simulation environment used for the 3 December 2026 review.
+# Python 3.12.3; independent of the frozen model-execution environment.
+numpy==1.26.4
+scipy==1.11.4

@@ -1,0 +1,1659 @@
+{
+  "batch_size": 500,
+  "cell_order": [
+    [
+      "additive",
+      "easy"
+    ],
+    [
+      "additive",
+      "moderate"
+    ],
+    [
+      "additive",
+      "hard"
+    ],
+    [
+      "relational",
+      "easy"
+    ],
+    [
+      "relational",
+      "moderate"
+    ],
+    [
+      "relational",
+      "hard"
+    ],
+    [
+      "coordination_trap",
+      "easy"
+    ],
+    [
+      "coordination_trap",
+      "moderate"
+    ],
+    [
+      "coordination_trap",
+      "hard"
+    ]
+  ],
+  "environment": {
+    "numpy": "1.26.4",
+    "python": "3.12.3",
+    "scipy": "1.11.4"
+  },
+  "evaluation_seed_generation_allowed": false,
+  "interpretation": "Synthetic paired score differences, not sampled experimental tasks; fixed scenario grid, no automatic sample-size selection.",
+  "pilot_results_sha256": "114b66bdf93f7f63f2997aa5370d9bcb627fd104c0acc46f90ccb6b979bfcb50",
+  "replicates_per_scenario_allocation": 20000,
+  "replication_policy": "Independent seeded stream for each scenario/allocation; no favorable-result reruns.",
+  "sample_sizes": [
+    30,
+    36,
+    63,
+    126,
+    288,
+    792
+  ],
+  "scenarios": [
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1
+        }
+      ],
+      "name": "uniform_sd_010_null"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.2
+        }
+      ],
+      "name": "uniform_sd_020_null"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.3
+        }
+      ],
+      "name": "uniform_sd_030_null"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.5
+        }
+      ],
+      "name": "uniform_sd_050_null"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.1322314049586777
+        }
+      ],
+      "name": "uniform_sd_pilot_null"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.19834710743801653
+        }
+      ],
+      "name": "uniform_sd_pilot_x15_null"
+    },
+    {
+      "cells": [
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        }
+      ],
+      "name": "rare_1pct_downside_null"
+    },
+    {
+      "cells": [
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        }
+      ],
+      "name": "rare_1pct_upside_null"
+    },
+    {
+      "cells": [
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        }
+      ],
+      "name": "rare_5pct_downside_null"
+    },
+    {
+      "cells": [
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.0,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        }
+      ],
+      "name": "rare_5pct_upside_null"
+    },
+    {
+      "cells": [
+        {
+          "kind": "discrete",
+          "mean": 0.0,
+          "probabilities": [
+            0.05555555555555555,
+            0.8888888888888888,
+            0.05555555555555555
+          ],
+          "values": [
+            -0.45,
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.0,
+          "probabilities": [
+            0.05555555555555555,
+            0.8888888888888888,
+            0.05555555555555555
+          ],
+          "values": [
+            -0.45,
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.0,
+          "probabilities": [
+            0.05555555555555555,
+            0.8888888888888888,
+            0.05555555555555555
+          ],
+          "values": [
+            -0.45,
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.0,
+          "probabilities": [
+            0.05555555555555555,
+            0.8888888888888888,
+            0.05555555555555555
+          ],
+          "values": [
+            -0.45,
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.0,
+          "probabilities": [
+            0.05555555555555555,
+            0.8888888888888888,
+            0.05555555555555555
+          ],
+          "values": [
+            -0.45,
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.0,
+          "probabilities": [
+            0.05555555555555555,
+            0.8888888888888888,
+            0.05555555555555555
+          ],
+          "values": [
+            -0.45,
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.0,
+          "probabilities": [
+            0.05555555555555555,
+            0.8888888888888888,
+            0.05555555555555555
+          ],
+          "values": [
+            -0.45,
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.0,
+          "probabilities": [
+            0.05555555555555555,
+            0.8888888888888888,
+            0.05555555555555555
+          ],
+          "values": [
+            -0.45,
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.0,
+          "probabilities": [
+            0.05555555555555555,
+            0.8888888888888888,
+            0.05555555555555555
+          ],
+          "values": [
+            -0.45,
+            0,
+            0.45
+          ]
+        }
+      ],
+      "name": "sparse_ties_null"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.32,
+          "sd": 0.05
+        },
+        {
+          "kind": "uniform",
+          "mean": -0.04,
+          "sd": 0.15
+        },
+        {
+          "kind": "uniform",
+          "mean": -0.04,
+          "sd": 0.35
+        },
+        {
+          "kind": "uniform",
+          "mean": -0.04,
+          "sd": 0.05
+        },
+        {
+          "kind": "uniform",
+          "mean": -0.04,
+          "sd": 0.15
+        },
+        {
+          "kind": "uniform",
+          "mean": -0.04,
+          "sd": 0.35
+        },
+        {
+          "kind": "uniform",
+          "mean": -0.04,
+          "sd": 0.05
+        },
+        {
+          "kind": "uniform",
+          "mean": -0.04,
+          "sd": 0.15
+        },
+        {
+          "kind": "uniform",
+          "mean": -0.04,
+          "sd": 0.35
+        }
+      ],
+      "name": "uneven_cells_null"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.45
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        }
+      ],
+      "name": "one_variable_cell_null"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1
+        }
+      ],
+      "name": "uniform_sd_010_effect_005"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.2
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.2
+        }
+      ],
+      "name": "uniform_sd_020_effect_005"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.3
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.3
+        }
+      ],
+      "name": "uniform_sd_030_effect_005"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.5
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.5
+        }
+      ],
+      "name": "uniform_sd_050_effect_005"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1322314049586777
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.1322314049586777
+        }
+      ],
+      "name": "uniform_sd_pilot_effect_005"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.19834710743801653
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.05,
+          "sd": 0.19834710743801653
+        }
+      ],
+      "name": "uniform_sd_pilot_x15_effect_005"
+    },
+    {
+      "cells": [
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        }
+      ],
+      "name": "rare_1pct_downside_effect_005"
+    },
+    {
+      "cells": [
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.01
+        }
+      ],
+      "name": "rare_1pct_upside_effect_005"
+    },
+    {
+      "cells": [
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": -1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        }
+      ],
+      "name": "rare_5pct_downside_effect_005"
+    },
+    {
+      "cells": [
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        },
+        {
+          "jump": 1.8,
+          "kind": "rare",
+          "mean": 0.05,
+          "noise_halfwidth": 0.005,
+          "probability": 0.05
+        }
+      ],
+      "name": "rare_5pct_upside_effect_005"
+    },
+    {
+      "cells": [
+        {
+          "kind": "discrete",
+          "mean": 0.05,
+          "probabilities": [
+            0.8888888888888888,
+            0.1111111111111111
+          ],
+          "values": [
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.05,
+          "probabilities": [
+            0.8888888888888888,
+            0.1111111111111111
+          ],
+          "values": [
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.05,
+          "probabilities": [
+            0.8888888888888888,
+            0.1111111111111111
+          ],
+          "values": [
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.05,
+          "probabilities": [
+            0.8888888888888888,
+            0.1111111111111111
+          ],
+          "values": [
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.05,
+          "probabilities": [
+            0.8888888888888888,
+            0.1111111111111111
+          ],
+          "values": [
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.05,
+          "probabilities": [
+            0.8888888888888888,
+            0.1111111111111111
+          ],
+          "values": [
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.05,
+          "probabilities": [
+            0.8888888888888888,
+            0.1111111111111111
+          ],
+          "values": [
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.05,
+          "probabilities": [
+            0.8888888888888888,
+            0.1111111111111111
+          ],
+          "values": [
+            0,
+            0.45
+          ]
+        },
+        {
+          "kind": "discrete",
+          "mean": 0.05,
+          "probabilities": [
+            0.8888888888888888,
+            0.1111111111111111
+          ],
+          "values": [
+            0,
+            0.45
+          ]
+        }
+      ],
+      "name": "sparse_ties_effect_005"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.37,
+          "sd": 0.05
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.010000000000000002,
+          "sd": 0.15
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.010000000000000002,
+          "sd": 0.35
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.010000000000000002,
+          "sd": 0.05
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.010000000000000002,
+          "sd": 0.15
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.010000000000000002,
+          "sd": 0.35
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.010000000000000002,
+          "sd": 0.05
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.010000000000000002,
+          "sd": 0.15
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.010000000000000002,
+          "sd": 0.35
+        }
+      ],
+      "name": "uneven_cells_effect_005"
+    },
+    {
+      "cells": [
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.45,
+          "sd": 0.45
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        {
+          "kind": "uniform",
+          "mean": 0.0,
+          "sd": 0.0
+        }
+      ],
+      "name": "one_variable_cell_effect_005"
+    }
+  ],
+  "schema": "v16-offline-precision-plan-v1",
+  "seed_domain": "evolab/offline-precision-v16/2026-12-03/synthetic-scores-only",
+  "source_sha256": {
+    "CAUSAL_1_6_EVALUATION_ANALYSIS_PLAN.md": "a1ad32782b6040cb75a67c55a39736f80bfa6bbc581c4c7f7c6c603de2b99dff",
+    "collective_lab/precision_review_v16.py": "7955b6cc784a852c971dd384603896a9ba446ab48c594aa915f744a91db47b83",
+    "collective_lab/precision_v16.py": "36fd060c4a701dd2d5f3d58cb81df364137b52855e06b6fe86636b61a4c1be8d",
+    "tests/test_precision_review_v16.py": "7e92d562188f48dc5e75a930ea8de97cb71feb12fed42705cd4cca4097531966"
+  },
+  "spend_authorized_usd": 0,
+  "undefined_interval_policy": "No t-based claim when variance is zero. Report availability, conditional coverage, and separately a full [-2,2] fallback sensitivity; do not call missing intervals successes."
+}
