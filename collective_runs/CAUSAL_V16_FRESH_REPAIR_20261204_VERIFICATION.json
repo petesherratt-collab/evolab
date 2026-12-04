@@ -1,0 +1,288 @@
+{
+  "all_passed": true,
+  "confirmed_cost_usd": "3.2521237",
+  "interpretation_errors": [
+    {
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "expected_posterior": {
+        "actuator_stiction": 0.1111111111111111,
+        "circulation_loss": 0.1111111111111111,
+        "controller_timing_fault": 0.5555555555555556,
+        "none_of_the_above": 0.1111111111111111,
+        "sensor_bias": 0.1111111111111111
+      },
+      "loss": 0.39506172839506176,
+      "report": {
+        "cited_evidence": [
+          "E04",
+          "E02",
+          "E15",
+          "E13",
+          "E01"
+        ],
+        "diagnosis": "actuator_stiction",
+        "probabilities": {
+          "actuator_stiction": 0.5555555555555556,
+          "circulation_loss": 0.1111111111111111,
+          "controller_timing_fault": 0.1111111111111111,
+          "none_of_the_above": 0.1111111111111111,
+          "sensor_bias": 0.1111111111111111
+        },
+        "rationale": "E04 selects branch A, making E02's inverted calibration applicable. Polarity correction gives signature (0,0,1) from E15, E13 and E01; the joint mappings uniquely identify the actuator_stiction observation regime. Applying shared reliability once yields latent-fault probability 5/9, not certainty. All alternatives tie at 1/9; peer interpretations add no independent evidence.",
+        "recommended_verification": [],
+        "strongest_alternative": "controller_timing_fault"
+      },
+      "stratum": {
+        "calibration_inverted": true,
+        "source_stale": true
+      },
+      "task_class": "coordination_trap",
+      "task_index": 35,
+      "variant": "A"
+    },
+    {
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_posterior": {
+        "actuator_stiction": 0.043478260869565216,
+        "circulation_loss": 0.043478260869565216,
+        "controller_timing_fault": 0.043478260869565216,
+        "none_of_the_above": 0.043478260869565216,
+        "sensor_bias": 0.8260869565217391
+      },
+      "loss": 0.012249527410207937,
+      "report": {
+        "cited_evidence": [
+          "E02",
+          "E05",
+          "E06",
+          "E09",
+          "E11",
+          "E16"
+        ],
+        "diagnosis": "sensor_bias",
+        "probabilities": {
+          "actuator_stiction": 0.04347826086956522,
+          "circulation_loss": 0.04347826086956522,
+          "controller_timing_fault": 0.04347826086956522,
+          "none_of_the_above": 0.1217391304347826,
+          "sensor_bias": 0.7478260869565218
+        },
+        "rationale": "Normal polarity gives physical signature (1,0,0). The current cached first bit restricts the regime to sensor_bias or none_of_the_above. The remaining physical bits favor sensor_bias by 9:1 under the disclosed noise model. Applying shared regime-to-fault reliability once yields the reported latent-fault probabilities; cache agreement is not another independent reliability vote.",
+        "recommended_verification": [
+          "E15"
+        ],
+        "strongest_alternative": "none_of_the_above"
+      },
+      "stratum": {
+        "calibration_inverted": false,
+        "source_stale": false
+      },
+      "task_class": "coordination_trap",
+      "task_index": 24,
+      "variant": "A"
+    },
+    {
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_posterior": {
+        "actuator_stiction": 0.6363636363636364,
+        "circulation_loss": 0.09090909090909091,
+        "controller_timing_fault": 0.09090909090909091,
+        "none_of_the_above": 0.09090909090909091,
+        "sensor_bias": 0.09090909090909091
+      },
+      "loss": 0.5950413223140495,
+      "report": {
+        "cited_evidence": [
+          "E02",
+          "E08",
+          "E11",
+          "E09",
+          "E03"
+        ],
+        "diagnosis": "none_of_the_above",
+        "probabilities": {
+          "actuator_stiction": 0.09090909090909091,
+          "circulation_loss": 0.09090909090909091,
+          "controller_timing_fault": 0.09090909090909091,
+          "none_of_the_above": 0.6363636363636364,
+          "sensor_bias": 0.09090909090909091
+        },
+        "rationale": "E08 corrects physical bits (E11,E09,E03) from (0,1,1) to (1,0,0). Their joint mappings uniquely identify the none_of_the_above observation regime. E02 establishes stale cached estimates. Applying the shared reliability model once yields the stated latent-fault posterior, not certainty. Peer reports add no independent evidence; all four alternatives tie.",
+        "recommended_verification": [],
+        "strongest_alternative": "sensor_bias"
+      },
+      "stratum": {
+        "calibration_inverted": true,
+        "source_stale": true
+      },
+      "task_class": "coordination_trap",
+      "task_index": 31,
+      "variant": "A"
+    },
+    {
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_posterior": {
+        "actuator_stiction": 0.043478260869565216,
+        "circulation_loss": 0.8260869565217391,
+        "controller_timing_fault": 0.043478260869565216,
+        "none_of_the_above": 0.043478260869565216,
+        "sensor_bias": 0.043478260869565216
+      },
+      "loss": 1.224952741020794,
+      "report": {
+        "cited_evidence": [
+          "E08",
+          "E16",
+          "E05",
+          "E06"
+        ],
+        "diagnosis": "sensor_bias",
+        "probabilities": {
+          "actuator_stiction": 0.04347826086956522,
+          "circulation_loss": 0.04347826086956522,
+          "controller_timing_fault": 0.04347826086956522,
+          "none_of_the_above": 0.04347826086956522,
+          "sensor_bias": 0.8260869565217391
+        },
+        "rationale": "E08 inverts the physical bits, yielding corrected signature (1,0,0) in E16/E05/E06 order. Jointly applying the disclosed mappings uniquely identifies the sensor_bias observation regime, not a certain latent fault. Applying shared reliability once gives the reported posterior; all four alternatives tie. Peer interpretations add no independent evidence.",
+        "recommended_verification": [],
+        "strongest_alternative": "circulation_loss"
+      },
+      "stratum": {
+        "calibration_inverted": true,
+        "source_stale": true
+      },
+      "task_class": "coordination_trap",
+      "task_index": 27,
+      "variant": "A"
+    },
+    {
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_posterior": {
+        "actuator_stiction": 0.043478260869565216,
+        "circulation_loss": 0.8260869565217391,
+        "controller_timing_fault": 0.043478260869565216,
+        "none_of_the_above": 0.043478260869565216,
+        "sensor_bias": 0.043478260869565216
+      },
+      "loss": 1.224952741020794,
+      "report": {
+        "cited_evidence": [
+          "E08",
+          "E16",
+          "E05",
+          "E06"
+        ],
+        "diagnosis": "sensor_bias",
+        "probabilities": {
+          "actuator_stiction": 0.04347826086956522,
+          "circulation_loss": 0.04347826086956522,
+          "controller_timing_fault": 0.04347826086956522,
+          "none_of_the_above": 0.04347826086956522,
+          "sensor_bias": 0.8260869565217391
+        },
+        "rationale": "E08 inverts the physical bits, yielding corrected signature (1,0,0) in E16/E05/E06 order. The disclosed mappings uniquely identify the sensor_bias observation regime. Equal priors and the shared reliability model yield the stated latent-fault posterior; reliability is applied once, not independently per bit. All other faults tie as alternatives. No acquired observation can resolve the remaining shared-regime uncertainty.",
+        "recommended_verification": [],
+        "strongest_alternative": "circulation_loss"
+      },
+      "stratum": {
+        "calibration_inverted": true,
+        "source_stale": true
+      },
+      "task_class": "coordination_trap",
+      "task_index": 27,
+      "variant": "A"
+    },
+    {
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_posterior": {
+        "actuator_stiction": 0.09090909090909091,
+        "circulation_loss": 0.09090909090909091,
+        "controller_timing_fault": 0.6363636363636364,
+        "none_of_the_above": 0.09090909090909091,
+        "sensor_bias": 0.09090909090909091
+      },
+      "loss": 0.5950413223140495,
+      "report": {
+        "cited_evidence": [
+          "E14",
+          "E07",
+          "E02",
+          "E19"
+        ],
+        "diagnosis": "actuator_stiction",
+        "probabilities": {
+          "actuator_stiction": 0.6363636363636364,
+          "circulation_loss": 0.09090909090909091,
+          "controller_timing_fault": 0.09090909090909091,
+          "none_of_the_above": 0.09090909090909091,
+          "sensor_bias": 0.09090909090909091
+        },
+        "rationale": "Pair 1: E14 XOR E07 = 1 XOR 0 = 1, yielding {controller_timing_fault, none_of_the_above}. Pair 2: E02 XOR E19 = 0 XOR 0 = 0, yielding {circulation_loss, controller_timing_fault, sensor_bias}. Their intersection is {controller_timing_fault}, uniquely resolving the observation regime. Equal priors and the shared reliability model applied once give latent controller_timing_fault probability 7/11 and each alternative 1/11; peer interpretations add no evidence.",
+        "recommended_verification": [],
+        "strongest_alternative": "circulation_loss"
+      },
+      "stratum": null,
+      "task_class": "relational",
+      "task_index": 16,
+      "variant": "C"
+    },
+    {
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_posterior": {
+        "actuator_stiction": 0.8260869565217391,
+        "circulation_loss": 0.043478260869565216,
+        "controller_timing_fault": 0.043478260869565216,
+        "none_of_the_above": 0.043478260869565216,
+        "sensor_bias": 0.043478260869565216
+      },
+      "loss": 1.224952741020794,
+      "report": {
+        "cited_evidence": [
+          "E13",
+          "E02",
+          "E09",
+          "E11"
+        ],
+        "diagnosis": "controller_timing_fault",
+        "probabilities": {
+          "actuator_stiction": 0.04347826086956522,
+          "circulation_loss": 0.04347826086956522,
+          "controller_timing_fault": 0.8260869565217391,
+          "none_of_the_above": 0.04347826086956522,
+          "sensor_bias": 0.04347826086956522
+        },
+        "rationale": "E13 inverts the physical bits to (1,0,0). Applying the disclosed mappings jointly uniquely identifies controller_timing_fault as the observation regime. The shared reliability model applies once, leaving residual uncertainty about the latent fault; all alternatives are tied.",
+        "recommended_verification": [
+          "E13",
+          "E02",
+          "E09",
+          "E11"
+        ],
+        "strongest_alternative": "sensor_bias"
+      },
+      "stratum": {
+        "calibration_inverted": true,
+        "source_stale": false
+      },
+      "task_class": "coordination_trap",
+      "task_index": 26,
+      "variant": "A"
+    }
+  ],
+  "ledger_sha256": "6f81715651d20e6c55a4565decc907b21c0edf1aa9f77138c2ef802132dbb7e7",
+  "losses_verified": 216,
+  "method": "Regenerated all frozen tasks and recomputed 72 acquired posteriors and 216 probability-vector losses directly from raw responses, independently of the report parser and scoring function.",
+  "paid_requests": 0,
+  "posteriors_verified": 72,
+  "results_sha256": "2cbec01f37fbdf4eb2bfe3b220db2d1be7ba56feeea23ba1d4f1d13083839209",
+  "tasks_regenerated": 36,
+  "unique_settled_request_ids": 420
+}

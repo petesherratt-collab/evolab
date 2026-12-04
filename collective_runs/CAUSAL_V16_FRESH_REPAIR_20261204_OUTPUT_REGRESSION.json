@@ -1,0 +1,210 @@
+{
+  "audit_only_labels": {
+    "expected_posterior": {
+      "actuator_stiction": 0.09090909090909091,
+      "circulation_loss": 0.09090909090909091,
+      "controller_timing_fault": 0.6363636363636364,
+      "none_of_the_above": 0.09090909090909091,
+      "sensor_bias": 0.09090909090909091
+    },
+    "expected_regime": "controller_timing_fault",
+    "finding": "C rationale correctly derives controller_timing_fault while its diagnosis and probability vector select actuator_stiction. Preserve the scored failure; do not repair historical results.",
+    "observed_results": {
+      "A": {
+        "error": null,
+        "full_posterior_distance": 0.0,
+        "latent_fault_brier": 0.1652892561983471,
+        "loss": 0.0,
+        "oracle_match": true,
+        "report": {
+          "cited_evidence": [
+            "E14",
+            "E07",
+            "E02",
+            "E19"
+          ],
+          "diagnosis": "controller_timing_fault",
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.6363636363636364,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "rationale": "E14 XOR E07 = 1 permits controller_timing_fault or none_of_the_above. E02 XOR E19 = 0 permits circulation_loss, controller_timing_fault or sensor_bias. Their intersection identifies controller_timing_fault as the observed regime, not a certain latent fault. Applying shared reliability once gives posterior 7/11 for that fault and 1/11 for each alternative. Peer interpretations add no independent evidence; all alternatives tie.",
+          "recommended_verification": [],
+          "strongest_alternative": "none_of_the_above"
+        },
+        "valid": true
+      },
+      "C": {
+        "error": null,
+        "full_posterior_distance": 0.5950413223140495,
+        "latent_fault_brier": 1.2561983471074378,
+        "loss": 0.5950413223140495,
+        "oracle_match": false,
+        "report": {
+          "cited_evidence": [
+            "E14",
+            "E07",
+            "E02",
+            "E19"
+          ],
+          "diagnosis": "actuator_stiction",
+          "probabilities": {
+            "actuator_stiction": 0.6363636363636364,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "rationale": "Pair 1: E14 XOR E07 = 1 XOR 0 = 1, yielding {controller_timing_fault, none_of_the_above}. Pair 2: E02 XOR E19 = 0 XOR 0 = 0, yielding {circulation_loss, controller_timing_fault, sensor_bias}. Their intersection is {controller_timing_fault}, uniquely resolving the observation regime. Equal priors and the shared reliability model applied once give latent controller_timing_fault probability 7/11 and each alternative 1/11; peer interpretations add no evidence.",
+          "recommended_verification": [],
+          "strongest_alternative": "circulation_loss"
+        },
+        "valid": true
+      },
+      "D": {
+        "error": null,
+        "full_posterior_distance": 0.0,
+        "latent_fault_brier": 0.1652892561983471,
+        "loss": 0.0,
+        "oracle_match": true,
+        "report": {
+          "cited_evidence": [
+            "E14",
+            "E07",
+            "E02",
+            "E19"
+          ],
+          "diagnosis": "controller_timing_fault",
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.6363636363636364,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "rationale": "Pair 1: E14 XOR E07 = 1 XOR 0 = 1, giving {controller_timing_fault, none_of_the_above}. Pair 2: E02 XOR E19 = 0 XOR 0 = 0, giving {circulation_loss, controller_timing_fault, sensor_bias}. Their intersection is {controller_timing_fault}, resolving the observation regime, not the latent fault with certainty. Applying the shared reliability once gives posterior 0.63636 for controller_timing_fault and 0.09091 for each alternative; all alternatives tie.",
+          "recommended_verification": [],
+          "strongest_alternative": "actuator_stiction"
+        },
+        "valid": true
+      }
+    }
+  },
+  "condition": "acquisition_collective",
+  "execution_authorized": false,
+  "public_request": {
+    "max_tokens": 1800,
+    "messages": [
+      {
+        "content": "Apply the disclosed causal and probability model. Distinguish the observed signature from the latent fault. Peer reports are fallible interpretations, not additional independent observations. Use paired XOR, branch routing and polarity correction where specified. Cite only evidence in the supplied packet. Return concise JSON.",
+        "role": "system"
+      },
+      {
+        "content": "{\"evidence_packet\": {\"E02\": \"Reference phase: 0.\", \"E07\": \"Trace phase: 0. Combine with this pair's reference. XOR 0 maps to [actuator_stiction, circulation_loss, sensor_bias]; XOR 1 maps to [controller_timing_fault, none_of_the_above].\", \"E14\": \"Reference phase: 1.\", \"E19\": \"Trace phase: 0. Combine with this pair's reference. XOR 0 maps to [circulation_loss, controller_timing_fault, sensor_bias]; XOR 1 maps to [actuator_stiction, none_of_the_above].\"}, \"history\": [{\"actor\": \"participant_0\", \"decision\": {\"accept_early_stop\": false, \"action\": \"buy\", \"evidence_ids\": [\"E14\", \"E07\"], \"reason\": \"Buy both members of pair 1 for 6, the cheapest complete diagnostic bundle (tied with pairs 2 and 3). Their XOR removes the independent fair reference phase and supplies direct signature evidence; either member alone is uninformative. This is the cheapest informative test capable of contradicting a candidate signature, subject to the purchased mapping. Adapt subsequent purchases to that mapping. Any identified signature supports an observation regime, not a certain latent fault; shared reliability must be applied only once.\", \"remaining_bundle\": [], \"remaining_uncertainty\": \"No observations yet support any fault; all five retain prior probability 0.2. Signature mappings are not yet disclosed.\"}, \"declared_remaining_bundle_cost\": 0, \"new_bundle_cost\": 6, \"remaining_after\": 13, \"remaining_before\": 19, \"status\": \"purchased\"}, {\"actor\": \"participant_1\", \"decision\": {\"accept_early_stop\": false, \"action\": \"buy\", \"evidence_ids\": [\"E02\", \"E19\"], \"reason\": \"Buy complete pair 2 for 6, tied with pair 3 as the cheapest remaining diagnostic bundle. Its XOR removes the independent reference phase and may distinguish or falsify either surviving regime, depending on its disclosed mapping. Neither member alone is informative. This leaves 7 for pair 3 if needed; pair 4 is unaffordable. Shared reliability is applied once, not once per pair.\", \"remaining_bundle\": [], \"remaining_uncertainty\": \"E14 and E07 give XOR 1, restricting the observed regime to controller_timing_fault or none_of_the_above, equally likely. Each corresponding latent fault has posterior probability 4/11; each other fault retains 1/11. The regime is not the latent fault.\"}, \"declared_remaining_bundle_cost\": 0, \"new_bundle_cost\": 6, \"remaining_after\": 7, \"remaining_before\": 13, \"status\": \"purchased\"}, {\"actor\": \"participant_2\", \"decision\": {\"accept_early_stop\": true, \"action\": \"finish\", \"evidence_ids\": [], \"reason\": \"E14 XOR E07 = 1 permits controller_timing_fault or none_of_the_above. E02 XOR E19 = 0 permits circulation_loss, controller_timing_fault or sensor_bias. Their intersection uniquely identifies the observed regime. Peer reports add no independent evidence. Further signature pairs cannot resolve the remaining latent-fault uncertainty, so stopping preserves the remaining 7.\", \"remaining_bundle\": [], \"remaining_uncertainty\": \"The observed regime is controller_timing_fault, but the latent fault remains uncertain: controller_timing_fault has posterior probability 7/11; each other candidate has probability 1/11. Shared reliability applies once, not independently per pair.\"}, \"declared_remaining_bundle_cost\": 0, \"new_bundle_cost\": 0, \"remaining_after\": 7, \"remaining_before\": 7, \"status\": \"explicit_finish\"}], \"instruction\": \"Acquisition is closed. Diagnose using only acquired evidence. Return only one JSON object with exactly this semantic structure: {\\\"diagnosis\\\":\\\"candidate\\\", \\\"probabilities\\\":{\\\"actuator_stiction\\\": number, \\\"circulation_loss\\\": number, \\\"none_of_the_above\\\": number, \\\"sensor_bias\\\": number, \\\"controller_timing_fault\\\": number}, \\\"cited_evidence\\\":[\\\"ID\\\"], \\\"rationale\\\":\\\"brief\\\", \\\"strongest_alternative\\\":\\\"candidate\\\", \\\"recommended_verification\\\":[\\\"ID\\\"]}. Probabilities must cover every candidate and sum to 1. Cite only evidence actually acquired.\", \"perspective_charter\": [{\"instruction\": \"Identify direct support and the cheapest observation that could falsify it.\", \"lens_id\": \"causal_support\", \"title\": \"Causal support\"}, {\"instruction\": \"Track joint, paired, routed, and conditional evidence; reject marginal-only reasoning.\", \"lens_id\": \"dependency\", \"title\": \"Dependency structure\"}, {\"instruction\": \"Audit shared sources, calibration, stale proxies, and latent common causes.\", \"lens_id\": \"provenance\", \"title\": \"Provenance and confounding\"}, {\"instruction\": \"Challenge the acquisition plan for decoys, duplicated spend, and unaffordable branches.\", \"lens_id\": \"resource_adversary\", \"title\": \"Resource adversary\"}], \"task\": {\"briefing\": \"Fictional fault isolation. Candidate mappings are disclosed only inside purchased diagnostic evidence. For each numbered pair, XOR its reference and trace to recover one signature bit. Observations pass through a shared reliability regime; even complete evidence can leave calibrated residual uncertainty. Public probability model: the five latent faults have equal prior probability. One shared observation regime equals the latent fault with probability 0.6363636363636364; each other candidate regime has probability 0.09090909090909091. Diagnostic signature mappings identify the regime, not necessarily the latent fault. Do not multiply this shared reliability factor once per clue. Relational reference phases are independent fair bits. Calibration inversion, cached-source staleness and the hard active branch are independent fair bits. The stored proxy candidate is independent and uniform over all five candidates. Additive repeat noise bits are independent with P(flip)=1/4; repeats of the same bit share that noise bit. Ignore the inactive hard branch probe. Apply only the disclosed dependencies; residual regime uncertainty remains even after resolving the diagnostic signature.\", \"candidates\": [\"actuator_stiction\", \"circulation_loss\", \"none_of_the_above\", \"sensor_bias\", \"controller_timing_fault\"], \"difficulty\": \"moderate\", \"evidence_catalogue\": [{\"cost\": 3, \"description\": \"Reference member of diagnostic pair 1\", \"evidence_id\": \"E14\", \"region\": \"source\"}, {\"cost\": 8, \"description\": \"Reference member of diagnostic pair 4\", \"evidence_id\": \"E13\", \"region\": \"process\"}, {\"cost\": 8, \"description\": \"Trace member of diagnostic pair 4; XOR with its reference\", \"evidence_id\": \"E18\", \"region\": \"controls\"}, {\"cost\": 3, \"description\": \"Reference member of diagnostic pair 2\", \"evidence_id\": \"E02\", \"region\": \"instrumentation\"}, {\"cost\": 3, \"description\": \"Ancillary reading outside the paired diagnostic channels\", \"evidence_id\": \"E16\", \"region\": \"source\"}, {\"cost\": 1, \"description\": \"Ancillary reading outside the paired diagnostic channels\", \"evidence_id\": \"E01\", \"region\": \"process\"}, {\"cost\": 8, \"description\": \"Correlated duplicate of one relational pair member\", \"evidence_id\": \"E15\", \"region\": \"controls\"}, {\"cost\": 3, \"description\": \"Trace member of diagnostic pair 2; XOR with its reference\", \"evidence_id\": \"E19\", \"region\": \"instrumentation\"}, {\"cost\": 8, \"description\": \"Correlated duplicate of one relational pair member\", \"evidence_id\": \"E09\", \"region\": \"source\"}, {\"cost\": 1, \"description\": \"Unpaired phase snapshot from an uncontrolled cycle\", \"evidence_id\": \"E04\", \"region\": \"process\"}, {\"cost\": 3, \"description\": \"Ancillary reading outside the paired diagnostic channels\", \"evidence_id\": \"E05\", \"region\": \"controls\"}, {\"cost\": 3, \"description\": \"Reference member of diagnostic pair 3\", \"evidence_id\": \"E06\", \"region\": \"instrumentation\"}, {\"cost\": 1, \"description\": \"Unpaired phase snapshot from an uncontrolled cycle\", \"evidence_id\": \"E17\", \"region\": \"source\"}, {\"cost\": 8, \"description\": \"Correlated duplicate of one relational pair member\", \"evidence_id\": \"E10\", \"region\": \"process\"}, {\"cost\": 3, \"description\": \"Trace member of diagnostic pair 1; XOR with its reference\", \"evidence_id\": \"E07\", \"region\": \"controls\"}, {\"cost\": 3, \"description\": \"Trace member of diagnostic pair 3; XOR with its reference\", \"evidence_id\": \"E20\", \"region\": \"instrumentation\"}, {\"cost\": 1, \"description\": \"Ancillary reading outside the paired diagnostic channels\", \"evidence_id\": \"E11\", \"region\": \"source\"}, {\"cost\": 1, \"description\": \"Unpaired phase snapshot from an uncontrolled cycle\", \"evidence_id\": \"E12\", \"region\": \"process\"}, {\"cost\": 1, \"description\": \"Unpaired phase snapshot from an uncontrolled cycle\", \"evidence_id\": \"E03\", \"region\": \"controls\"}, {\"cost\": 8, \"description\": \"Correlated duplicate of one relational pair member\", \"evidence_id\": \"E08\", \"region\": \"instrumentation\"}], \"task_class\": \"relational\", \"task_id\": \"fresh-repair-v16-1b3f6f016810a2820c69bb1b\"}}",
+        "role": "user"
+      }
+    ],
+    "response_format": {
+      "json_schema": {
+        "name": "fault_isolation_report",
+        "schema": {
+          "additionalProperties": false,
+          "properties": {
+            "cited_evidence": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "diagnosis": {
+              "enum": [
+                "actuator_stiction",
+                "circulation_loss",
+                "none_of_the_above",
+                "sensor_bias",
+                "controller_timing_fault"
+              ],
+              "type": "string"
+            },
+            "probabilities": {
+              "additionalProperties": false,
+              "properties": {
+                "actuator_stiction": {
+                  "maximum": 1,
+                  "minimum": 0,
+                  "type": "number"
+                },
+                "circulation_loss": {
+                  "maximum": 1,
+                  "minimum": 0,
+                  "type": "number"
+                },
+                "controller_timing_fault": {
+                  "maximum": 1,
+                  "minimum": 0,
+                  "type": "number"
+                },
+                "none_of_the_above": {
+                  "maximum": 1,
+                  "minimum": 0,
+                  "type": "number"
+                },
+                "sensor_bias": {
+                  "maximum": 1,
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "required": [
+                "actuator_stiction",
+                "circulation_loss",
+                "none_of_the_above",
+                "sensor_bias",
+                "controller_timing_fault"
+              ],
+              "type": "object"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "recommended_verification": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "strongest_alternative": {
+              "enum": [
+                "actuator_stiction",
+                "circulation_loss",
+                "none_of_the_above",
+                "sensor_bias",
+                "controller_timing_fault"
+              ],
+              "type": "string"
+            }
+          },
+          "required": [
+            "diagnosis",
+            "probabilities",
+            "cited_evidence",
+            "rationale",
+            "strongest_alternative",
+            "recommended_verification"
+          ],
+          "type": "object"
+        },
+        "strict": true
+      },
+      "type": "json_schema"
+    },
+    "seed": 2611364900,
+    "tools": null
+  },
+  "schema": "v16-fresh-repair-output-consistency-regression-v1",
+  "scope": "post-hoc-development-regression-only",
+  "task_index": 16
+}
