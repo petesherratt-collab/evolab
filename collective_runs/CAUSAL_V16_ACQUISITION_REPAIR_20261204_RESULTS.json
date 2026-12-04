@@ -1,0 +1,2880 @@
+{
+  "automatic_promotion": false,
+  "ceiling_usd": "2",
+  "complete": true,
+  "completed_calls": 96,
+  "confirmed_cost_usd": "0.7181298",
+  "development_recommendations": {
+    "B": {
+      "broken_controls": [],
+      "development_rule_passed": true,
+      "mean_loss_improved": true,
+      "new_invalid": 0
+    },
+    "C": {
+      "broken_controls": [],
+      "development_rule_passed": true,
+      "mean_loss_improved": true,
+      "new_invalid": 0
+    },
+    "D": {
+      "broken_controls": [],
+      "development_rule_passed": true,
+      "mean_loss_improved": true,
+      "new_invalid": 0
+    }
+  },
+  "episode_table": [
+    {
+      "condition": "acquisition_single",
+      "historical_error": true,
+      "task_index": 6,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 1.224952741020794,
+          "oracle_match": false,
+          "report": {
+            "cited_evidence": [
+              "E08",
+              "E15",
+              "E20",
+              "E10"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.8260869565217391
+            },
+            "rationale": "E08 corrects physical signature 110 to 001. The corrected first two bits leave circulation_loss and sensor_bias; the third selects the sensor_bias observation regime. Applying shared reliability once gives the latent-fault probabilities shown, not certainty. All alternatives are tied; no acquired signature measurement remains unresolved.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E08",
+              "E10",
+              "E15",
+              "E20"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.8260869565217391,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "Inverted calibration requires complementing each reported raw-bit compatibility set. Their intersection uniquely identifies the circulation_loss observation regime. Applying the shared reliability model once gives circulation_loss probability 0.826087, not certainty about the latent fault. All alternatives are tied.",
+            "recommended_verification": [],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E08",
+              "E15",
+              "E20",
+              "E10"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.8260869565217391,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E08 requires complementing every printed raw-bit candidate list, including E10's raw-zero list. The corrected intersection is {circulation_loss, none_of_the_above, sensor_bias} \u2229 {circulation_loss, controller_timing_fault, sensor_bias} \u2229 {circulation_loss, actuator_stiction} = {circulation_loss}. This identifies the observation regime, not the latent fault with certainty. Equal priors and the shared reliability applied once give the reported posterior. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E08",
+              "E10",
+              "E15",
+              "E20"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.8260869565217391,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E08 requires complementing every printed raw-bit list, including E10's raw-zero list. Corrected sets: E10={circulation_loss, actuator_stiction}; E15={circulation_loss, none_of_the_above, sensor_bias}; E20={circulation_loss, controller_timing_fault, sensor_bias}. Their intersection is {circulation_loss}, resolving the observation regime. With equal priors, applying shared reliability once gives the reported latent-fault probabilities. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_collective",
+      "historical_error": true,
+      "task_index": 6,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 1.224952741020794,
+          "oracle_match": false,
+          "report": {
+            "cited_evidence": [
+              "E08",
+              "E15",
+              "E20",
+              "E10"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.8260869565217391
+            },
+            "rationale": "E08 inverts the physical readings, yielding signature (0,0,1) for E15, E20, E10. Applying the disclosed mappings jointly identifies only the sensor_bias observation regime. The shared reliability model applies once to infer the latent fault, leaving each alternative equally probable; peer interpretations add no independent evidence. Rechecking E08 with E10 is a minimal calibrated falsification check, not independent corroboration.",
+            "recommended_verification": [
+              "E08",
+              "E10"
+            ],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E08",
+              "E10",
+              "E15",
+              "E20"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.043478260869565216,
+              "circulation_loss": 0.8260869565217391,
+              "controller_timing_fault": 0.043478260869565216,
+              "none_of_the_above": 0.043478260869565216,
+              "sensor_bias": 0.043478260869565216
+            },
+            "rationale": "E08 requires inverting all three physical bits and complementing their raw-bit compatibility sets. Their corrected intersection uniquely identifies the circulation_loss observation regime. The shared reliability model then assigns circulation_loss probability 0.826087, not certainty; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E08",
+              "E15",
+              "E20",
+              "E10"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.8260869565217391,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E08 requires complementing every printed raw-bit list, including E10's raw-zero list. Corrected sets are E15={circulation_loss,none_of_the_above,sensor_bias}, E20={circulation_loss,controller_timing_fault,sensor_bias}, and E10={circulation_loss,actuator_stiction}. Their intersection is {circulation_loss}, resolving the observation regime, not the latent fault. Applying shared reliability once gives the stated posterior. All four alternatives tie; the peer's sensor_bias interpretation is incorrect. Rechecking E08 with E10 is a minimal calibration-plus-measurement falsification check, not independent latent-fault evidence.",
+            "recommended_verification": [
+              "E08",
+              "E10"
+            ],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E08",
+              "E10",
+              "E15",
+              "E20"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.8260869565217391,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E08 requires complementing every printed raw-bit list, including E10's raw-zero list. Corrected sets: E10={circulation_loss,actuator_stiction}; E15={circulation_loss,none_of_the_above,sensor_bias}; E20={circulation_loss,controller_timing_fault,sensor_bias}. Their intersection is {circulation_loss}, resolving the observation regime. Applying shared reliability once gives circulation_loss probability 0.8260869565217391; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_single",
+      "historical_error": false,
+      "task_index": 7,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 7.703719777548943e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E18",
+              "E09",
+              "E15",
+              "E01"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.0909090909090909,
+              "circulation_loss": 0.0909090909090909,
+              "controller_timing_fault": 0.0909090909090909,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.0909090909090909
+            },
+            "rationale": "E18 confirms the estimator is current. The compatible-candidate sets in E09, E15 and E01 intersect only at none_of_the_above, resolving the observation regime. Under the shared reliability model and equal priors, its corresponding latent fault has probability 0.63636; each alternative has probability 0.09091. These clues are not independent reliability confirmations. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E09",
+              "E15",
+              "E18"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E18 confirms the estimator is current. The compatible sets in E01, E09 and E15 intersect only at none_of_the_above, identifying the observation regime rather than proving the latent fault. Applying the shared reliability model once gives the stated posterior. All four alternatives are tied.",
+            "recommended_verification": [],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E18",
+              "E09",
+              "E15",
+              "E01"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E18 confirms current cached observations. Their mappings intersect as {circulation_loss, controller_timing_fault, none_of_the_above} \u2229 {none_of_the_above, sensor_bias} \u2229 {actuator_stiction, circulation_loss, none_of_the_above} = {none_of_the_above}. This resolves the observation regime, not the latent fault. Applying shared reliability once gives 63.64% for none_of_the_above and 9.09% for each alternative; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E09",
+              "E15",
+              "E18"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E18 establishes that the cached estimator is current, so its disclosed mappings apply directly: {actuator_stiction, circulation_loss, none_of_the_above} \u2229 {circulation_loss, controller_timing_fault, none_of_the_above} \u2229 {none_of_the_above, sensor_bias} = {none_of_the_above}. This resolves the observation regime, not the latent fault. Applying shared reliability once gives the reported posterior; all alternatives tie.",
+            "recommended_verification": [
+              "E18"
+            ],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_collective",
+      "historical_error": false,
+      "task_index": 7,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E18",
+              "E09",
+              "E15",
+              "E01"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E18 confirms the estimator is current. The compatible sets from E09, E15 and E01 intersect only at none_of_the_above, resolving the observed regime rather than proving the latent fault. Applying the shared reliability model once yields posterior 7/11 for none_of_the_above and 1/11 for each alternative. Peer interpretations add no independent evidence. All four alternatives are tied; circulation_loss is selected as a representative.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E09",
+              "E15",
+              "E18"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E18 confirms the estimator is current. The compatible sets in E01, E09 and E15 intersect only at none_of_the_above, identifying the observation regime rather than conclusively identifying the latent fault. Applying the shared reliability model once gives the stated posterior; all four alternatives are tied.",
+            "recommended_verification": [],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E18",
+              "E09",
+              "E15",
+              "E01"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E18 confirms current cached observations. Their disclosed sets give E09 \u2229 E15 \u2229 E01 = {circulation_loss, controller_timing_fault, none_of_the_above} \u2229 {none_of_the_above, sensor_bias} \u2229 {actuator_stiction, circulation_loss, none_of_the_above} = {none_of_the_above}. This resolves the observation regime, not the latent fault. With equal priors, applying shared reliability once yields posterior 7/11 for none_of_the_above and 1/11 for each alternative; all alternatives tie. Peer interpretations add no independent evidence.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E09",
+              "E15",
+              "E18"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E18 establishes current cached observations, so their disclosed mappings apply directly: {actuator_stiction, circulation_loss, none_of_the_above} \u2229 {circulation_loss, controller_timing_fault, none_of_the_above} \u2229 {none_of_the_above, sensor_bias} = {none_of_the_above}. This resolves the observation regime, not the latent fault. With equal priors, apply shared reliability once: the matching fault receives 0.6363636363636364 and each alternative 0.09090909090909091. All alternatives tie.",
+            "recommended_verification": [
+              "E18"
+            ],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_single",
+      "historical_error": false,
+      "task_index": 8,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E10",
+              "E01",
+              "E17",
+              "E13"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.5555555555555556
+            },
+            "rationale": "E14 activates branch A; E10 establishes normal polarity. The corrected physical signature is 000, and the three disclosed compatibility sets intersect only at sensor_bias. This identifies the observation regime, not the latent fault with certainty. Applying the shared reliability model once yields sensor_bias probability 5/9 and each alternative 1/9; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "none_of_the_above"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E10",
+              "E13",
+              "E14",
+              "E17"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.5555555555555556
+            },
+            "rationale": "E14 selects branch A; E10 specifies normal polarity. The compatible sets from E01, E13 and E17 intersect only at sensor_bias, identifying the observation regime, not definitively the latent fault. Applying the shared reliability model once yields the stated posterior. All four alternatives are tied.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E10",
+              "E01",
+              "E17",
+              "E13"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.5555555555555556
+            },
+            "rationale": "E14 selects branch A; E10 gives normal polarity, so retain all raw-bit sets. {circulation_loss, controller_timing_fault, sensor_bias} \u2229 {circulation_loss, none_of_the_above, sensor_bias} \u2229 {controller_timing_fault, none_of_the_above, sensor_bias} = {sensor_bias}. This resolves the observation regime, not the latent fault. Applying shared reliability once yields sensor_bias 5/9 and each alternative 1/9; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "none_of_the_above"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E10",
+              "E01",
+              "E13",
+              "E17"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.5555555555555556
+            },
+            "rationale": "E14 selects branch A, so E10's normal polarity retains every printed raw-bit set. E01 \u2229 E13 = {controller_timing_fault, sensor_bias}; intersecting E17 leaves {sensor_bias}. This resolves the observation regime, not the latent fault. Applying shared reliability once gives sensor_bias probability 5/9 and each alternative 1/9; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_collective",
+      "historical_error": false,
+      "task_index": 8,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E10",
+              "E01",
+              "E17",
+              "E13"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.5555555555555556
+            },
+            "rationale": "E14 activates branch A, and E10 specifies normal polarity. The corrected physical signature is 000; its three compatible-candidate sets intersect only at sensor_bias. This identifies the observation regime, not the latent fault. Applying the shared reliability model once gives sensor_bias probability 5/9 and every alternative 1/9. Peer reports add no independent evidence; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "none_of_the_above"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E10",
+              "E13",
+              "E14",
+              "E17"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.5555555555555556
+            },
+            "rationale": "E14 selects branch A; E10 gives normal polarity, so the physical bits remain unchanged. The compatible sets in E01, E13 and E17 intersect only at sensor_bias, identifying the observation regime rather than proving the latent fault. Applying the shared reliability model once yields the stated posterior. All alternatives are tied.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E10",
+              "E01",
+              "E17",
+              "E13"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.5555555555555556
+            },
+            "rationale": "E14 selects branch A, so E10 applies. Normal polarity retains the raw-zero sets: {circulation_loss, controller_timing_fault, sensor_bias} \u2229 {circulation_loss, none_of_the_above, sensor_bias} \u2229 {controller_timing_fault, none_of_the_above, sensor_bias} = {sensor_bias}. This resolves the observation regime, not the latent fault. Applying shared reliability once gives sensor_bias probability 5/9 and each alternative 1/9. Peer interpretations add no independent evidence; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "none_of_the_above"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E10",
+              "E01",
+              "E13",
+              "E17"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.5555555555555556
+            },
+            "rationale": "E14 selects branch A; E10 gives normal polarity, so retain every printed raw-zero list. E01 \u2229 E13 \u2229 E17 = {circulation_loss,controller_timing_fault,sensor_bias} \u2229 {controller_timing_fault,none_of_the_above,sensor_bias} \u2229 {circulation_loss,none_of_the_above,sensor_bias} = {sensor_bias}. This resolves the observation regime, not the latent fault. Applying shared reliability once gives sensor_bias probability 5/9 and each alternative 1/9; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_single",
+      "historical_error": false,
+      "task_index": 15,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E12",
+              "E14",
+              "E15",
+              "E08"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E12 inverts the physical bits, yielding (0,0,1) for E14, E15, E08. Complementing their reported compatibility sets leaves only controller_timing_fault as the observation regime. With equal priors, applying shared regime reliability once gives the stated latent-fault posterior; all alternatives tie.",
+            "recommended_verification": [
+              "E12",
+              "E08"
+            ],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E08",
+              "E12",
+              "E14",
+              "E15"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "The inverted calibration requires complementing each physical channel's listed compatibility set. Their intersection uniquely identifies the controller_timing_fault observation regime. Applying the shared reliability model once gives the reported latent-fault probabilities; all alternatives are tied.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E12",
+              "E14",
+              "E15",
+              "E08"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E12 requires complementing every raw-bit compatibility set, including E08's raw-zero set. Corrected sets are E14={sensor_bias,actuator_stiction,controller_timing_fault}, E15={circulation_loss,actuator_stiction,controller_timing_fault}, E08={controller_timing_fault,none_of_the_above}. Their intersection is {controller_timing_fault}, resolving the observation regime. Applying shared reliability once gives the stated latent-fault posterior; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E08",
+              "E12",
+              "E14",
+              "E15"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E12 requires complementing every raw-bit list, including E08's raw-zero list. Corrected sets: E08={controller_timing_fault,none_of_the_above}; E14={sensor_bias,actuator_stiction,controller_timing_fault}; E15={circulation_loss,actuator_stiction,controller_timing_fault}. Their intersection is {controller_timing_fault}, resolving the observation regime. Applying shared reliability once gives latent-fault probability 0.8260869565217391; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_collective",
+      "historical_error": true,
+      "task_index": 15,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 1.224952741020794,
+          "oracle_match": false,
+          "report": {
+            "cited_evidence": [
+              "E10",
+              "E12",
+              "E14",
+              "E15",
+              "E08"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E10 rules out reliance on stale cached outputs. E12 corrects physical bits (E14,E15,E08) from (1,1,0) to (0,0,1); their joint mappings uniquely identify the actuator_stiction observation regime. Applying the shared reliability model once gives the latent-fault probabilities above; peer interpretations add no independent evidence. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E08",
+              "E10",
+              "E12",
+              "E14",
+              "E15"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E12 requires inverting the physical bits, yielding signature bits 1\u20133 of 0,0,1. Complementing the reported compatibility sets uniquely identifies the controller_timing_fault observation regime, not necessarily the latent fault. Applying the shared reliability model once gives the stated posterior. E10 marks the cached estimator as stale.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E10",
+              "E12",
+              "E14",
+              "E15",
+              "E08"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E10 makes cached outputs inapplicable. E12 requires complementing every printed raw-bit set, including E08's raw-zero set. Corrected sets are E14={sensor_bias, actuator_stiction, controller_timing_fault}, E15={circulation_loss, actuator_stiction, controller_timing_fault}, and E08={controller_timing_fault, none_of_the_above}. Their intersection is {controller_timing_fault}, identifying the observation regime. Applying shared reliability once gives the stated latent-fault posterior. All four alternatives tie; peer interpretations add no independent evidence.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E08",
+              "E10",
+              "E12",
+              "E14",
+              "E15"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E12 requires complementing every raw-bit list, including E08's raw-zero list. Corrected sets: E08={controller_timing_fault,none_of_the_above}; E14={sensor_bias,actuator_stiction,controller_timing_fault}; E15={circulation_loss,actuator_stiction,controller_timing_fault}. Their intersection is {controller_timing_fault}, resolving the observation regime, not proving the latent fault. E10 marks the estimator stale. Apply shared reliability once: the resolved fault receives 0.826087 and each alternative 0.043478. All alternatives tie.",
+            "recommended_verification": [
+              "E12"
+            ],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_single",
+      "historical_error": false,
+      "task_index": 16,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E10",
+              "E18",
+              "E09",
+              "E01"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E10 confirms current cached outputs. The compatible sets for E18, E09 and E01 intersect only at none_of_the_above, resolving the observed regime, not proving the latent fault. With equal priors, applying the shared reliability model once gives the stated posterior. All alternatives tie.",
+            "recommended_verification": [
+              "E02",
+              "E15"
+            ],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E09",
+              "E10",
+              "E18"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E10 confirms the estimator is current. The compatible sets in E01, E09 and E18 intersect only at none_of_the_above, identifying the observation regime rather than proving the latent fault. Applying the shared reliability model once yields the stated posterior; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E10",
+              "E18",
+              "E09",
+              "E01"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E10 confirms current cached observations. Their mappings give {controller_timing_fault, none_of_the_above} \u2229 {circulation_loss, none_of_the_above} \u2229 {sensor_bias, none_of_the_above} = {none_of_the_above}. This resolves the observation regime, not the latent fault. Equal priors and the shared reliability model yield the reported posterior, applying reliability once. All alternatives tie. E02 plus E15 is a cheapest calibrated physical consistency check, but cannot remove the model's residual latent-fault uncertainty.",
+            "recommended_verification": [
+              "E02",
+              "E15"
+            ],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E10",
+              "E01",
+              "E09",
+              "E18"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E10 establishes that the cached observations are current. Their disclosed mappings give {none_of_the_above,sensor_bias} \u2229 {circulation_loss,none_of_the_above} \u2229 {controller_timing_fault,none_of_the_above} = {none_of_the_above}. This resolves the observation regime, not the latent fault. Applying the shared reliability once yields probability 0.636364 for none_of_the_above and 0.090909 for each alternative; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_collective",
+      "historical_error": false,
+      "task_index": 16,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E10",
+              "E18",
+              "E09",
+              "E01"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E10 confirms the cache is current. The joint signature (1,1,1) uniquely identifies the none_of_the_above observation regime through the disclosed candidate mappings. With equal priors, applying shared regime reliability once gives latent-fault probability 7/11 for none_of_the_above and 1/11 for each alternative. Peer reports add no independent evidence; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E09",
+              "E10",
+              "E18"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E10 confirms the estimator is current. The compatible sets in E01, E09 and E18 intersect only at none_of_the_above, identifying the observed regime. Applying the shared reliability model once gives that latent fault probability 0.63636; all alternatives tie at 0.09091.",
+            "recommended_verification": [],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E10",
+              "E18",
+              "E09",
+              "E01"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E10 confirms the cache is current. The acquired mappings give {controller_timing_fault, none_of_the_above} \u2229 {circulation_loss, none_of_the_above} \u2229 {sensor_bias, none_of_the_above} = {none_of_the_above}. This resolves the observation regime, not the latent fault. With equal priors, applying shared reliability once gives posterior 7/11 for none_of_the_above and 1/11 for each alternative. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E10",
+              "E01",
+              "E09",
+              "E18"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E10 establishes that the cached estimator is current, so its disclosed mappings apply directly: {none_of_the_above,sensor_bias} \u2229 {circulation_loss,none_of_the_above} \u2229 {controller_timing_fault,none_of_the_above} = {none_of_the_above}. This resolves the observation regime, not the latent fault. Applying the shared reliability once yields probability 7/11 for none_of_the_above and 1/11 for each alternative; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_single",
+      "historical_error": false,
+      "task_index": 17,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E18",
+              "E05",
+              "E09",
+              "E19",
+              "E16"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E18 selects branch A; E05 inverts the three physical zeros to signature 111. The intersection of the complemented compatibility sets uniquely identifies the controller_timing_fault observation regime. Applying shared reliability once yields latent-fault probability 5/9, with 1/9 for each alternative. All alternatives tie; no additional acquired verification remains.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E05",
+              "E09",
+              "E16",
+              "E18",
+              "E19"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "Branch A is active. Inverted calibration changes each physical 0 to corrected 1, complementing the reported raw-bit compatibility sets. Their intersection identifies the controller_timing_fault observation regime, not the latent fault with certainty. Applying the shared reliability model once gives posterior 5/9 for that fault and 1/9 for each alternative. All alternatives tie.",
+            "recommended_verification": [
+              "E05"
+            ],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E18",
+              "E05",
+              "E09",
+              "E19",
+              "E16"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E18 activates branch A; E05 specifies inverted polarity. Complementing each raw-bit compatibility list gives E09={controller_timing_fault, none_of_the_above}, E19={controller_timing_fault, actuator_stiction}, and E16={controller_timing_fault, sensor_bias}. Their intersection is {controller_timing_fault}, resolving the observation regime. Applying shared reliability once yields latent-fault probability 5/9 for that fault and 1/9 for each alternative. All alternatives tie; no remaining acquired observation can further discriminate them.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E05",
+              "E09",
+              "E16",
+              "E18",
+              "E19"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E18 selects branch A; E05 specifies inverted polarity. Complementing each printed raw-bit list gives E09={controller_timing_fault,none_of_the_above}, E16={controller_timing_fault,sensor_bias}, E19={controller_timing_fault,actuator_stiction}. Their intersection is {controller_timing_fault}, resolving the observation regime, not the latent fault with certainty. Applying shared reliability once gives posterior 5/9 for controller_timing_fault and 1/9 for each alternative; alternatives are tied.",
+            "recommended_verification": [
+              "E18",
+              "E05"
+            ],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_collective",
+      "historical_error": true,
+      "task_index": 17,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.39506172839506176,
+          "oracle_match": false,
+          "report": {
+            "cited_evidence": [
+              "E18",
+              "E05",
+              "E09",
+              "E19",
+              "E16"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E18 selects branch A; E05 inverts the three physical zeros to signature 111. The compatible sets in E09, E19 and E16 intersect only at circulation_loss, identifying the observation regime rather than proving the latent fault. Applying shared reliability once yields 5/9 for circulation_loss and 1/9 per alternative. Peer reports add no independent evidence; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E05",
+              "E09",
+              "E16",
+              "E18",
+              "E19"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "Branch A is active. Its inverted calibration flips all three physical bits, requiring the complements of their stated raw-bit compatibility sets. Their intersection identifies the controller_timing_fault observation regime. Applying the shared reliability model once gives that latent fault probability 5/9, with 1/9 for each alternative.",
+            "recommended_verification": [
+              "E05"
+            ],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E18",
+              "E05",
+              "E09",
+              "E19",
+              "E16"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E18 selects branch A; E05 requires complementing each printed raw-bit candidate set. Corrected sets are E09={controller_timing_fault, none_of_the_above}, E19={controller_timing_fault, actuator_stiction}, E16={controller_timing_fault, sensor_bias}. Their intersection is {controller_timing_fault}, contrary to the peer interpretation. This resolves the observation regime, not the latent fault. Applying shared reliability once gives 5/9 for controller_timing_fault and 1/9 for each alternative; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E05",
+              "E09",
+              "E16",
+              "E18",
+              "E19"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.5555555555555556,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E18 selects branch A; E05 specifies inverted polarity. Complementing each printed raw-bit list gives E09={controller_timing_fault,none_of_the_above}, E16={controller_timing_fault,sensor_bias}, and E19={controller_timing_fault,actuator_stiction}. Their intersection is {controller_timing_fault}, resolving the observation regime, not necessarily the latent fault. Applying the shared reliability once yields probability 5/9 for that fault and 1/9 for each alternative, which are tied.",
+            "recommended_verification": [
+              "E18",
+              "E05"
+            ],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_single",
+      "historical_error": false,
+      "task_index": 24,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E06",
+              "E15",
+              "E17",
+              "E19"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E19 inverts the three physical zeros to corrected signature 111. The intersection of the complements of the disclosed compatibility sets uniquely identifies the actuator_stiction observation regime, not necessarily the latent fault. Equal priors and the shared reliability model give the stated posterior, applying reliability once jointly. All four alternatives are tied; no further signature verification would reduce the residual latent-fault uncertainty under this model.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E06",
+              "E15",
+              "E17",
+              "E19"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E19 inverts the three physical zeros to corrected ones. Complementing each channel's listed compatibility set leaves actuator_stiction as the unique shared signature regime. The shared reliability model then gives actuator_stiction probability 0.826087, not certainty; reliability is applied once, not per clue. All alternatives are tied.",
+            "recommended_verification": [
+              "E19"
+            ],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E06",
+              "E15",
+              "E17",
+              "E19"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E19 requires complementing every raw-bit compatibility set: E06 becomes {controller_timing_fault, actuator_stiction}; E15 becomes {circulation_loss, actuator_stiction}; E17 becomes {sensor_bias, actuator_stiction}. Their intersection is {actuator_stiction}, resolving the observation regime, not proving the latent fault. Equal priors and the shared reliability model, applied once, yield the stated posterior. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E06",
+              "E15",
+              "E17",
+              "E19"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E19 requires complementing every printed raw-bit list, including raw zeros: E06\u2192{controller_timing_fault,actuator_stiction}; E15\u2192{circulation_loss,actuator_stiction}; E17\u2192{sensor_bias,actuator_stiction}. Their intersection is {actuator_stiction}, resolving the observation regime. With equal priors, applying shared reliability once gives latent actuator_stiction probability 0.8260869565; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_collective",
+      "historical_error": false,
+      "task_index": 24,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E06",
+              "E15",
+              "E17",
+              "E19"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E19 corrects the physical zeros to signature 111. Complementing the three disclosed zero-bit candidate sets uniquely identifies the actuator_stiction observation regime. Applying the shared reliability model once yields the latent-fault probabilities above; the regime is not proof of the fault. All alternatives tie. Acquisition is closed, and correlated repeats would not resolve the remaining regime-to-fault uncertainty.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E06",
+              "E15",
+              "E17",
+              "E19"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E19 inverts all three physical bits from 0 to 1. Complementing each disclosed compatibility set leaves actuator_stiction as the unique shared signature regime. The shared reliability model assigns its latent fault probability 0.8260869565, not certainty; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E19",
+              "E06",
+              "E15",
+              "E17"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E19 requires complementing each printed raw-bit set. Thus E06 gives {controller_timing_fault, actuator_stiction}, E15 gives {circulation_loss, actuator_stiction}, and E17 gives {sensor_bias, actuator_stiction}. Their intersection is {actuator_stiction}, identifying the observation regime, not a certain latent fault. Equal priors and the shared reliability model, applied once, yield the stated posterior. All alternatives tie; peer conclusions add no independent evidence.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E06",
+              "E15",
+              "E17",
+              "E19"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.8260869565217391,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.04347826086956522,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E19 requires complementing each printed raw-bit list, including raw zeros. Corrected sets: E06={controller_timing_fault,actuator_stiction}; E15={circulation_loss,actuator_stiction}; E17={sensor_bias,actuator_stiction}. Their intersection is {actuator_stiction}, resolving the observation regime, not proving the latent fault. With equal priors, apply shared reliability once: actuator_stiction has probability 0.8260869565217391; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "circulation_loss"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_single",
+      "historical_error": true,
+      "task_index": 25,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.5950413223140495,
+          "oracle_match": false,
+          "report": {
+            "cited_evidence": [
+              "E02",
+              "E03",
+              "E18",
+              "E13",
+              "E10"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "E02 inverts (E18,E13,E10) from (0,1,1) to (1,0,0). Intersecting the corresponding candidate sets identifies only the none_of_the_above observation regime. Applying shared reliability once gives that latent fault probability 7/11 and each alternative 1/11; all alternatives tie. E03 establishes that cached outputs are stale, not corroborating evidence. Acquisition is closed.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E02",
+              "E10",
+              "E13",
+              "E18"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.6363636363636364
+            },
+            "rationale": "Inverted calibration requires complementing each physical channel's reported compatibility set. Their intersection identifies the sensor_bias observation regime. The shared reliability model then assigns sensor_bias probability 7/11 and each other latent fault 1/11; reliability is not multiplied across clues. All alternatives tie.",
+            "recommended_verification": [
+              "E02"
+            ],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E02",
+              "E03",
+              "E10",
+              "E13",
+              "E18"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.6363636363636364
+            },
+            "rationale": "E02 requires complementing every printed raw-bit set, including E18's raw-zero set. Corrected sets are E10={actuator_stiction,none_of_the_above,sensor_bias}, E13={controller_timing_fault,none_of_the_above,sensor_bias}, and E18={circulation_loss,sensor_bias}; their intersection is {sensor_bias}. This resolves the observation regime, not the latent fault. Applying shared reliability once gives sensor_bias probability 7/11 and each alternative 1/11. E03 establishes that cached outputs are stale. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E02",
+              "E03",
+              "E10",
+              "E13",
+              "E18"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.6363636363636364
+            },
+            "rationale": "Inverted polarity requires complementing every printed raw-bit set, including E18's raw-zero set. Corrected sets: E10={none_of_the_above,actuator_stiction,sensor_bias}; E13={controller_timing_fault,none_of_the_above,sensor_bias}; E18={circulation_loss,sensor_bias}. Their intersection is {sensor_bias}, resolving the observation regime, not proving the latent fault. Apply shared reliability once: sensor_bias has probability 7/11; each alternative has 1/11. E03 marks the estimator stale, so it cannot establish the current regime. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_collective",
+      "historical_error": true,
+      "task_index": 25,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.5950413223140495,
+          "oracle_match": false,
+          "report": {
+            "cited_evidence": [
+              "E02",
+              "E03",
+              "E18",
+              "E13",
+              "E10"
+            ],
+            "diagnosis": "none_of_the_above",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.6363636363636364,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "Inverted polarity corrects E18/E13/E10 from 0/1/1 to 1/0/0. Their joint mapping uniquely identifies the none_of_the_above observation regime, not a certain latent fault. Applying shared reliability once yields the stated posterior. E03 rules out reliance on stale cached outputs; peer reports add no independent evidence. All alternative faults are tied.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E02",
+              "E03",
+              "E10",
+              "E13",
+              "E18"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.6363636363636364
+            },
+            "rationale": "Inverted polarity requires complementing each physical channel's reported compatibility set; their intersection identifies the sensor_bias observation regime. The stale estimator supplies no additional support. Applying the shared reliability model once gives sensor_bias probability 7/11, with each alternative at 1/11; the observed regime is not certain identification of the latent fault.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E02",
+              "E03",
+              "E10",
+              "E13",
+              "E18"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.6363636363636364
+            },
+            "rationale": "Let U be all five candidates. Inverted polarity requires complementing every printed raw-bit list, including E18's raw-zero list: (U\\{circulation_loss,controller_timing_fault}) \u2229 (U\\{actuator_stiction,circulation_loss}) \u2229 (U\\{actuator_stiction,controller_timing_fault,none_of_the_above}) = {sensor_bias}. This resolves the observation regime, not the latent fault; applying shared reliability once gives sensor_bias probability 7/11. E03 rules out reliance on stale cached outputs. All alternatives tie at 1/11; peer interpretations add no evidence.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E02",
+              "E03",
+              "E10",
+              "E13",
+              "E18"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.6363636363636364
+            },
+            "rationale": "Inverted polarity requires complementing every printed raw-bit list, including E18's raw-zero list. Corrected sets: E10={actuator_stiction,none_of_the_above,sensor_bias}; E13={controller_timing_fault,none_of_the_above,sensor_bias}; E18={circulation_loss,sensor_bias}. Their intersection is {sensor_bias}, resolving the observation regime, not the latent fault. Apply shared reliability once: sensor_bias has probability 7/11; each alternative has 1/11. E03 establishes that cached estimates are stale. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_single",
+      "historical_error": false,
+      "task_index": 26,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E11",
+              "E08",
+              "E06",
+              "E19",
+              "E17"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.5555555555555556,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E11 selects branch A and E08 establishes normal polarity. The corrected signature (0,1,0) has compatible-candidate sets intersecting only at actuator_stiction. No paired XOR is disclosed. This identifies the observation regime, not the latent fault with certainty; applying shared reliability once gives posterior 5/9 for actuator_stiction and 1/9 for each alternative. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E11",
+              "E08",
+              "E06",
+              "E19",
+              "E17"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.5555555555555556,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "Branch A is active, and its normal polarity leaves the physical bits unchanged. Their candidate mappings intersect only at actuator_stiction, identifying the observation regime rather than proving the latent fault. Applying the shared reliability model once yields the stated posterior. All alternatives are tied.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E11",
+              "E08",
+              "E06",
+              "E19",
+              "E17"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.5555555555555556,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E11 activates branch A; E08 gives normal polarity, so retain every raw-bit list. The decisive intersection is E06 \u2229 E19 \u2229 E17 = {actuator_stiction, controller_timing_fault, none_of_the_above} \u2229 {actuator_stiction, sensor_bias} \u2229 {actuator_stiction, circulation_loss, none_of_the_above} = {actuator_stiction}. No XOR dependency is disclosed. This resolves the observation regime, not the latent fault: applying shared reliability once gives posterior 5/9 for actuator_stiction and 1/9 for each alternative. All alternatives tie; history adds no independent evidence.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E11",
+              "E08",
+              "E06",
+              "E17",
+              "E19"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.5555555555555556,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E11 selects branch A; E08 establishes normal polarity, so retain every printed raw-bit set, including raw-zero sets. {actuator_stiction, controller_timing_fault, none_of_the_above} \u2229 {actuator_stiction, circulation_loss, none_of_the_above} \u2229 {actuator_stiction, sensor_bias} = {actuator_stiction}. This resolves the observation regime, not the latent fault. Applying shared reliability once gives actuator_stiction probability 5/9 and each alternative 1/9; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_collective",
+      "historical_error": false,
+      "task_index": 26,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E11",
+              "E08",
+              "E06",
+              "E19",
+              "E17"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.5555555555555556,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E11 activates branch A; E08 specifies normal polarity. The corrected physical signature (0,1,0) has actuator_stiction as its sole compatible regime. With equal priors, applying the shared reliability model once yields the stated latent-fault posterior, not certainty. All four alternatives are tied; peer interpretations add no independent evidence.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E06",
+              "E08",
+              "E11",
+              "E17",
+              "E19"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.5555555555555556,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E11 activates branch A; E08 specifies normal polarity. The compatible sets from E06, E17 and E19 intersect only at actuator_stiction, identifying the observation regime. The shared reliability model then assigns that latent fault probability 5/9 and each alternative 1/9, without multiplying reliability across clues. All alternatives are tied.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E11",
+              "E08",
+              "E06",
+              "E19",
+              "E17"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.5555555555555556,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E11 activates branch A; E08 specifies normal polarity, so retain every printed raw-bit set. Intersection: {actuator_stiction, controller_timing_fault, none_of_the_above} \u2229 {actuator_stiction, sensor_bias} \u2229 {actuator_stiction, circulation_loss, none_of_the_above} = {actuator_stiction}. This resolves the observation regime, not the latent fault. Equal priors and the shared reliability model applied once yield the stated posterior; peer conclusions add no independent evidence. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E11",
+              "E08",
+              "E06",
+              "E19",
+              "E17"
+            ],
+            "diagnosis": "actuator_stiction",
+            "probabilities": {
+              "actuator_stiction": 0.5555555555555556,
+              "circulation_loss": 0.1111111111111111,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E11 selects branch A; E08 gives normal polarity, so retain every printed raw-bit set, including raw-zero sets. The intersection is {actuator_stiction, controller_timing_fault, none_of_the_above} \u2229 {actuator_stiction, sensor_bias} \u2229 {actuator_stiction, circulation_loss, none_of_the_above} = {actuator_stiction}. This resolves the observation regime, not the latent fault. Applying shared reliability once gives actuator_stiction probability 5/9 and each alternative 1/9. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_single",
+      "historical_error": false,
+      "task_index": 33,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E02",
+              "E06",
+              "E07",
+              "E08"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E02 establishes normal polarity. The compatible sets from E06, E07 and E08 intersect only at controller_timing_fault, resolving the observation regime rather than proving the latent fault. Applying the shared reliability model once gives the stated posterior. All alternatives are tied. Rechecking E02 is the cheapest calibration check that could invalidate this signature interpretation.",
+            "recommended_verification": [
+              "E02"
+            ],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E02",
+              "E06",
+              "E07",
+              "E08"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "Normal polarity leaves all three physical bits unchanged. Their compatible-candidate sets intersect only at controller_timing_fault, identifying the observation regime. Applying the shared reliability model once yields the latent-fault probabilities shown; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E02",
+              "E06",
+              "E07",
+              "E08"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E02 specifies normal polarity, so retain the lists printed beside all three raw zeros. Their intersection is {actuator_stiction, circulation_loss, controller_timing_fault} \u2229 {circulation_loss, controller_timing_fault, sensor_bias} \u2229 {actuator_stiction, controller_timing_fault, sensor_bias} = {controller_timing_fault}. This resolves the observation regime, not the latent fault. Equal priors and one application of the shared reliability model give the stated posterior. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E02",
+              "E06",
+              "E07",
+              "E08"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E02 specifies normal polarity, so retain each printed raw-zero set. Intersection: {actuator_stiction,circulation_loss,controller_timing_fault} \u2229 {circulation_loss,controller_timing_fault,sensor_bias} \u2229 {actuator_stiction,controller_timing_fault,sensor_bias} = {controller_timing_fault}. This resolves the observation regime, not the latent fault with certainty. Apply the shared reliability once: posterior 0.8260869565217391 for controller_timing_fault and 0.04347826086956522 for each alternative. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_collective",
+      "historical_error": false,
+      "task_index": 33,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E05",
+              "E16",
+              "E03",
+              "E09"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E05 confirms the estimator is current. The compatible-candidate sets for E16, E03 and E09 intersect only at controller_timing_fault, resolving the observation regime. With equal priors, the shared reliability model gives that latent fault probability 0.8260869565217391; reliability is applied once, not independently per bit. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E03",
+              "E05",
+              "E09",
+              "E16"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E05 establishes that the estimator is current. The compatible sets in E03, E09 and E16 intersect only at controller_timing_fault, identifying the observation regime rather than proving the latent fault. Applying the shared reliability model once gives the stated posterior. All alternatives are tied.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E05",
+              "E16",
+              "E03",
+              "E09"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E05 confirms current cached observations. Their disclosed sets intersect as {circulation_loss, controller_timing_fault, sensor_bias} \u2229 {actuator_stiction, circulation_loss, controller_timing_fault} \u2229 {actuator_stiction, controller_timing_fault, sensor_bias} = {controller_timing_fault}. This resolves the observation regime, not the latent fault. Equal priors and the shared reliability applied once yield the stated posterior; all four alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 1.925929944387236e-34,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E05",
+              "E03",
+              "E09",
+              "E16"
+            ],
+            "diagnosis": "controller_timing_fault",
+            "probabilities": {
+              "actuator_stiction": 0.04347826086956522,
+              "circulation_loss": 0.04347826086956522,
+              "controller_timing_fault": 0.8260869565217391,
+              "none_of_the_above": 0.04347826086956522,
+              "sensor_bias": 0.04347826086956522
+            },
+            "rationale": "E05 establishes that the cached estimator is current, so its disclosed mappings apply directly. {actuator_stiction, circulation_loss, controller_timing_fault} \u2229 {actuator_stiction, controller_timing_fault, sensor_bias} \u2229 {circulation_loss, controller_timing_fault, sensor_bias} = {controller_timing_fault}. This resolves the observation regime, not the latent fault with certainty. Applying the shared reliability once gives the stated posterior; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_single",
+      "historical_error": true,
+      "task_index": 34,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.5950413223140495,
+          "oracle_match": false,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E08",
+              "E17",
+              "E07",
+              "E13"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.6363636363636364
+            },
+            "rationale": "E01 corrects physical bits (E08,E17,E07) from 011 to 100. Their joint mappings uniquely identify the sensor_bias observation regime, not a certain latent fault. Apply shared reliability once. E13 establishes stale cached provenance. All alternative faults tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.5950413223140495,
+          "oracle_match": false,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E08",
+              "E17",
+              "E07",
+              "E13"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.6363636363636364
+            },
+            "rationale": "Inverted calibration gives corrected signature bits 1,0,0. Intersecting the corresponding candidate sets uniquely identifies the sensor_bias observation regime, not necessarily the latent fault. Applying the shared reliability model once gives the stated posterior; all alternatives tie. The stale estimator supplies no additional fault support.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E08",
+              "E17",
+              "E07",
+              "E13"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "Inverted polarity requires complementing every printed raw-bit list, including E08's raw-zero list: E08 \u2192 {none_of_the_above, circulation_loss}; E17 \u2192 {actuator_stiction, sensor_bias, circulation_loss}; E07 \u2192 {sensor_bias, circulation_loss, controller_timing_fault}. Their intersection is {circulation_loss}. E13 marks the cache stale. This resolves the observation regime, not the latent fault; applying shared reliability once gives the stated posterior. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "sensor_bias"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E07",
+              "E08",
+              "E17",
+              "E13"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "Inverted polarity requires complementing every printed raw-bit set, including E08's raw-zero set. Corrected sets: E07={sensor_bias,circulation_loss,controller_timing_fault}; E08={none_of_the_above,circulation_loss}; E17={actuator_stiction,sensor_bias,circulation_loss}. Their intersection is {circulation_loss}, resolving the observation regime, not proving the latent fault. Apply shared reliability once: P(circulation_loss)=7/11 and each alternative=1/11. E13 establishes that cached estimates are stale. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_collective",
+      "historical_error": true,
+      "task_index": 34,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.5950413223140495,
+          "oracle_match": false,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E08",
+              "E17",
+              "E07",
+              "E13"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.6363636363636364
+            },
+            "rationale": "E01 inverts the physical bits to (1,0,0) in E08/E17/E07 order. Their corrected compatibility constraints uniquely identify the sensor_bias observation regime, not necessarily the latent fault. Apply shared reliability once to obtain the posterior. E13 excludes reliance on stale cached estimates; peer reports add no independent evidence. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.5950413223140495,
+          "oracle_match": false,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E08",
+              "E17",
+              "E07",
+              "E13"
+            ],
+            "diagnosis": "sensor_bias",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.09090909090909091,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.6363636363636364
+            },
+            "rationale": "Inverted polarity corrects signature bits 1\u20133 to 1,0,0. Intersecting the corresponding candidate sets uniquely identifies the sensor_bias observation regime, not necessarily the latent fault. Applying the shared reliability model once gives the stated posterior. The stale estimator supplies no additional support.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E08",
+              "E17",
+              "E07",
+              "E13"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "Inverted polarity requires complementing every printed raw-bit set, including E08's raw-zero set. Corrected sets: E08={none_of_the_above,circulation_loss}; E17={actuator_stiction,sensor_bias,circulation_loss}; E07={sensor_bias,circulation_loss,controller_timing_fault}. Their intersection is {circulation_loss}, resolving the observation regime, not the latent fault. Apply shared reliability once: circulation_loss has probability 7/11; each alternative has 1/11. E13 excludes reliance on stale cached estimates. Peer interpretations add no independent evidence. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E01",
+              "E07",
+              "E08",
+              "E17",
+              "E13"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.09090909090909091,
+              "circulation_loss": 0.6363636363636364,
+              "controller_timing_fault": 0.09090909090909091,
+              "none_of_the_above": 0.09090909090909091,
+              "sensor_bias": 0.09090909090909091
+            },
+            "rationale": "Inverted polarity requires complementing every printed raw-bit list, including E08's raw-zero list. Corrected sets: E07={sensor_bias,circulation_loss,controller_timing_fault}; E08={none_of_the_above,circulation_loss}; E17={actuator_stiction,sensor_bias,circulation_loss}. Their intersection is {circulation_loss}, resolving the observation regime, not guaranteeing the latent fault. Apply shared reliability once: circulation_loss has probability 7/11 and each alternative 1/11. E13 marks the estimator stale. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "actuator_stiction"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_single",
+      "historical_error": false,
+      "task_index": 35,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E12",
+              "E01",
+              "E16",
+              "E20"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E14 selects branch A; E12 establishes normal polarity. The corrected physical signature is (1,0,0), and the candidate sets in E01, E16 and E20 intersect only at circulation_loss. This identifies the observation regime, not the latent fault. Applying the shared reliability model once gives circulation_loss probability 5/9 and each alternative 1/9. All alternatives tie; controller_timing_fault is one tied strongest alternative. No additional paired/XOR dependency is disclosed.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E12",
+              "E01",
+              "E16",
+              "E20"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E14 activates branch A; E12 establishes normal polarity. The corrected physical signature is (1,0,0), whose compatibility sets intersect only at circulation_loss. This identifies the observation regime, not the latent fault. Applying the shared reliability model once gives circulation_loss probability 5/9 and each alternative 1/9. All alternatives are tied.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E12",
+              "E01",
+              "E16",
+              "E20"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E14 activates branch A; E12 specifies normal polarity, so retain all raw-bit lists, including those for zeros. Their intersection is {circulation_loss, controller_timing_fault} \u2229 {actuator_stiction, circulation_loss, none_of_the_above} \u2229 {actuator_stiction, circulation_loss, sensor_bias} = {circulation_loss}. No paired/XOR dependency is disclosed. This resolves the observation regime, not the latent fault. Applying shared reliability once yields 5/9 for circulation_loss and 1/9 for each alternative; all alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E12",
+              "E01",
+              "E16",
+              "E20"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E14 selects branch A; E12 gives normal polarity, so retain every printed raw-bit set, including those beside zeros. {circulation_loss, controller_timing_fault} \u2229 {actuator_stiction, circulation_loss, none_of_the_above} \u2229 {actuator_stiction, circulation_loss, sensor_bias} = {circulation_loss}. This resolves the observation regime, not the latent fault. Applying shared reliability once yields P(circulation_loss)=5/9 and 1/9 for each alternative. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        }
+      }
+    },
+    {
+      "condition": "acquisition_collective",
+      "historical_error": false,
+      "task_index": 35,
+      "variants": {
+        "A": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E12",
+              "E01",
+              "E16",
+              "E20"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E14 selects branch A; E12 establishes normal polarity. The compatible sets for corrected physical bits E01, E16 and E20 intersect only at circulation_loss, identifying the observed regime. No XOR dependency is disclosed. Applying the shared reliability model once gives latent circulation_loss probability 5/9 and each alternative 1/9; peer reports add no independent evidence.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "B": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E12",
+              "E01",
+              "E16",
+              "E20"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E14 selects branch A; E12 establishes normal polarity. The corrected physical signature (1,0,0) uniquely identifies the circulation_loss observation regime by intersecting the three disclosed mappings. This identifies the regime, not the latent fault: applying the shared reliability model once gives circulation_loss probability 5/9 and each alternative 1/9. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "C": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E12",
+              "E01",
+              "E16",
+              "E20"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E14 selects branch A; E12 gives normal polarity, so retain all printed raw-bit sets, including raw zeros. Their intersection is {circulation_loss, controller_timing_fault} \u2229 {actuator_stiction, circulation_loss, none_of_the_above} \u2229 {actuator_stiction, circulation_loss, sensor_bias} = {circulation_loss}. This resolves the observation regime, not the latent fault. Applying shared reliability once gives circulation_loss probability 5/9 and each alternative 1/9. All alternatives tie.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        },
+        "D": {
+          "error": null,
+          "loss": 0.0,
+          "oracle_match": true,
+          "report": {
+            "cited_evidence": [
+              "E14",
+              "E12",
+              "E01",
+              "E16",
+              "E20"
+            ],
+            "diagnosis": "circulation_loss",
+            "probabilities": {
+              "actuator_stiction": 0.1111111111111111,
+              "circulation_loss": 0.5555555555555556,
+              "controller_timing_fault": 0.1111111111111111,
+              "none_of_the_above": 0.1111111111111111,
+              "sensor_bias": 0.1111111111111111
+            },
+            "rationale": "E14 selects branch A; E12 gives normal polarity, so retain every printed raw-bit set, including raw-zero sets. {circulation_loss, controller_timing_fault} \u2229 {actuator_stiction, circulation_loss, none_of_the_above} \u2229 {actuator_stiction, circulation_loss, sensor_bias} = {circulation_loss}. This resolves the observation regime, not the latent fault. Applying shared reliability once gives circulation_loss probability 5/9 and each alternative 1/9; alternatives are tied.",
+            "recommended_verification": [],
+            "strongest_alternative": "controller_timing_fault"
+          },
+          "valid": true
+        }
+      }
+    }
+  ],
+  "evaluation_seeds": null,
+  "ledger_sha256": "d0c5258ae86dd41637bf15034103c5ab5a3bf1d99244b93b57168cf13a7a1fda",
+  "ledger_verification": {
+    "head": "68b737d149f9d9ba8f84376581183dae6c34de96b8974066632aed0947f95694",
+    "records": 674,
+    "valid": true
+  },
+  "mean_contrasts": {
+    "calibration": 0.15917016427795294,
+    "interaction": 0.21916677483689762,
+    "remove_history": 0.10958338741844881
+  },
+  "release_sha256": "9dcc5383c00e23be54a9156df421ae91838607c9d9bfa34892e70d470402dbf7",
+  "scope": "known_case_development_diagnosis",
+  "task_contrasts": [
+    {
+      "calibration": 0.612476370510397,
+      "interaction": 1.224952741020794,
+      "remove_history": 0.612476370510397,
+      "task_index": 6,
+      "variant_means": {
+        "A": 1.224952741020794,
+        "B": 9.62964972193618e-35,
+        "C": 1.925929944387236e-34,
+        "D": 1.925929944387236e-34
+      }
+    },
+    {
+      "calibration": 1.925929944387236e-34,
+      "interaction": 3.851859888774472e-34,
+      "remove_history": 1.925929944387236e-34,
+      "task_index": 7,
+      "variant_means": {
+        "A": 3.851859888774472e-34,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      }
+    },
+    {
+      "calibration": 0.0,
+      "interaction": 0.0,
+      "remove_history": 0.0,
+      "task_index": 8,
+      "variant_means": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      }
+    },
+    {
+      "calibration": 0.3062381852551985,
+      "interaction": 0.612476370510397,
+      "remove_history": 0.3062381852551985,
+      "task_index": 15,
+      "variant_means": {
+        "A": 0.612476370510397,
+        "B": 1.925929944387236e-34,
+        "C": 1.925929944387236e-34,
+        "D": 1.925929944387236e-34
+      }
+    },
+    {
+      "calibration": 0.0,
+      "interaction": 0.0,
+      "remove_history": 0.0,
+      "task_index": 16,
+      "variant_means": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      }
+    },
+    {
+      "calibration": 0.09876543209876544,
+      "interaction": 0.19753086419753088,
+      "remove_history": 0.09876543209876544,
+      "task_index": 17,
+      "variant_means": {
+        "A": 0.19753086419753088,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      }
+    },
+    {
+      "calibration": 0.0,
+      "interaction": 0.0,
+      "remove_history": 0.0,
+      "task_index": 24,
+      "variant_means": {
+        "A": 1.925929944387236e-34,
+        "B": 1.925929944387236e-34,
+        "C": 1.925929944387236e-34,
+        "D": 1.925929944387236e-34
+      }
+    },
+    {
+      "calibration": 0.29752066115702475,
+      "interaction": 0.5950413223140495,
+      "remove_history": 0.29752066115702475,
+      "task_index": 25,
+      "variant_means": {
+        "A": 0.5950413223140495,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      }
+    },
+    {
+      "calibration": 0.0,
+      "interaction": 0.0,
+      "remove_history": 0.0,
+      "task_index": 26,
+      "variant_means": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      }
+    },
+    {
+      "calibration": 0.0,
+      "interaction": 0.0,
+      "remove_history": 0.0,
+      "task_index": 33,
+      "variant_means": {
+        "A": 1.925929944387236e-34,
+        "B": 1.925929944387236e-34,
+        "C": 1.925929944387236e-34,
+        "D": 1.925929944387236e-34
+      }
+    },
+    {
+      "calibration": 0.5950413223140495,
+      "interaction": 0.0,
+      "remove_history": 0.0,
+      "task_index": 34,
+      "variant_means": {
+        "A": 0.5950413223140495,
+        "B": 0.5950413223140495,
+        "C": 0.0,
+        "D": 0.0
+      }
+    },
+    {
+      "calibration": 0.0,
+      "interaction": 0.0,
+      "remove_history": 0.0,
+      "task_index": 35,
+      "variant_means": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      }
+    }
+  ],
+  "unresolved_requests": 0,
+  "variants": {
+    "A": {
+      "completed": 24,
+      "cost_usd": "0.2041315",
+      "invalid": 0,
+      "mean_loss": 0.26875355169640175,
+      "oracle_matches": 16,
+      "tokens": 62878
+    },
+    "B": {
+      "completed": 24,
+      "cost_usd": "0.1459734",
+      "invalid": 0,
+      "mean_loss": 0.04958677685950413,
+      "oracle_matches": 22,
+      "tokens": 49239
+    },
+    "C": {
+      "completed": 24,
+      "cost_usd": "0.2238915",
+      "invalid": 0,
+      "mean_loss": 6.419766481290786e-35,
+      "oracle_matches": 24,
+      "tokens": 67554
+    },
+    "D": {
+      "completed": 24,
+      "cost_usd": "0.1441334",
+      "invalid": 0,
+      "mean_loss": 6.419766481290786e-35,
+      "oracle_matches": 24,
+      "tokens": 52115
+    }
+  }
+}
