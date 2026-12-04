@@ -1,0 +1,1779 @@
+{
+  "automatic_promotion": false,
+  "episodes": [
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "episode_index": 0,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "e254b2f34b0255f6155f257a1b78b82044b31f5c847af3e9fc6aa70c4aa69e3a",
+      "solver_cpu_seconds": 4.72830000006752e-05,
+      "solver_wall_seconds": 4.903700028080493e-05,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-c53f1fca6a8a363b2951769d",
+      "task_index": 23
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "episode_index": 1,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "e254b2f34b0255f6155f257a1b78b82044b31f5c847af3e9fc6aa70c4aa69e3a",
+      "solver_cpu_seconds": 2.5705999998848483e-05,
+      "solver_wall_seconds": 2.6115001674043015e-05,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-c53f1fca6a8a363b2951769d",
+      "task_index": 23
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "episode_index": 2,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "8c28572660fe128b93238f20d2d9488e06fa067c67b853afe30c959ad90660a9",
+      "solver_cpu_seconds": 1.7957000000734524e-05,
+      "solver_wall_seconds": 1.8184000509791076e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-6d0010ecea67f561cf71c236",
+      "task_index": 3
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "episode_index": 3,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "8c28572660fe128b93238f20d2d9488e06fa067c67b853afe30c959ad90660a9",
+      "solver_cpu_seconds": 1.6293999998140407e-05,
+      "solver_wall_seconds": 1.6415000573033467e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-6d0010ecea67f561cf71c236",
+      "task_index": 3
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "episode_index": 4,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "1e3c03d1813c97cc34df999732d494fd4cb597380a56a8fa3a3ca47ad38b83e2",
+      "solver_cpu_seconds": 1.629400000169312e-05,
+      "solver_wall_seconds": 1.6491998394485563e-05,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-1ba8ddaaf0581f5c860c5e56",
+      "task_index": 20
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "episode_index": 5,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "1e3c03d1813c97cc34df999732d494fd4cb597380a56a8fa3a3ca47ad38b83e2",
+      "solver_cpu_seconds": 1.5927999999831854e-05,
+      "solver_wall_seconds": 1.614099892321974e-05,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-1ba8ddaaf0581f5c860c5e56",
+      "task_index": 20
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "episode_index": 6,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "2a9da1ebdf61ff601e7593d58dded08b7fe7c7d9338f386135f9b244b5125990",
+      "solver_cpu_seconds": 1.4707000001834558e-05,
+      "solver_wall_seconds": 1.4790999557590112e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-513f8fce17584b828f684e06",
+      "task_index": 1
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "episode_index": 7,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "2a9da1ebdf61ff601e7593d58dded08b7fe7c7d9338f386135f9b244b5125990",
+      "solver_cpu_seconds": 1.4246999999301124e-05,
+      "solver_wall_seconds": 1.430200063623488e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-513f8fce17584b828f684e06",
+      "task_index": 1
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "episode_index": 8,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "ff96cfabc577bd5779167906052ad0dcaa9278fbd2b3995c686fc983a56c6e3e",
+      "solver_cpu_seconds": 1.467400000265684e-05,
+      "solver_wall_seconds": 1.4779001503484324e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-1c2b91c8f4429295cb09872d",
+      "task_index": 30
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "episode_index": 9,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "ff96cfabc577bd5779167906052ad0dcaa9278fbd2b3995c686fc983a56c6e3e",
+      "solver_cpu_seconds": 1.4591999999424843e-05,
+      "solver_wall_seconds": 1.4758999896002933e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-1c2b91c8f4429295cb09872d",
+      "task_index": 30
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "episode_index": 10,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "11e5651a7cdc016fbc95b4eaea0e8dcd8f5e96b5566fde6f9f0d5cd4822b8e5a",
+      "solver_cpu_seconds": 1.6204000001351915e-05,
+      "solver_wall_seconds": 1.6250000044237822e-05,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-29e97014346d4a3848597168",
+      "task_index": 21
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "episode_index": 11,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "11e5651a7cdc016fbc95b4eaea0e8dcd8f5e96b5566fde6f9f0d5cd4822b8e5a",
+      "solver_cpu_seconds": 1.552799999871013e-05,
+      "solver_wall_seconds": 1.569099913467653e-05,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-29e97014346d4a3848597168",
+      "task_index": 21
+    },
+    {
+      "accepted_posterior_loss": 1.925929944387236e-34,
+      "all_assigned_decision_loss": 1.925929944387236e-34,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "episode_index": 12,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E03",
+            "E08",
+            "E12",
+            "E19"
+          ],
+          "diagnosis": "sensor_bias",
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.8260869565217391
+          },
+          "rationale": "Pair 1: E08 XOR E03 = 0, compatible with {actuator_stiction, circulation_loss, sensor_bias}. Pair 2: E12 XOR E19 = 1, compatible with {controller_timing_fault, sensor_bias}. Intersection: {sensor_bias}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "circulation_loss"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "bbbc2a90474be83d7fcc208ae245fd7eb8c75d924f49fb28ca5b6b40c91fe81b",
+      "solver_cpu_seconds": 0.0009633050000026344,
+      "solver_wall_seconds": 0.0009626430000935216,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-55ed4a312945890b93a0bd0a",
+      "task_index": 13
+    },
+    {
+      "accepted_posterior_loss": 1.925929944387236e-34,
+      "all_assigned_decision_loss": 1.925929944387236e-34,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "episode_index": 13,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E03",
+            "E08",
+            "E12",
+            "E19"
+          ],
+          "diagnosis": "sensor_bias",
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.8260869565217391
+          },
+          "rationale": "Pair 1: E08 XOR E03 = 0, compatible with {actuator_stiction, circulation_loss, sensor_bias}. Pair 2: E12 XOR E19 = 1, compatible with {controller_timing_fault, sensor_bias}. Intersection: {sensor_bias}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "circulation_loss"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "bbbc2a90474be83d7fcc208ae245fd7eb8c75d924f49fb28ca5b6b40c91fe81b",
+      "solver_cpu_seconds": 0.0001719549999990022,
+      "solver_wall_seconds": 0.00017201700029545464,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-55ed4a312945890b93a0bd0a",
+      "task_index": 13
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "episode_index": 14,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "4f9d5106eae1e99e619cfe5e0429df164c7560ecac773930304dfecbfbd74fef",
+      "solver_cpu_seconds": 1.9403999999667576e-05,
+      "solver_wall_seconds": 1.97730005311314e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-23194a5761edbeb12eb61162",
+      "task_index": 29
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "episode_index": 15,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "4f9d5106eae1e99e619cfe5e0429df164c7560ecac773930304dfecbfbd74fef",
+      "solver_cpu_seconds": 1.6575999996604196e-05,
+      "solver_wall_seconds": 1.6703001165296882e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-23194a5761edbeb12eb61162",
+      "task_index": 29
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "episode_index": 16,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "e80b67c0e32d080706fbfa34b87d75e216e51a7a1432485023898a3a75015a07",
+      "solver_cpu_seconds": 1.556699999838429e-05,
+      "solver_wall_seconds": 1.5736000932520255e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-710aa0be9937afa1901f1272",
+      "task_index": 35
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "episode_index": 17,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "e80b67c0e32d080706fbfa34b87d75e216e51a7a1432485023898a3a75015a07",
+      "solver_cpu_seconds": 1.5674000000132082e-05,
+      "solver_wall_seconds": 1.582699769642204e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-710aa0be9937afa1901f1272",
+      "task_index": 35
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "episode_index": 18,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "626ba4ff8fb2d429ebef3b2d35193a3dda2589f6a6d212b39973ae29ca05584b",
+      "solver_cpu_seconds": 1.507300000014311e-05,
+      "solver_wall_seconds": 1.5219997294479981e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-b08b9aa0602d97b36f4d5bab",
+      "task_index": 5
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "episode_index": 19,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "626ba4ff8fb2d429ebef3b2d35193a3dda2589f6a6d212b39973ae29ca05584b",
+      "solver_cpu_seconds": 1.5052999998488303e-05,
+      "solver_wall_seconds": 1.523699756944552e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-b08b9aa0602d97b36f4d5bab",
+      "task_index": 5
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "episode_index": 20,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "c14111c3181e1b8766f0c39da371beb4ee7bf60c6ad700e4cac3026b4c7b6f98",
+      "solver_cpu_seconds": 1.4992000000546568e-05,
+      "solver_wall_seconds": 1.5203000657493249e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-b03e4ed52c66ed8b4f166f2d",
+      "task_index": 24
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "episode_index": 21,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "61562290d63d137b0f88389c459c40bd205290ffc09c3f70b6a05b926aa5feb4",
+      "solver_cpu_seconds": 1.4757000002418863e-05,
+      "solver_wall_seconds": 1.501600127085112e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-b03e4ed52c66ed8b4f166f2d",
+      "task_index": 24
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "episode_index": 22,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "16809cc4b356903acae0e850e0a7bc7dd72423ebbc2f90fbc45f95dbc220df4d",
+      "solver_cpu_seconds": 1.4769999999941774e-05,
+      "solver_wall_seconds": 1.4908000594004989e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-9fc936d353a51dd0c10d9796",
+      "task_index": 11
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "episode_index": 23,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "457140eedcb5a8575cf15e2eab5b22d8223b4e8ccf4a207c707b9f8d7cd25300",
+      "solver_cpu_seconds": 1.4542000002393252e-05,
+      "solver_wall_seconds": 1.4717003068653867e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-9fc936d353a51dd0c10d9796",
+      "task_index": 11
+    },
+    {
+      "accepted_posterior_loss": 1.925929944387236e-34,
+      "all_assigned_decision_loss": 1.925929944387236e-34,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "episode_index": 24,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E01",
+            "E02",
+            "E05",
+            "E06",
+            "E08",
+            "E09"
+          ],
+          "diagnosis": "none_of_the_above",
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.8260869565217391,
+            "sensor_bias": 0.04347826086956522
+          },
+          "rationale": "Pair 1: E09 XOR E01 = 1, compatible with {actuator_stiction, none_of_the_above}. Pair 2: E05 XOR E02 = 0, compatible with {circulation_loss, none_of_the_above, sensor_bias}. Pair 3: E06 XOR E08 = 0, compatible with {controller_timing_fault, none_of_the_above, sensor_bias}. Intersection: {none_of_the_above}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "circulation_loss"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "33023b70091d6659e808e8f718aea07ec29c639123c7ebfd63e2580c5fc49da3",
+      "solver_cpu_seconds": 0.00018833200000045736,
+      "solver_wall_seconds": 0.00018801799888024107,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-58a2921a18167518a719d794",
+      "task_index": 12
+    },
+    {
+      "accepted_posterior_loss": 1.925929944387236e-34,
+      "all_assigned_decision_loss": 1.925929944387236e-34,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "episode_index": 25,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E01",
+            "E02",
+            "E05",
+            "E09"
+          ],
+          "diagnosis": "none_of_the_above",
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.8260869565217391,
+            "sensor_bias": 0.04347826086956522
+          },
+          "rationale": "Pair 1: E09 XOR E01 = 1, compatible with {actuator_stiction, none_of_the_above}. Pair 2: E05 XOR E02 = 0, compatible with {circulation_loss, none_of_the_above, sensor_bias}. Intersection: {none_of_the_above}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "circulation_loss"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "e19619a789056917474e6a587356ad653f5a6b1b901fee11976d6e7bcec60d12",
+      "solver_cpu_seconds": 0.00016274300000063135,
+      "solver_wall_seconds": 0.00016279500050586648,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-58a2921a18167518a719d794",
+      "task_index": 12
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "episode_index": 26,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "1376f027be26b88664d1b9d8aac22ecccd307c4586587ab6e3213ff3e3b89e2f",
+      "solver_cpu_seconds": 2.4519000000111646e-05,
+      "solver_wall_seconds": 2.4897999537643045e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-921ae787417de2dd1a7a7eee",
+      "task_index": 6
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "episode_index": 27,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "1376f027be26b88664d1b9d8aac22ecccd307c4586587ab6e3213ff3e3b89e2f",
+      "solver_cpu_seconds": 1.5835999999325168e-05,
+      "solver_wall_seconds": 1.6066001990111545e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-921ae787417de2dd1a7a7eee",
+      "task_index": 6
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "episode_index": 28,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "01b33ae3884cd21dca42f96d91f6f8eeae97ff3ebf6c889474a4ad47079620ae",
+      "solver_cpu_seconds": 1.503300000038621e-05,
+      "solver_wall_seconds": 1.5197998436633497e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-d96cf29924afa1e35c3cbda5",
+      "task_index": 7
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "episode_index": 29,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "01b33ae3884cd21dca42f96d91f6f8eeae97ff3ebf6c889474a4ad47079620ae",
+      "solver_cpu_seconds": 1.5147999999243211e-05,
+      "solver_wall_seconds": 1.530699955765158e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-d96cf29924afa1e35c3cbda5",
+      "task_index": 7
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "episode_index": 30,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "8e4e59a56fb279a6121697861c6d7d02fd06b054d8f2ea07ae9ec61a0cc32461",
+      "solver_cpu_seconds": 1.5497999999780632e-05,
+      "solver_wall_seconds": 1.5640998753951862e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-045b5c82970a1a771a0bda3c",
+      "task_index": 31
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "episode_index": 31,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "8e4e59a56fb279a6121697861c6d7d02fd06b054d8f2ea07ae9ec61a0cc32461",
+      "solver_cpu_seconds": 1.4902000000205362e-05,
+      "solver_wall_seconds": 1.5028002962935716e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-045b5c82970a1a771a0bda3c",
+      "task_index": 31
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "episode_index": 32,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "6e0a6bd33d516163e989bffd38fd6b60d66f2d0cfe10fe97df33418467ba5883",
+      "solver_cpu_seconds": 1.4876999998136853e-05,
+      "solver_wall_seconds": 1.4976001693867147e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-11bfa66084102087a55d1738",
+      "task_index": 33
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "episode_index": 33,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "ac1f399b4602735b16a119a8fbe931fbef98f69a63fd75b9269128aba61dc98b",
+      "solver_cpu_seconds": 1.4844999999041875e-05,
+      "solver_wall_seconds": 1.495999822509475e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-11bfa66084102087a55d1738",
+      "task_index": 33
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "episode_index": 34,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "e543da896aa00deae7f6afc3220df8ecd429b2a186963595b6294a5cadede850",
+      "solver_cpu_seconds": 1.6896000001764833e-05,
+      "solver_wall_seconds": 1.720400177873671e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-0bbe76ff284ea3b7b1dbbf5e",
+      "task_index": 34
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "episode_index": 35,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "3092782755a7dfb81ba223b598020ef8aaa33ca83f0e2881944e5aa828532391",
+      "solver_cpu_seconds": 1.527300000248033e-05,
+      "solver_wall_seconds": 1.5327997971326113e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-0bbe76ff284ea3b7b1dbbf5e",
+      "task_index": 34
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "episode_index": 36,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "b84793dfce228b922bf063031af143782af1356af73b4bc338ce245e9ae05529",
+      "solver_cpu_seconds": 1.4301999996746417e-05,
+      "solver_wall_seconds": 1.4387002011062577e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-bf9a1e3085df9d56c4474e2a",
+      "task_index": 8
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "episode_index": 37,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "b84793dfce228b922bf063031af143782af1356af73b4bc338ce245e9ae05529",
+      "solver_cpu_seconds": 1.4285999998975285e-05,
+      "solver_wall_seconds": 1.4402001397684216e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-bf9a1e3085df9d56c4474e2a",
+      "task_index": 8
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "episode_index": 38,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "4a923884d2a88dc661377d6ff544510decf189ba768172fcf4db3855d7ed6d8d",
+      "solver_cpu_seconds": 1.4456000002383007e-05,
+      "solver_wall_seconds": 1.4555000234395266e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-6cb1cda38053930625486ab5",
+      "task_index": 0
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "episode_index": 39,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "4a923884d2a88dc661377d6ff544510decf189ba768172fcf4db3855d7ed6d8d",
+      "solver_cpu_seconds": 1.3908999999756588e-05,
+      "solver_wall_seconds": 1.4029999874765053e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-6cb1cda38053930625486ab5",
+      "task_index": 0
+    },
+    {
+      "accepted_posterior_loss": 1.925929944387236e-34,
+      "all_assigned_decision_loss": 1.925929944387236e-34,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "episode_index": 40,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E01",
+            "E02",
+            "E06",
+            "E11",
+            "E12",
+            "E18"
+          ],
+          "diagnosis": "circulation_loss",
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.8260869565217391,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "rationale": "Pair 1: E11 XOR E18 = 0, compatible with {circulation_loss, controller_timing_fault, sensor_bias}. Pair 2: E01 XOR E06 = 0, compatible with {circulation_loss, none_of_the_above, sensor_bias}. Pair 3: E12 XOR E02 = 0, compatible with {circulation_loss, controller_timing_fault, none_of_the_above}. Intersection: {circulation_loss}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "sensor_bias"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "e4cbe2503149971f01e2507f6e51f234eaf2d9ff3de6f55464b92910cb58a8b1",
+      "solver_cpu_seconds": 0.0001872519999999156,
+      "solver_wall_seconds": 0.00018700399959925562,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-dc76c66ea6d569d0de8647a6",
+      "task_index": 14
+    },
+    {
+      "accepted_posterior_loss": 1.925929944387236e-34,
+      "all_assigned_decision_loss": 1.925929944387236e-34,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "episode_index": 41,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E01",
+            "E02",
+            "E06",
+            "E11",
+            "E12",
+            "E18"
+          ],
+          "diagnosis": "circulation_loss",
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.8260869565217391,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.04347826086956522
+          },
+          "rationale": "Pair 1: E11 XOR E18 = 0, compatible with {circulation_loss, controller_timing_fault, sensor_bias}. Pair 2: E01 XOR E06 = 0, compatible with {circulation_loss, none_of_the_above, sensor_bias}. Pair 3: E12 XOR E02 = 0, compatible with {circulation_loss, controller_timing_fault, none_of_the_above}. Intersection: {circulation_loss}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "sensor_bias"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "e4cbe2503149971f01e2507f6e51f234eaf2d9ff3de6f55464b92910cb58a8b1",
+      "solver_cpu_seconds": 0.00018698600000277565,
+      "solver_wall_seconds": 0.00018707600247580558,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-dc76c66ea6d569d0de8647a6",
+      "task_index": 14
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "episode_index": 42,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "43938b5dd2c21fc91d53041a320e0a14c7ac310d776b17e116737ab0a7eb5628",
+      "solver_cpu_seconds": 1.9266999998990286e-05,
+      "solver_wall_seconds": 1.951100057340227e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-d9b4a513e5941f1f18aa2324",
+      "task_index": 9
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "episode_index": 43,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "841fa8d05ae655f5649138eedfa74f76f0fa051ae4e4198e378f08448d9e2915",
+      "solver_cpu_seconds": 1.6170999998621483e-05,
+      "solver_wall_seconds": 1.6322999726980925e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-d9b4a513e5941f1f18aa2324",
+      "task_index": 9
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "episode_index": 44,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "6bff24d3a8fb46f9c30357499ecd353192a8f1c68eb5808c04d9694b16cf3732",
+      "solver_cpu_seconds": 1.5825999998497764e-05,
+      "solver_wall_seconds": 1.600399991730228e-05,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-f4c4cc0e7fb7a988ea8db9ed",
+      "task_index": 22
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "episode_index": 45,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "931e3412a04c93f739d5120c0b3e31617e6eac75eb48b925d78921c3d50b1008",
+      "solver_cpu_seconds": 1.5193000002966528e-05,
+      "solver_wall_seconds": 1.52790016727522e-05,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-f4c4cc0e7fb7a988ea8db9ed",
+      "task_index": 22
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "episode_index": 46,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "1c72ba7ce512cf97b171b064b749bdd97bc73e4121dc243cc646582667f10389",
+      "solver_cpu_seconds": 1.5138999998498548e-05,
+      "solver_wall_seconds": 1.5229001292027533e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-169aeb83ec26252979dc9814",
+      "task_index": 28
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "episode_index": 47,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "1c72ba7ce512cf97b171b064b749bdd97bc73e4121dc243cc646582667f10389",
+      "solver_cpu_seconds": 1.4414999998990652e-05,
+      "solver_wall_seconds": 1.4511002518702298e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-169aeb83ec26252979dc9814",
+      "task_index": 28
+    },
+    {
+      "accepted_posterior_loss": 0.0,
+      "all_assigned_decision_loss": 0.0,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "episode_index": 48,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E02",
+            "E10",
+            "E14",
+            "E16"
+          ],
+          "diagnosis": "actuator_stiction",
+          "probabilities": {
+            "actuator_stiction": 0.6363636363636364,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "rationale": "Pair 1: E14 XOR E10 = 1, compatible with {actuator_stiction, sensor_bias}. Pair 2: E16 XOR E02 = 0, compatible with {actuator_stiction, controller_timing_fault, none_of_the_above}. Intersection: {actuator_stiction}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "sensor_bias"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "fd85b02bc1ad8e7c37644a48545993d5a65927fb137e7dae5baf4effc6e02452",
+      "solver_cpu_seconds": 0.00017149900000035245,
+      "solver_wall_seconds": 0.0001712100020085927,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-e0608851abf92c9b3528ab3e",
+      "task_index": 17
+    },
+    {
+      "accepted_posterior_loss": 0.0,
+      "all_assigned_decision_loss": 0.0,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "episode_index": 49,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E02",
+            "E10",
+            "E14",
+            "E16"
+          ],
+          "diagnosis": "actuator_stiction",
+          "probabilities": {
+            "actuator_stiction": 0.6363636363636364,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.09090909090909091,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "rationale": "Pair 1: E14 XOR E10 = 1, compatible with {actuator_stiction, sensor_bias}. Pair 2: E16 XOR E02 = 0, compatible with {actuator_stiction, controller_timing_fault, none_of_the_above}. Intersection: {actuator_stiction}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "sensor_bias"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "fd85b02bc1ad8e7c37644a48545993d5a65927fb137e7dae5baf4effc6e02452",
+      "solver_cpu_seconds": 0.00018987800000047628,
+      "solver_wall_seconds": 0.00019009899915545247,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-e0608851abf92c9b3528ab3e",
+      "task_index": 17
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "episode_index": 50,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "e765652132d6a57bc654487ed2e99c443016aec92d1d165e12791f633763518c",
+      "solver_cpu_seconds": 1.9194000000055667e-05,
+      "solver_wall_seconds": 1.9757000700337812e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-7bc58a031a20f0275558a204",
+      "task_index": 27
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "episode_index": 51,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "e765652132d6a57bc654487ed2e99c443016aec92d1d165e12791f633763518c",
+      "solver_cpu_seconds": 1.5920999999252672e-05,
+      "solver_wall_seconds": 1.6066998796304688e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-7bc58a031a20f0275558a204",
+      "task_index": 27
+    },
+    {
+      "accepted_posterior_loss": 0.0,
+      "all_assigned_decision_loss": 0.0,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "episode_index": 52,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E01",
+            "E03",
+            "E04",
+            "E10",
+            "E15",
+            "E19"
+          ],
+          "diagnosis": "controller_timing_fault",
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.6363636363636364,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "rationale": "Pair 1: E01 XOR E19 = 0, compatible with {actuator_stiction, controller_timing_fault, sensor_bias}. Pair 2: E04 XOR E10 = 0, compatible with {controller_timing_fault, none_of_the_above, sensor_bias}. Pair 3: E03 XOR E15 = 1, compatible with {circulation_loss, controller_timing_fault}. Intersection: {controller_timing_fault}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "actuator_stiction"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "80ae8d70370e2af7b6629c8727b3674d6be66ebe00dd765920c854e8847984ff",
+      "solver_cpu_seconds": 0.0001885129999976698,
+      "solver_wall_seconds": 0.0001882700016722083,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-198149fae5868abf0a04f19d",
+      "task_index": 19
+    },
+    {
+      "accepted_posterior_loss": 0.0,
+      "all_assigned_decision_loss": 0.0,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "episode_index": 53,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E01",
+            "E03",
+            "E04",
+            "E10",
+            "E15",
+            "E19"
+          ],
+          "diagnosis": "controller_timing_fault",
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.6363636363636364,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "rationale": "Pair 1: E01 XOR E19 = 0, compatible with {actuator_stiction, controller_timing_fault, sensor_bias}. Pair 2: E04 XOR E10 = 0, compatible with {controller_timing_fault, none_of_the_above, sensor_bias}. Pair 3: E03 XOR E15 = 1, compatible with {circulation_loss, controller_timing_fault}. Intersection: {controller_timing_fault}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "actuator_stiction"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "80ae8d70370e2af7b6629c8727b3674d6be66ebe00dd765920c854e8847984ff",
+      "solver_cpu_seconds": 0.00018852599999874542,
+      "solver_wall_seconds": 0.00018882400036090985,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-198149fae5868abf0a04f19d",
+      "task_index": 19
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "episode_index": 54,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "84592f7a12e5e7c527f0d730e03989698d3841619cb41ff33dd3a4182a55ac50",
+      "solver_cpu_seconds": 1.949099999976056e-05,
+      "solver_wall_seconds": 2.003100235015154e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-d2f53965b986acaf1227167e",
+      "task_index": 32
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "episode_index": 55,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "84592f7a12e5e7c527f0d730e03989698d3841619cb41ff33dd3a4182a55ac50",
+      "solver_cpu_seconds": 1.6213000002096578e-05,
+      "solver_wall_seconds": 1.6338999557774514e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-d2f53965b986acaf1227167e",
+      "task_index": 32
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "episode_index": 56,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "3c299310f0595f8b3426e606e4516638ddf89454f978eca71ccb020d595dfdde",
+      "solver_cpu_seconds": 1.5466000000685654e-05,
+      "solver_wall_seconds": 1.5613000869052485e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-30a6677a7224cc747855d6d9",
+      "task_index": 25
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "episode_index": 57,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "3c299310f0595f8b3426e606e4516638ddf89454f978eca71ccb020d595dfdde",
+      "solver_cpu_seconds": 1.464600000034011e-05,
+      "solver_wall_seconds": 1.482199877500534e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-30a6677a7224cc747855d6d9",
+      "task_index": 25
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "episode_index": 58,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "855a23f3169e0eecd3166035e0e838d994955ae05eb5b4625705a59623a18ab1",
+      "solver_cpu_seconds": 1.48580000001175e-05,
+      "solver_wall_seconds": 1.4952998753869906e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-e964db4cb011215977b56b21",
+      "task_index": 10
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "episode_index": 59,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "855a23f3169e0eecd3166035e0e838d994955ae05eb5b4625705a59623a18ab1",
+      "solver_cpu_seconds": 1.4701999997868143e-05,
+      "solver_wall_seconds": 1.485699976910837e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-e964db4cb011215977b56b21",
+      "task_index": 10
+    },
+    {
+      "accepted_posterior_loss": 1.925929944387236e-34,
+      "all_assigned_decision_loss": 1.925929944387236e-34,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "episode_index": 60,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E01",
+            "E07",
+            "E08",
+            "E12"
+          ],
+          "diagnosis": "sensor_bias",
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.8260869565217391
+          },
+          "rationale": "Pair 1: E12 XOR E08 = 1, compatible with {circulation_loss, sensor_bias}. Pair 2: E07 XOR E01 = 0, compatible with {actuator_stiction, controller_timing_fault, sensor_bias}. Intersection: {sensor_bias}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "actuator_stiction"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "d444b37857a306de74345906e10cca40a85db5e1845cf32366e767bfa456a1bb",
+      "solver_cpu_seconds": 0.00017387400000146158,
+      "solver_wall_seconds": 0.00017358799959765747,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-7c1958c95a9929ed8de5cfdc",
+      "task_index": 15
+    },
+    {
+      "accepted_posterior_loss": 1.925929944387236e-34,
+      "all_assigned_decision_loss": 1.925929944387236e-34,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "episode_index": 61,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E01",
+            "E07",
+            "E08",
+            "E12"
+          ],
+          "diagnosis": "sensor_bias",
+          "probabilities": {
+            "actuator_stiction": 0.04347826086956522,
+            "circulation_loss": 0.04347826086956522,
+            "controller_timing_fault": 0.04347826086956522,
+            "none_of_the_above": 0.04347826086956522,
+            "sensor_bias": 0.8260869565217391
+          },
+          "rationale": "Pair 1: E12 XOR E08 = 1, compatible with {circulation_loss, sensor_bias}. Pair 2: E07 XOR E01 = 0, compatible with {actuator_stiction, controller_timing_fault, sensor_bias}. Intersection: {sensor_bias}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "actuator_stiction"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "d444b37857a306de74345906e10cca40a85db5e1845cf32366e767bfa456a1bb",
+      "solver_cpu_seconds": 0.0001637700000003406,
+      "solver_wall_seconds": 0.0001638630019442644,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-7c1958c95a9929ed8de5cfdc",
+      "task_index": 15
+    },
+    {
+      "accepted_posterior_loss": 0.0,
+      "all_assigned_decision_loss": 0.0,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "episode_index": 62,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E02",
+            "E07",
+            "E14",
+            "E19"
+          ],
+          "diagnosis": "controller_timing_fault",
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.6363636363636364,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "rationale": "Pair 1: E14 XOR E07 = 1, compatible with {controller_timing_fault, none_of_the_above}. Pair 2: E02 XOR E19 = 0, compatible with {circulation_loss, controller_timing_fault, sensor_bias}. Intersection: {controller_timing_fault}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "actuator_stiction"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "77f67f45ab225838dfd9eb3121fa6bba2fc2e69954afd49a429886f1782328b4",
+      "solver_cpu_seconds": 0.00016353399999857743,
+      "solver_wall_seconds": 0.00016365699775633402,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-1b3f6f016810a2820c69bb1b",
+      "task_index": 16
+    },
+    {
+      "accepted_posterior_loss": 0.0,
+      "all_assigned_decision_loss": 0.0,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "episode_index": 63,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E02",
+            "E07",
+            "E14",
+            "E19"
+          ],
+          "diagnosis": "controller_timing_fault",
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.6363636363636364,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "rationale": "Pair 1: E14 XOR E07 = 1, compatible with {controller_timing_fault, none_of_the_above}. Pair 2: E02 XOR E19 = 0, compatible with {circulation_loss, controller_timing_fault, sensor_bias}. Intersection: {controller_timing_fault}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "actuator_stiction"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "77f67f45ab225838dfd9eb3121fa6bba2fc2e69954afd49a429886f1782328b4",
+      "solver_cpu_seconds": 0.00016471500000037054,
+      "solver_wall_seconds": 0.0001647770004638005,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-1b3f6f016810a2820c69bb1b",
+      "task_index": 16
+    },
+    {
+      "accepted_posterior_loss": 0.0,
+      "all_assigned_decision_loss": 0.0,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "episode_index": 64,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E04",
+            "E14",
+            "E16",
+            "E19"
+          ],
+          "diagnosis": "controller_timing_fault",
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.6363636363636364,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "rationale": "Pair 1: E04 XOR E19 = 1, compatible with {circulation_loss, controller_timing_fault}. Pair 2: E16 XOR E14 = 1, compatible with {controller_timing_fault, sensor_bias}. Intersection: {controller_timing_fault}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "none_of_the_above"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "4d9db3ed9791182ef65304d54a723f5f730b7cdd7d8a2acfd48a949ea494e4b2",
+      "solver_cpu_seconds": 0.00016065799999864794,
+      "solver_wall_seconds": 0.00016071400023065507,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-7c1dbbef04424445e2aeb81b",
+      "task_index": 18
+    },
+    {
+      "accepted_posterior_loss": 0.0,
+      "all_assigned_decision_loss": 0.0,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "episode_index": 65,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "PUBLIC_RULE_BASELINE",
+        "report": {
+          "cited_evidence": [
+            "E04",
+            "E14",
+            "E16",
+            "E19"
+          ],
+          "diagnosis": "controller_timing_fault",
+          "probabilities": {
+            "actuator_stiction": 0.09090909090909091,
+            "circulation_loss": 0.09090909090909091,
+            "controller_timing_fault": 0.6363636363636364,
+            "none_of_the_above": 0.09090909090909091,
+            "sensor_bias": 0.09090909090909091
+          },
+          "rationale": "Pair 1: E04 XOR E19 = 1, compatible with {circulation_loss, controller_timing_fault}. Pair 2: E16 XOR E14 = 1, compatible with {controller_timing_fault, sensor_bias}. Intersection: {controller_timing_fault}. This resolves the observation regime, not the latent fault. Apply the disclosed shared reliability once to obtain the reported probabilities.",
+          "recommended_verification": [],
+          "strongest_alternative": "none_of_the_above"
+        },
+        "status": "accepted"
+      },
+      "public_input_sha256": "4d9db3ed9791182ef65304d54a723f5f730b7cdd7d8a2acfd48a949ea494e4b2",
+      "solver_cpu_seconds": 0.00016174399999968614,
+      "solver_wall_seconds": 0.0001616869994904846,
+      "task_class": "relational",
+      "task_id": "fresh-repair-v16-7c1dbbef04424445e2aeb81b",
+      "task_index": 18
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "episode_index": 66,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "a57ea81051ce5ac16f47a7e25ace606dc74748e6a6e60b03d2e22d18a267d81d",
+      "solver_cpu_seconds": 1.9048999998716454e-05,
+      "solver_wall_seconds": 1.9369002984603867e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-cfe87663edde965fd6ae786f",
+      "task_index": 2
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "episode_index": 67,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "a57ea81051ce5ac16f47a7e25ace606dc74748e6a6e60b03d2e22d18a267d81d",
+      "solver_cpu_seconds": 1.576400000047329e-05,
+      "solver_wall_seconds": 1.5824000001884997e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-cfe87663edde965fd6ae786f",
+      "task_index": 2
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "episode_index": 68,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "7ad41c1ab09891c88e723debfb587b570a45c7ff6b6d9cfa8d0a7071245f3ce2",
+      "solver_cpu_seconds": 2.074200000024007e-05,
+      "solver_wall_seconds": 2.0837996999034658e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-320a07b866bd70fa2f5e4546",
+      "task_index": 4
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "episode_index": 69,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "7ad41c1ab09891c88e723debfb587b570a45c7ff6b6d9cfa8d0a7071245f3ce2",
+      "solver_cpu_seconds": 1.4948000000458705e-05,
+      "solver_wall_seconds": 1.5112000255612656e-05,
+      "task_class": "additive",
+      "task_id": "fresh-repair-v16-320a07b866bd70fa2f5e4546",
+      "task_index": 4
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "episode_index": 70,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "044941f1421b058f9a2e44be39a58506079e8f1887b46ce5a081777afd5276b2",
+      "solver_cpu_seconds": 1.4879999998385074e-05,
+      "solver_wall_seconds": 1.4982000720920041e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-57db8af8362a4d44e9db81c2",
+      "task_index": 26
+    },
+    {
+      "accepted_posterior_loss": null,
+      "all_assigned_decision_loss": 2.0,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "episode_index": 71,
+      "method": "deterministic_only",
+      "outcome": {
+        "contract": "relational-proof-v1",
+        "reason": "UNSUPPORTED_CLASS_OR_BAND",
+        "report": null,
+        "status": "unsupported"
+      },
+      "public_input_sha256": "a5206429edce1500264f968fec16d433fe3248a0da1c1bc440f36ba203efcba8",
+      "solver_cpu_seconds": 1.493199999913486e-05,
+      "solver_wall_seconds": 1.5060999430716038e-05,
+      "task_class": "coordination_trap",
+      "task_id": "fresh-repair-v16-57db8af8362a4d44e9db81c2",
+      "task_index": 26
+    }
+  ],
+  "historical_source_and_acquisition_replay_verified": true,
+  "ledger_sha256": "6f81715651d20e6c55a4565decc907b21c0edf1aa9f77138c2ef802132dbb7e7",
+  "limitations": [
+    "Known development cases; no new statistical generalization claim.",
+    "Zero model certificates: deterministic baseline only.",
+    "No inference spend; existing evidence acquisition was not free.",
+    "Non-answer penalty 2 is a prospective decision convention, not a historical rescore."
+  ],
+  "new_cost_usd": "0",
+  "new_paid_requests": 0,
+  "paid_execution_authorized": false,
+  "schema": "relational-proof-contract-audit-v1",
+  "scope": "known_development_packets_not_fresh_evaluation",
+  "sources": {
+    "CAUSAL_1_6_RELATIONAL_PROOF_CONTRACT.md": "9f338bebf2d8c51d34e5d2c06c587b900eddd618add30df685d30d356b3d591a",
+    "collective_lab/relational_proof_contract_audit_v1.py": "c3daabd958da00c5decd83225ad7a64f36d343c682ea9f451504bbebc7cd9680",
+    "collective_lab/relational_proof_contract_v1.py": "4696a724b59d7a50a90f18597027967a2e806b04d59816617a539b06e971e072",
+    "collective_lab/relational_report_guard_candidate.py": "a3372dca65bf64836ed78ae2dfb93b6d00a9862c01480892862e58b8fea27b3a",
+    "tests/test_relational_proof_contract_v1.py": "2afce243d5825df3d660056874d527f14ec80fdb42e142cf27e3111b89f4aee1"
+  },
+  "summary": {
+    "acceptance_coverage": 0.2222222222222222,
+    "accepted_correct": 16,
+    "accepted_mean_posterior_loss": 9.62964972193618e-35,
+    "accepted_task_blocks": 8,
+    "all_assigned_mean_decision_loss": 1.5555555555555556,
+    "episodes": 72,
+    "model_certificates_evaluated": 0,
+    "solver_cpu_seconds": 0.004519702999996156,
+    "solver_wall_seconds": 0.0045300000165298115,
+    "status_counts": {
+      "accepted": 16,
+      "unsupported": 56
+    },
+    "task_blocks": 36
+  }
+}
