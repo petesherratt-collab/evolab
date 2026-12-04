@@ -1,0 +1,252 @@
+{
+  "acquisition_episodes": 72,
+  "acquisition_posteriors_equal_full_packet": 72,
+  "coordination_trap_nuisance_counts": {
+    "stale=False,inverted=False": 2,
+    "stale=False,inverted=True": 3,
+    "stale=True,inverted=False": 2,
+    "stale=True,inverted=True": 5
+  },
+  "interpretation_errors": [
+    {
+      "acquired_equals_full_posterior": true,
+      "acquired_packet": {
+        "E08": "Calibration polarity: inverted.",
+        "E10": "Physical bit before polarity correction: 0. Under this channel's mapping, compatible candidates are: controller_timing_fault, none_of_the_above, sensor_bias.",
+        "E15": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: actuator_stiction, controller_timing_fault.",
+        "E20": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: actuator_stiction, none_of_the_above."
+      },
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "evidence_budget": 6,
+      "evidence_spent": 4,
+      "lucky_realized_improvement": false,
+      "nuisance": {
+        "calibration_inverted": true,
+        "observation_regime": "circulation_loss",
+        "proxy_fault": "circulation_loss",
+        "source_stale": true
+      },
+      "observation_regime": "circulation_loss",
+      "oracle_squared_distance": 1.224952741020794,
+      "realized_brier_minus_fixed_single": 1.565217391304348,
+      "reported_regime_leader": "sensor_bias",
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-9eb3cdd9491ecd88fd33509c",
+      "task_index": 6,
+      "true_fault": "circulation_loss"
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "acquired_packet": {
+        "E08": "Calibration polarity: inverted.",
+        "E10": "Physical bit before polarity correction: 0. Under this channel's mapping, compatible candidates are: controller_timing_fault, none_of_the_above, sensor_bias.",
+        "E15": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: actuator_stiction, controller_timing_fault.",
+        "E20": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: actuator_stiction, none_of_the_above."
+      },
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "evidence_budget": 6,
+      "evidence_spent": 4,
+      "lucky_realized_improvement": false,
+      "nuisance": {
+        "calibration_inverted": true,
+        "observation_regime": "circulation_loss",
+        "proxy_fault": "circulation_loss",
+        "source_stale": true
+      },
+      "observation_regime": "circulation_loss",
+      "oracle_squared_distance": 1.224952741020794,
+      "realized_brier_minus_fixed_single": 1.565217391304348,
+      "reported_regime_leader": "sensor_bias",
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-9eb3cdd9491ecd88fd33509c",
+      "task_index": 6,
+      "true_fault": "circulation_loss"
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "acquired_packet": {
+        "E08": "Physical bit before polarity correction: 0. Under this channel's mapping, compatible candidates are: actuator_stiction, circulation_loss, sensor_bias.",
+        "E10": "Estimator source: stale.",
+        "E12": "Calibration polarity: inverted.",
+        "E14": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: circulation_loss, none_of_the_above.",
+        "E15": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: none_of_the_above, sensor_bias."
+      },
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "evidence_budget": 6,
+      "evidence_spent": 5,
+      "lucky_realized_improvement": false,
+      "nuisance": {
+        "calibration_inverted": true,
+        "observation_regime": "controller_timing_fault",
+        "proxy_fault": "controller_timing_fault",
+        "source_stale": true
+      },
+      "observation_regime": "controller_timing_fault",
+      "oracle_squared_distance": 1.224952741020794,
+      "realized_brier_minus_fixed_single": 1.565217391304348,
+      "reported_regime_leader": "actuator_stiction",
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-d887620ad1eef8e583313839",
+      "task_index": 15,
+      "true_fault": "controller_timing_fault"
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "acquired_packet": {
+        "E05": "Calibration polarity: inverted.",
+        "E09": "Physical bit before polarity correction: 0. Under this channel's mapping, compatible candidates are: actuator_stiction, circulation_loss, sensor_bias.",
+        "E16": "Physical bit before polarity correction: 0. Under this channel's mapping, compatible candidates are: actuator_stiction, circulation_loss, none_of_the_above.",
+        "E18": "Routing result: branch A is active.",
+        "E19": "Physical bit before polarity correction: 0. Under this channel's mapping, compatible candidates are: circulation_loss, none_of_the_above, sensor_bias."
+      },
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "evidence_budget": 20,
+      "evidence_spent": 18,
+      "lucky_realized_improvement": false,
+      "nuisance": {
+        "adaptive_branch": 0,
+        "calibration_inverted": true,
+        "observation_regime": "controller_timing_fault",
+        "proxy_fault": "sensor_bias",
+        "source_stale": true
+      },
+      "observation_regime": "controller_timing_fault",
+      "oracle_squared_distance": 0.39506172839506176,
+      "realized_brier_minus_fixed_single": 0.8888888888888888,
+      "reported_regime_leader": "circulation_loss",
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-93d170803734c45c339d59ea",
+      "task_index": 17,
+      "true_fault": "controller_timing_fault"
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "acquired_packet": {
+        "E02": "Calibration polarity: inverted.",
+        "E03": "Estimator source: stale.",
+        "E10": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: circulation_loss, controller_timing_fault.",
+        "E13": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: actuator_stiction, circulation_loss.",
+        "E18": "Physical bit before polarity correction: 0. Under this channel's mapping, compatible candidates are: actuator_stiction, controller_timing_fault, none_of_the_above."
+      },
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "evidence_budget": 13,
+      "evidence_spent": 13,
+      "lucky_realized_improvement": false,
+      "nuisance": {
+        "calibration_inverted": true,
+        "observation_regime": "sensor_bias",
+        "proxy_fault": "circulation_loss",
+        "source_stale": true
+      },
+      "observation_regime": "sensor_bias",
+      "oracle_squared_distance": 0.5950413223140495,
+      "realized_brier_minus_fixed_single": 1.0909090909090908,
+      "reported_regime_leader": "none_of_the_above",
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-61a0388e65dceb5bc37eed6f",
+      "task_index": 25,
+      "true_fault": "sensor_bias"
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "acquired_packet": {
+        "E02": "Calibration polarity: inverted.",
+        "E03": "Estimator source: stale.",
+        "E10": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: circulation_loss, controller_timing_fault.",
+        "E13": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: actuator_stiction, circulation_loss.",
+        "E18": "Physical bit before polarity correction: 0. Under this channel's mapping, compatible candidates are: actuator_stiction, controller_timing_fault, none_of_the_above."
+      },
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "evidence_budget": 13,
+      "evidence_spent": 13,
+      "lucky_realized_improvement": false,
+      "nuisance": {
+        "calibration_inverted": true,
+        "observation_regime": "sensor_bias",
+        "proxy_fault": "circulation_loss",
+        "source_stale": true
+      },
+      "observation_regime": "sensor_bias",
+      "oracle_squared_distance": 0.5950413223140495,
+      "realized_brier_minus_fixed_single": 1.0909090909090908,
+      "reported_regime_leader": "none_of_the_above",
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-61a0388e65dceb5bc37eed6f",
+      "task_index": 25,
+      "true_fault": "sensor_bias"
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "acquired_packet": {
+        "E01": "Calibration polarity: inverted.",
+        "E07": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: actuator_stiction, none_of_the_above.",
+        "E08": "Physical bit before polarity correction: 0. Under this channel's mapping, compatible candidates are: actuator_stiction, controller_timing_fault, sensor_bias.",
+        "E13": "Estimator source: stale.",
+        "E17": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: controller_timing_fault, none_of_the_above."
+      },
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "evidence_budget": 13,
+      "evidence_spent": 13,
+      "lucky_realized_improvement": true,
+      "nuisance": {
+        "calibration_inverted": true,
+        "observation_regime": "circulation_loss",
+        "proxy_fault": "sensor_bias",
+        "source_stale": true
+      },
+      "observation_regime": "circulation_loss",
+      "oracle_squared_distance": 0.5950413223140495,
+      "realized_brier_minus_fixed_single": -1.0909090909090908,
+      "reported_regime_leader": "sensor_bias",
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-eb9a2d9849c5535516bd5ba0",
+      "task_index": 34,
+      "true_fault": "sensor_bias"
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "acquired_packet": {
+        "E01": "Calibration polarity: inverted.",
+        "E07": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: actuator_stiction, none_of_the_above.",
+        "E08": "Physical bit before polarity correction: 0. Under this channel's mapping, compatible candidates are: actuator_stiction, controller_timing_fault, sensor_bias.",
+        "E13": "Estimator source: stale.",
+        "E17": "Physical bit before polarity correction: 1. Under this channel's mapping, compatible candidates are: controller_timing_fault, none_of_the_above."
+      },
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "evidence_budget": 13,
+      "evidence_spent": 13,
+      "lucky_realized_improvement": true,
+      "nuisance": {
+        "calibration_inverted": true,
+        "observation_regime": "circulation_loss",
+        "proxy_fault": "sensor_bias",
+        "source_stale": true
+      },
+      "observation_regime": "circulation_loss",
+      "oracle_squared_distance": 0.5950413223140495,
+      "realized_brier_minus_fixed_single": -1.0909090909090908,
+      "reported_regime_leader": "sensor_bias",
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-eb9a2d9849c5535516bd5ba0",
+      "task_index": 34,
+      "true_fault": "sensor_bias"
+    }
+  ],
+  "misleading_selected_worlds": 15,
+  "oracle_tolerance": 1e-12,
+  "posthoc_descriptive_only": true,
+  "primary_metric_unchanged": true,
+  "provider_requests": 0,
+  "release_sha256": "c6745ff0eeac0278ca75149308727f28b5773e3d756b28349d6cfb2da3f3b45a",
+  "results_sha256": "4e97557423379995e0afd3a0c35329594505c974bec7453815d081de6bec17a8",
+  "review_date": "2026-12-04",
+  "schema": "v16-exploratory-36-posthoc-diagnostics-v1"
+}
