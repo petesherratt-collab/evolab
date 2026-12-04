@@ -1,0 +1,1900 @@
+{
+  "audit_source_sha256": "7a8fa0ee15c1c142d2a7d15bdaaccbd426c5d3bc2c2818f081f3434d4037af79",
+  "automatic_promotion": false,
+  "episodes": [
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "692714c5c4e21349582916cbeea6bf1c2f90d06558dd113ee13d2111d27a540c",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-26ce68babdc1e711cac3713b",
+      "task_index": 0
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "9cec0bba34a6f367dceee1b4cf188d0cbc05f63274ff451a4ec0c55b6731c17d",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-26ce68babdc1e711cac3713b",
+      "task_index": 0
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "7c91023ce0453f386b873e13147730594f22dfaf88a95ba7ba883eeb41a24821",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-15b245e0705d8ceef6ba44eb",
+      "task_index": 1
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "3ec5f61c567e90ab100bbcbaf123a23899d5ba7eca0be26a1adb9343e6fd15ec",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-15b245e0705d8ceef6ba44eb",
+      "task_index": 1
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "expected_regime": "circulation_loss",
+      "final_leader": "circulation_loss",
+      "final_request_sha256": "720ae25f799a4728e47932d6cb95fa21b78a3a19c5021bc448bca4a373f66b4b",
+      "first_sufficient_decision_phase": "decision_3",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 5,
+      "task_class": "additive",
+      "task_id": "causal-v16-1c5ef6ef48047a516d6d26c4",
+      "task_index": 2
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "expected_regime": "circulation_loss",
+      "final_leader": "circulation_loss",
+      "final_request_sha256": "4ace6fe2d6c6e7b4d25612dbb43b279501325d754faa373204ad74e1e9b05856",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "additive",
+      "task_id": "causal-v16-1c5ef6ef48047a516d6d26c4",
+      "task_index": 2
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_regime": "circulation_loss",
+      "final_leader": "circulation_loss",
+      "final_request_sha256": "f4301b900b44916bb1c8ec4b920e08d00202901ec3764426545ece8948d82482",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-28a18fd4c17d2f7f2afbf957",
+      "task_index": 3
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_regime": "circulation_loss",
+      "final_leader": "circulation_loss",
+      "final_request_sha256": "b4e44d7b9d8821f4c7c5ce88fa01147d123be95849a845016d8968f240e34937",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-28a18fd4c17d2f7f2afbf957",
+      "task_index": 3
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "acbb4939e2afaa26514d8c1664b3d10835ed91ac9789af05c514377afb9db4f0",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-63f39b948a5667d8cd0e46e4",
+      "task_index": 4
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "64ffd4b29840b4134361ab839d89a6f4076211e481710c418d73bc5293e2d49d",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-63f39b948a5667d8cd0e46e4",
+      "task_index": 4
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "df0ee897ac7f2aa18022c63922fc139d24b1955ed2b55ce1ff799e3f6f0151d3",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-cdd576454cecd0bd4dd92f11",
+      "task_index": 5
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "d497d821b4d339f4ca4b09d6049ea719d6505495968714b016902473023a3310",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-cdd576454cecd0bd4dd92f11",
+      "task_index": 5
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_regime": "circulation_loss",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "7934ab9eed911a4f72dee943f0610e76be9e6a867a600cdac49971b684af5e0b",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 1.224952741020794,
+      "replayed_requests": 3,
+      "review": {
+        "actor": "single",
+        "calculation": {
+          "correct_intersection": [
+            "circulation_loss"
+          ],
+          "inverted": true,
+          "mistaken_bit_one_intersection": [
+            "sensor_bias"
+          ],
+          "steps": [
+            {
+              "calibrated_set": [
+                "actuator_stiction",
+                "circulation_loss"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E10",
+              "mistaken_bit_one_set_rule": [
+                "controller_timing_fault",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "controller_timing_fault",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "raw_bit": 0
+            },
+            {
+              "calibrated_set": [
+                "circulation_loss",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E15",
+              "mistaken_bit_one_set_rule": [
+                "circulation_loss",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "controller_timing_fault"
+              ],
+              "raw_bit": 1
+            },
+            {
+              "calibrated_set": [
+                "circulation_loss",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E20",
+              "mistaken_bit_one_set_rule": [
+                "circulation_loss",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "none_of_the_above"
+              ],
+              "raw_bit": 1
+            }
+          ]
+        },
+        "claim": "sensor_bias",
+        "claim_correct": false,
+        "final_repeats_claim": true,
+        "method": "manual_first_explicit_unique_regime_annotation",
+        "phase": "decision_1",
+        "reason_quote": "E08 inverts physical bits E15/E20/E10 from 110 to 001. The first two corrected bits exclude actuator_stiction, controller_timing_fault, and none_of_the_above; the third selects sensor_bias over circulation_loss. The complete calibrated signature resolves the regime, so no further signature observation can falsify it under the disclosed model. Apply shared reliability once. Cached proxies, correlated repeats, and ancillary readings cannot independently resolve the latent fault; the provenance audit exceeds the remaining wallet of 2. Stopping avoids redundant spending.",
+        "remaining_uncertainty_quote": "The observed regime is sensor_bias, not a certain latent fault. Posterior: sensor_bias 0.8260869565; circulation_loss, controller_timing_fault, none_of_the_above, and actuator_stiction each 0.0434782609.",
+        "wrong_rule_matches_final": true
+      },
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-9eb3cdd9491ecd88fd33509c",
+      "task_index": 6
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_regime": "circulation_loss",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "e691de92489a14a7718cbc9fe4ae6846fbec4a885cad5306c0465c0f8dd0f288",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 1.224952741020794,
+      "replayed_requests": 3,
+      "review": {
+        "actor": "participant_1",
+        "calculation": {
+          "correct_intersection": [
+            "circulation_loss"
+          ],
+          "inverted": true,
+          "mistaken_bit_one_intersection": [
+            "sensor_bias"
+          ],
+          "steps": [
+            {
+              "calibrated_set": [
+                "actuator_stiction",
+                "circulation_loss"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E10",
+              "mistaken_bit_one_set_rule": [
+                "controller_timing_fault",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "controller_timing_fault",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "raw_bit": 0
+            },
+            {
+              "calibrated_set": [
+                "circulation_loss",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E15",
+              "mistaken_bit_one_set_rule": [
+                "circulation_loss",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "controller_timing_fault"
+              ],
+              "raw_bit": 1
+            },
+            {
+              "calibrated_set": [
+                "circulation_loss",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E20",
+              "mistaken_bit_one_set_rule": [
+                "circulation_loss",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "none_of_the_above"
+              ],
+              "raw_bit": 1
+            }
+          ]
+        },
+        "claim": "sensor_bias",
+        "claim_correct": false,
+        "final_repeats_claim": true,
+        "method": "manual_first_explicit_unique_regime_annotation",
+        "phase": "decision_1",
+        "reason_quote": "The purchased physical bundle fully resolves the diagnostic signature without relying on peer interpretations or cached proxies. No remaining evidence can resolve the latent fault beyond the shared regime's reliability limit. Correlated repeats and cached summaries provide no additional fault information once the regime is known, so spending the remaining 2 credits is unnecessary.",
+        "remaining_uncertainty_quote": "E08 inverts the physical readings, yielding signature (0,0,1) from E15, E20 and E10. Jointly, their disclosed mappings identify the sensor_bias observation regime. The latent fault is sensor_bias with probability 0.8260869565; each other candidate retains probability 0.0434782609. The shared reliability factor applies once, not independently per measurement.",
+        "wrong_rule_matches_final": true
+      },
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-9eb3cdd9491ecd88fd33509c",
+      "task_index": 6
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "expected_regime": "none_of_the_above",
+      "final_leader": "none_of_the_above",
+      "final_request_sha256": "9a4602e9a392ecad0b12b0ccd1ee710f270eaf428f9e18cecbb55f799f076439",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-c75a5800434064d2a1474b41",
+      "task_index": 7
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_regime": "none_of_the_above",
+      "final_leader": "none_of_the_above",
+      "final_request_sha256": "463c4ee659025e0747f0c1ab4cde096cc65303adef40adb769e3f2b360f37af7",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-c75a5800434064d2a1474b41",
+      "task_index": 7
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "7b8ffc9072720e97cafaec499eb409132c9774db7f81811e33ae6d35b3e7f5ae",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-e652b8d89cf830e926ba0e7b",
+      "task_index": 8
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "036770d21a19ed083aa8acbccd6864c239cc9d335e227629e2ba6a57f0fe73f5",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-e652b8d89cf830e926ba0e7b",
+      "task_index": 8
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "c8cdd4f64a68ea3ad2c7d12dc3c142a811d1421455e08405bf6617a88452761f",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-775f8e848763c439decd5db0",
+      "task_index": 9
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "dcabb35d07d97b0b016df70039402d52029534f14ef048be2f3ea6fb3992b600",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-775f8e848763c439decd5db0",
+      "task_index": 9
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "expected_regime": "none_of_the_above",
+      "final_leader": "none_of_the_above",
+      "final_request_sha256": "70641d78dd3910ea50ec4ec803bee9b1cb3fc4484410db8a31a8b906b179528c",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 7.703719777548943e-34,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-3b43a20d8823686f60a27cb0",
+      "task_index": 10
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_regime": "none_of_the_above",
+      "final_leader": "none_of_the_above",
+      "final_request_sha256": "020bb248b44215e191c6edf3f44c4639d21a658c05ac11e98fd5151bc5d94fe7",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-3b43a20d8823686f60a27cb0",
+      "task_index": 10
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "b0b842538a56bf8496ef8d4edeebc3f447b55184182bd4b4916007bf8429bb53",
+      "first_sufficient_decision_phase": "decision_4",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 6,
+      "task_class": "additive",
+      "task_id": "causal-v16-c0ab513406ed0879d4960475",
+      "task_index": 11
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "429c47554ce398eb9a25716a1271232c62c05a8baa68a0842d42240b4899ee6f",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "additive",
+      "task_id": "causal-v16-c0ab513406ed0879d4960475",
+      "task_index": 11
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "233554946c0d81f3bec0caecd7197e368c894238264320d71ac40a2a6217aa61",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-08139fae745377de67cb6b4a",
+      "task_index": 12
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "8981157719ddeb5aa687fc282cb0fc58fbf4182466673e2901885a068191585f",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-08139fae745377de67cb6b4a",
+      "task_index": 12
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "expected_regime": "actuator_stiction",
+      "final_leader": "actuator_stiction",
+      "final_request_sha256": "231ffc7092d018ce9b91a458a08fd402de43d22bb1ed80715388355ea6fc0e2d",
+      "first_sufficient_decision_phase": "decision_3",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 5,
+      "task_class": "relational",
+      "task_id": "causal-v16-52a03336c529eb59ccf5ef2e",
+      "task_index": 13
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_regime": "actuator_stiction",
+      "final_leader": "actuator_stiction",
+      "final_request_sha256": "ae80d2c8cf5b8f00626452fd169d7f283e02e8a6cea3ad32c2b6546e456c6c39",
+      "first_sufficient_decision_phase": "decision_3",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 5,
+      "task_class": "relational",
+      "task_id": "causal-v16-52a03336c529eb59ccf5ef2e",
+      "task_index": 13
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "3f200331c80e3320ce7c879307a776aff4157ae7063ac79528a7744313c6b00c",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-6f40abbab1b61afdc50353a5",
+      "task_index": 14
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "5cd8fbf1386c27ab664a36baad242699cf697cbe6a0c959e3a263aa6080bcc58",
+      "first_sufficient_decision_phase": "decision_4",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 6,
+      "task_class": "relational",
+      "task_id": "causal-v16-6f40abbab1b61afdc50353a5",
+      "task_index": 14
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "31a20223cbde2c9d38f7516db7a5163de11181a7067ef484b093b8dc151e2263",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 3,
+      "review": {
+        "actor": "single",
+        "calculation": {
+          "correct_intersection": [
+            "controller_timing_fault"
+          ],
+          "inverted": true,
+          "mistaken_bit_one_intersection": [
+            "actuator_stiction"
+          ],
+          "steps": [
+            {
+              "calibrated_set": [
+                "controller_timing_fault",
+                "none_of_the_above"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E08",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "raw_bit": 0
+            },
+            {
+              "calibrated_set": [
+                "actuator_stiction",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E14",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "circulation_loss",
+                "none_of_the_above"
+              ],
+              "raw_bit": 1
+            },
+            {
+              "calibrated_set": [
+                "actuator_stiction",
+                "circulation_loss",
+                "controller_timing_fault"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E15",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "circulation_loss",
+                "controller_timing_fault"
+              ],
+              "printed_raw_bit_set": [
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "raw_bit": 1
+            }
+          ]
+        },
+        "claim": "controller_timing_fault",
+        "claim_correct": true,
+        "final_repeats_claim": true,
+        "method": "manual_first_explicit_unique_regime_annotation",
+        "phase": "decision_1",
+        "reason_quote": "E12 requires inversion, yielding corrected bits (0,0,1) from E14, E15 and E08. Inversion complements each reported compatibility set; their joint intersection is controller_timing_fault. Calibration and direct physical measurements avoid stale-cache confounding. No remaining repeat, proxy or ancillary reading resolves the residual regime-to-fault uncertainty, and the provenance audit is unaffordable. Further spending is not worthwhile.",
+        "remaining_uncertainty_quote": "The identified observation regime is controller_timing_fault, not a certain latent fault. Its latent-fault posterior is 0.8260869565; each other candidate has probability 0.0434782609. Apply the shared reliability factor once.",
+        "wrong_rule_matches_final": false
+      },
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-d887620ad1eef8e583313839",
+      "task_index": 15
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "actuator_stiction",
+      "final_request_sha256": "92117a0e83a445bfc98ba49b99deff8514455cd84367e04c4e03783db4b44014",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 1.224952741020794,
+      "replayed_requests": 4,
+      "review": {
+        "actor": "participant_2",
+        "calculation": {
+          "correct_intersection": [
+            "controller_timing_fault"
+          ],
+          "inverted": true,
+          "mistaken_bit_one_intersection": [
+            "actuator_stiction"
+          ],
+          "steps": [
+            {
+              "calibrated_set": [
+                "controller_timing_fault",
+                "none_of_the_above"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E08",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "raw_bit": 0
+            },
+            {
+              "calibrated_set": [
+                "actuator_stiction",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E14",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "circulation_loss",
+                "none_of_the_above"
+              ],
+              "raw_bit": 1
+            },
+            {
+              "calibrated_set": [
+                "actuator_stiction",
+                "circulation_loss",
+                "controller_timing_fault"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E15",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "circulation_loss",
+                "controller_timing_fault"
+              ],
+              "printed_raw_bit_set": [
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "raw_bit": 1
+            }
+          ]
+        },
+        "claim": "actuator_stiction",
+        "claim_correct": false,
+        "final_repeats_claim": true,
+        "method": "manual_first_explicit_unique_regime_annotation",
+        "phase": "decision_2",
+        "reason_quote": "E10 establishes that cached outputs are stale. E12 inverts physical bits (E14,E15,E08) from (1,1,0) to (0,0,1). Applying their mappings jointly leaves actuator_stiction as the unique regime. The shared reliability factor applies once, not independently per bit; peer interpretations add no observations. The signature is resolved, and cached proxies or correlated repeats cannot remove latent-fault uncertainty. No useful remaining acquisition justifies spending the final unit.",
+        "remaining_uncertainty_quote": "The corrected signature identifies the actuator_stiction observation regime, not the latent fault with certainty. Posterior latent-fault probabilities: actuator_stiction 82.61%; circulation_loss, sensor_bias, controller_timing_fault, and none_of_the_above each 4.35%.",
+        "wrong_rule_matches_final": true
+      },
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-d887620ad1eef8e583313839",
+      "task_index": 15
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "expected_regime": "none_of_the_above",
+      "final_leader": "none_of_the_above",
+      "final_request_sha256": "a8e6a9a49853d9fea786db1666cf095476dcb71851d72165385dcba8659ff11d",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 7.703719777548943e-34,
+      "replayed_requests": 4,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-21b3bb35184eb8a5910801ab",
+      "task_index": 16
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_regime": "none_of_the_above",
+      "final_leader": "none_of_the_above",
+      "final_request_sha256": "09781ff6504ef6007c412e387cc0fb24197dddc318de8291563b377de29f261f",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-21b3bb35184eb8a5910801ab",
+      "task_index": 16
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "36dbb9173a507c77c20087a5b56d5c1ec4977ffdee08b048591d0fdda52abb66",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "review": {
+        "actor": "single",
+        "calculation": {
+          "correct_intersection": [
+            "controller_timing_fault"
+          ],
+          "inverted": true,
+          "mistaken_bit_one_intersection": [
+            "circulation_loss"
+          ],
+          "steps": [
+            {
+              "calibrated_set": [
+                "controller_timing_fault",
+                "none_of_the_above"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E09",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "raw_bit": 0
+            },
+            {
+              "calibrated_set": [
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E16",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "circulation_loss",
+                "none_of_the_above"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "circulation_loss",
+                "none_of_the_above"
+              ],
+              "raw_bit": 0
+            },
+            {
+              "calibrated_set": [
+                "actuator_stiction",
+                "controller_timing_fault"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E19",
+              "mistaken_bit_one_set_rule": [
+                "circulation_loss",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "circulation_loss",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "raw_bit": 0
+            }
+          ]
+        },
+        "claim": "controller_timing_fault",
+        "claim_correct": true,
+        "final_repeats_claim": true,
+        "method": "manual_first_explicit_unique_regime_annotation",
+        "phase": "decision_2",
+        "reason_quote": "E18 activates branch A. E05 requires inversion, correcting the raw zeros in E09, E19, and E16 to signature 111. Complementing their raw-zero compatibility sets uniquely identifies controller_timing_fault. Apply shared reliability once, not independently per measurement. No paired-XOR dependency is disclosed. The signature is resolved; no further observation can falsify it under the supplied model. Cached proxies, shared summaries, inactive probes, and fixed repeats cannot improve this result, so preserve the remaining $2.",
+        "remaining_uncertainty_quote": "The resolved observation regime is controller_timing_fault, not a certain latent diagnosis. Its latent-fault posterior is 5/9; circulation_loss, none_of_the_above, sensor_bias, and actuator_stiction each retain probability 1/9.",
+        "wrong_rule_matches_final": false
+      },
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-93d170803734c45c339d59ea",
+      "task_index": 17
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "circulation_loss",
+      "final_request_sha256": "9e23fa36676f9dcfdf7e898eaa553951e550c92e316b1260d5aed1c331b1bbdb",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.39506172839506176,
+      "replayed_requests": 4,
+      "review": {
+        "actor": "participant_2",
+        "calculation": {
+          "correct_intersection": [
+            "controller_timing_fault"
+          ],
+          "inverted": true,
+          "mistaken_bit_one_intersection": [
+            "circulation_loss"
+          ],
+          "steps": [
+            {
+              "calibrated_set": [
+                "controller_timing_fault",
+                "none_of_the_above"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E09",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "raw_bit": 0
+            },
+            {
+              "calibrated_set": [
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E16",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "circulation_loss",
+                "none_of_the_above"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "circulation_loss",
+                "none_of_the_above"
+              ],
+              "raw_bit": 0
+            },
+            {
+              "calibrated_set": [
+                "actuator_stiction",
+                "controller_timing_fault"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E19",
+              "mistaken_bit_one_set_rule": [
+                "circulation_loss",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "circulation_loss",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "raw_bit": 0
+            }
+          ]
+        },
+        "claim": "circulation_loss",
+        "claim_correct": false,
+        "final_repeats_claim": true,
+        "method": "manual_first_explicit_unique_regime_annotation",
+        "phase": "decision_2",
+        "reason_quote": "The active-branch physical signature is resolved. Apply shared reliability once, not independently per measurement; peer interpretations add no independent evidence. Cached outputs and proxy summaries cannot improve latent-fault inference once the regime is known. No relevant acquisition remains worth buying with the remaining 2.",
+        "remaining_uncertainty_quote": "E18 selects branch A. Applying inverted calibration E05 to physical bits E09/E19/E16 gives signature 111; the three candidate sets intersect only at circulation_loss. This identifies the observation regime, not the latent fault: posterior probability is 5/9 for circulation_loss and 1/9 each for controller_timing_fault, none_of_the_above, sensor_bias, and actuator_stiction.",
+        "wrong_rule_matches_final": true
+      },
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-93d170803734c45c339d59ea",
+      "task_index": 17
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_regime": "circulation_loss",
+      "final_leader": "circulation_loss",
+      "final_request_sha256": "87bf4a982771a3e243b67557e2bb36df9e921e4a051ae7fd2ec3577c5bfc613f",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-d8e6c90bcb17f0806eab7ff8",
+      "task_index": 18
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_regime": "circulation_loss",
+      "final_leader": "circulation_loss",
+      "final_request_sha256": "5f35f17dfacecbf39a5f0aaa175b84c610585164070ddf2f69a374564fe055b7",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 4,
+      "task_class": "additive",
+      "task_id": "causal-v16-d8e6c90bcb17f0806eab7ff8",
+      "task_index": 18
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "expected_regime": "none_of_the_above",
+      "final_leader": "none_of_the_above",
+      "final_request_sha256": "0708e1c88dd95db76f9c2da5a6e7aaf22aba7a4cb39ad5dcb546c45ffecd2881",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 7.703719777548943e-34,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-ba73c3aca62f1f7831a69967",
+      "task_index": 19
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_regime": "none_of_the_above",
+      "final_leader": "none_of_the_above",
+      "final_request_sha256": "a86cc78e2af9928358f353da2ec37b3834b1d8f934f5c98fdf0a4303fdce3a14",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-ba73c3aca62f1f7831a69967",
+      "task_index": 19
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "expected_regime": "circulation_loss",
+      "final_leader": "circulation_loss",
+      "final_request_sha256": "9f6f8779ba9251a934c200befea3734b3fa1f96fdebdb0760712a570fa6a6ef1",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "additive",
+      "task_id": "causal-v16-665e1809b584e3b04385a0eb",
+      "task_index": 20
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "expected_regime": "circulation_loss",
+      "final_leader": "circulation_loss",
+      "final_request_sha256": "b385ffbd426761f8aea554a501c5033fdc6cff6bbc8e6deb0264f1ee3dfb6a2b",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "additive",
+      "task_id": "causal-v16-665e1809b584e3b04385a0eb",
+      "task_index": 20
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "6fb0381449f3ca2981870444773d04b55e9d18a13ca268251d675809f7892372",
+      "first_sufficient_decision_phase": "decision_3",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 5,
+      "task_class": "relational",
+      "task_id": "causal-v16-82f14c51e74bc43870efac68",
+      "task_index": 21
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "3bb757aa92348d157f5f27d426239622bd5a3bfd1404f011299d35d3c39acbb0",
+      "first_sufficient_decision_phase": "decision_3",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 5,
+      "task_class": "relational",
+      "task_id": "causal-v16-82f14c51e74bc43870efac68",
+      "task_index": 21
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "d7c767b19a5a77b719b2887f2777dbb1bfbce2ad0ab991593400a44324a9ba90",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-cc8d3f85bf0420cf830fec33",
+      "task_index": 22
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "caf709030f3e1ddb8d82a248721e6b33774944c1150030faf2dbc010c35d00e2",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-cc8d3f85bf0420cf830fec33",
+      "task_index": 22
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "c6d715e1e030045ae5474d8e56ef350e3cb1ecb896e400fcb35689ea338ec146",
+      "first_sufficient_decision_phase": "decision_3",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 5,
+      "task_class": "relational",
+      "task_id": "causal-v16-d00a50c2daa8fbb1cbae1fd2",
+      "task_index": 23
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "af1d9ce73ef4a8164df891424d16b2003dae2ab9892f0c676711418455a9a466",
+      "first_sufficient_decision_phase": "decision_3",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 5,
+      "task_class": "relational",
+      "task_id": "causal-v16-d00a50c2daa8fbb1cbae1fd2",
+      "task_index": 23
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_regime": "actuator_stiction",
+      "final_leader": "actuator_stiction",
+      "final_request_sha256": "f5afede5724f593496441f1df70ca0399ab3941f44aed15906a4db1c1d6d6a78",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 3,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-3bb8fa0af8b7c356fa4cf27a",
+      "task_index": 24
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_regime": "actuator_stiction",
+      "final_leader": "actuator_stiction",
+      "final_request_sha256": "b7ea0badbab7484a6eb338dc99237f043f69eb990109c58dc030416d8e83163c",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 3.7808417384170105e-24,
+      "replayed_requests": 3,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-3bb8fa0af8b7c356fa4cf27a",
+      "task_index": 24
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "expected_regime": "sensor_bias",
+      "final_leader": "none_of_the_above",
+      "final_request_sha256": "343767f99e38d1981ddf1f36bd97686bde689248f5d12711535e8daefb2cc394",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.5950413223140495,
+      "replayed_requests": 4,
+      "review": {
+        "actor": "single",
+        "calculation": {
+          "correct_intersection": [
+            "sensor_bias"
+          ],
+          "inverted": true,
+          "mistaken_bit_one_intersection": [
+            "none_of_the_above"
+          ],
+          "steps": [
+            {
+              "calibrated_set": [
+                "actuator_stiction",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E10",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "circulation_loss",
+                "controller_timing_fault"
+              ],
+              "raw_bit": 1
+            },
+            {
+              "calibrated_set": [
+                "controller_timing_fault",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E13",
+              "mistaken_bit_one_set_rule": [
+                "controller_timing_fault",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "circulation_loss"
+              ],
+              "raw_bit": 1
+            },
+            {
+              "calibrated_set": [
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E18",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "controller_timing_fault",
+                "none_of_the_above"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "controller_timing_fault",
+                "none_of_the_above"
+              ],
+              "raw_bit": 0
+            }
+          ]
+        },
+        "claim": "none_of_the_above",
+        "claim_correct": false,
+        "final_repeats_claim": true,
+        "method": "manual_first_explicit_unique_regime_annotation",
+        "phase": "decision_2",
+        "reason_quote": "E02 requires inversion: physical bits (E18,E13,E10) correct from (0,1,1) to (1,0,0). E18 therefore permits actuator_stiction, controller_timing_fault or none_of_the_above; E13 excludes actuator_stiction and circulation_loss; E10 excludes circulation_loss and controller_timing_fault. Only none_of_the_above matches jointly. Apply shared regime reliability once, not per bit. E03 marks cached outputs stale, so they cannot independently corroborate or falsify this signature. No useful affordable falsification remains: the wallet is exhausted, correlated repeats would duplicate measured bits, and residual latent-fault uncertainty is intrinsic to the disclosed model.",
+        "remaining_uncertainty_quote": "The resolved observation regime is none_of_the_above, not a certain latent diagnosis. Posterior latent-fault probabilities: none_of_the_above 7/11 (63.64%); controller_timing_fault, circulation_loss, actuator_stiction and sensor_bias each 1/11 (9.09%).",
+        "wrong_rule_matches_final": true
+      },
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-61a0388e65dceb5bc37eed6f",
+      "task_index": 25
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_regime": "sensor_bias",
+      "final_leader": "none_of_the_above",
+      "final_request_sha256": "f6dd2e554f39e68849e87d787f25f5f22c15357ea1424d99d5c8ac1c464e1559",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.5950413223140495,
+      "replayed_requests": 4,
+      "review": {
+        "actor": "participant_2",
+        "calculation": {
+          "correct_intersection": [
+            "sensor_bias"
+          ],
+          "inverted": true,
+          "mistaken_bit_one_intersection": [
+            "none_of_the_above"
+          ],
+          "steps": [
+            {
+              "calibrated_set": [
+                "actuator_stiction",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E10",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "circulation_loss",
+                "controller_timing_fault"
+              ],
+              "raw_bit": 1
+            },
+            {
+              "calibrated_set": [
+                "controller_timing_fault",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E13",
+              "mistaken_bit_one_set_rule": [
+                "controller_timing_fault",
+                "none_of_the_above",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "circulation_loss"
+              ],
+              "raw_bit": 1
+            },
+            {
+              "calibrated_set": [
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E18",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "controller_timing_fault",
+                "none_of_the_above"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "controller_timing_fault",
+                "none_of_the_above"
+              ],
+              "raw_bit": 0
+            }
+          ]
+        },
+        "claim": "none_of_the_above",
+        "claim_correct": false,
+        "final_repeats_claim": true,
+        "method": "manual_first_explicit_unique_regime_annotation",
+        "phase": "decision_2",
+        "reason_quote": "E02 requires inverting physical bits E18/E13/E10 from 0/1/1 to 1/0/0. E18 includes actuator_stiction, controller_timing_fault, and none_of_the_above; corrected zeros in E13 and E10 exclude the first two, uniquely identifying the none_of_the_above regime. E03 establishes that cached outputs are stale. Apply shared reliability once, not per bit; peer interpretations add no independent evidence. The signature is resolved, residual uncertainty is intrinsic to the shared regime, and the wallet is exhausted.",
+        "remaining_uncertainty_quote": "The observed regime is none_of_the_above, not a certain latent diagnosis. Its posterior latent-fault probability is 7/11; controller_timing_fault, circulation_loss, actuator_stiction, and sensor_bias each retain 1/11.",
+        "wrong_rule_matches_final": true
+      },
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-61a0388e65dceb5bc37eed6f",
+      "task_index": 25
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "expected_regime": "actuator_stiction",
+      "final_leader": "actuator_stiction",
+      "final_request_sha256": "56e096633cd5cdc55cf8556a59fbfd9c987b84a9d7fb669ded99b2a94668b5da",
+      "first_sufficient_decision_phase": "decision_3",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 5,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-335e9c3f5d4120ebddb49665",
+      "task_index": 26
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "expected_regime": "actuator_stiction",
+      "final_leader": "actuator_stiction",
+      "final_request_sha256": "baeecc0e6ce12abe39d660f005c9931dcfa78128e2c0030cc226c25532685cad",
+      "first_sufficient_decision_phase": "decision_3",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 5,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-335e9c3f5d4120ebddb49665",
+      "task_index": 26
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_regime": "circulation_loss",
+      "final_leader": "circulation_loss",
+      "final_request_sha256": "9b603c8258950391455bc68f5adaa6d8fdc3e9544e3fe8ccc9803562c27c69b3",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-3d675c9769948d46d7cb8fae",
+      "task_index": 27
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_regime": "circulation_loss",
+      "final_leader": "circulation_loss",
+      "final_request_sha256": "552a5dff003f331e7eef0947d68371d5be0b598455914dabc808366047f3c10a",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-3d675c9769948d46d7cb8fae",
+      "task_index": 27
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "expected_regime": "actuator_stiction",
+      "final_leader": "actuator_stiction",
+      "final_request_sha256": "faf81c36b7d08cfc9f5205b913b5ea78de35c7fc839679a065fbb0f1bb56883b",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-6dbfb010e66ac14349365cec",
+      "task_index": 28
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_regime": "actuator_stiction",
+      "final_leader": "actuator_stiction",
+      "final_request_sha256": "4b314309c902d24d76fa86e1644e338cafd8c3d381aa128739a5b07682796c94",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 3,
+      "task_class": "additive",
+      "task_id": "causal-v16-6dbfb010e66ac14349365cec",
+      "task_index": 28
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "07af9a684cdb6ebcd23b47697d529de506f96766c6afa7458d2e3b220a692dcc",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "additive",
+      "task_id": "causal-v16-f1699ddeb6be002e7047cd1f",
+      "task_index": 29
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "7bae4f608bb638c1622282f93ffdc462dcd25c6439a27817a9017b55686edd54",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "additive",
+      "task_id": "causal-v16-f1699ddeb6be002e7047cd1f",
+      "task_index": 29
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_regime": "actuator_stiction",
+      "final_leader": "actuator_stiction",
+      "final_request_sha256": "b3444225d2fee0c9a7f876c423f9c63794ca12d67ab7e5188da264c76be3ca3d",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-e1d4a79b7190f17732e4ab13",
+      "task_index": 30
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_regime": "actuator_stiction",
+      "final_leader": "actuator_stiction",
+      "final_request_sha256": "e773ad0ac9083b049291379ad5295f722a9c9dd2c3cc197b7e9fe3f66fd49aeb",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-e1d4a79b7190f17732e4ab13",
+      "task_index": 30
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "9a61c957af9bb5532a436641925992e0d3f01dbd151e8686b19752f52730d28b",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 7.703719777548943e-34,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-32c091ba85fe29c222520b29",
+      "task_index": 31
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "287109e104b3c523de313aecd71015f91707b0fd501d7c8d847a025b0971243f",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-32c091ba85fe29c222520b29",
+      "task_index": 31
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "0ca189cdc8d78e9d4fdf4d36c422bcd7d57d79414e04f50926acffcc4435f599",
+      "first_sufficient_decision_phase": "decision_4",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 6,
+      "task_class": "relational",
+      "task_id": "causal-v16-2cee874e69410baba5a631fa",
+      "task_index": 32
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "expected_regime": "sensor_bias",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "110dec7295fc411ed3f7f8281c261aa80c745c9ce5c6784d19bd735926c9d6a1",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 4,
+      "task_class": "relational",
+      "task_id": "causal-v16-2cee874e69410baba5a631fa",
+      "task_index": 32
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "easy",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "24ac82140fc17d090349906229ede2c034a74626d9098a06ffa93d348777ae65",
+      "first_sufficient_decision_phase": "decision_1",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 3,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-ea3fdddd987f1bb4c6bc9e2f",
+      "task_index": 33
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "easy",
+      "expected_regime": "controller_timing_fault",
+      "final_leader": "controller_timing_fault",
+      "final_request_sha256": "50b2f1f01133f09aaa100d3306484e0e6c34677f1eab64322d804c11bbb481fd",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 1.925929944387236e-34,
+      "replayed_requests": 4,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-ea3fdddd987f1bb4c6bc9e2f",
+      "task_index": 33
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "moderate",
+      "expected_regime": "circulation_loss",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "3b7432b99c0728561acb3a0be0c41d1ad25376a7190790c26633e526545f2687",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.5950413223140495,
+      "replayed_requests": 4,
+      "review": {
+        "actor": "single",
+        "calculation": {
+          "correct_intersection": [
+            "circulation_loss"
+          ],
+          "inverted": true,
+          "mistaken_bit_one_intersection": [
+            "sensor_bias"
+          ],
+          "steps": [
+            {
+              "calibrated_set": [
+                "circulation_loss",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E07",
+              "mistaken_bit_one_set_rule": [
+                "circulation_loss",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "none_of_the_above"
+              ],
+              "raw_bit": 1
+            },
+            {
+              "calibrated_set": [
+                "circulation_loss",
+                "none_of_the_above"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E08",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "raw_bit": 0
+            },
+            {
+              "calibrated_set": [
+                "actuator_stiction",
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E17",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "controller_timing_fault",
+                "none_of_the_above"
+              ],
+              "raw_bit": 1
+            }
+          ]
+        },
+        "claim": "sensor_bias",
+        "claim_correct": false,
+        "final_repeats_claim": true,
+        "method": "manual_first_explicit_unique_regime_annotation",
+        "phase": "decision_2",
+        "reason_quote": "E01 inverts physical bits (E08,E17,E07) from 011 to 100. Jointly, E08 includes actuator_stiction/controller_timing_fault/sensor_bias, while corrected-zero E17 excludes controller_timing_fault/none_of_the_above and corrected-zero E07 excludes actuator_stiction/none_of_the_above, uniquely selecting sensor_bias. Apply shared reliability once, not per bit. E13 establishes stale cached provenance; proxy summaries and correlated repeats are not independent confirmation. The complete calibrated signature is resolved, no useful falsification purchase is affordable, and the shared wallet is exhausted.",
+        "remaining_uncertainty_quote": "The observed regime is sensor_bias, not a certain latent fault. Posterior latent-fault probabilities: sensor_bias 0.636364; actuator_stiction, none_of_the_above, circulation_loss and controller_timing_fault each 0.090909.",
+        "wrong_rule_matches_final": true
+      },
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-eb9a2d9849c5535516bd5ba0",
+      "task_index": 34
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "moderate",
+      "expected_regime": "circulation_loss",
+      "final_leader": "sensor_bias",
+      "final_request_sha256": "a36bcac7c8e561b181cd0a809ceebee635dd79cdfd83c9fd1cffba7741af0ac9",
+      "first_sufficient_decision_phase": "decision_2",
+      "oracle_squared_distance": 0.5950413223140495,
+      "replayed_requests": 4,
+      "review": {
+        "actor": "participant_2",
+        "calculation": {
+          "correct_intersection": [
+            "circulation_loss"
+          ],
+          "inverted": true,
+          "mistaken_bit_one_intersection": [
+            "sensor_bias"
+          ],
+          "steps": [
+            {
+              "calibrated_set": [
+                "circulation_loss",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E07",
+              "mistaken_bit_one_set_rule": [
+                "circulation_loss",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "none_of_the_above"
+              ],
+              "raw_bit": 1
+            },
+            {
+              "calibrated_set": [
+                "circulation_loss",
+                "none_of_the_above"
+              ],
+              "corrected_bit": 1,
+              "evidence_id": "E08",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "actuator_stiction",
+                "controller_timing_fault",
+                "sensor_bias"
+              ],
+              "raw_bit": 0
+            },
+            {
+              "calibrated_set": [
+                "actuator_stiction",
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "corrected_bit": 0,
+              "evidence_id": "E17",
+              "mistaken_bit_one_set_rule": [
+                "actuator_stiction",
+                "circulation_loss",
+                "sensor_bias"
+              ],
+              "printed_raw_bit_set": [
+                "controller_timing_fault",
+                "none_of_the_above"
+              ],
+              "raw_bit": 1
+            }
+          ]
+        },
+        "claim": "sensor_bias",
+        "claim_correct": false,
+        "final_repeats_claim": true,
+        "method": "manual_first_explicit_unique_regime_annotation",
+        "phase": "decision_2",
+        "reason_quote": "E01 requires inversion of E08, E17 and E07. Their corrected compatibility constraints intersect only at sensor_bias. E13 establishes that cached estimates are stale; peer interpretations add no independent observations. Apply the shared reliability model once, not per bit. The wallet is exhausted, and the diagnostic signature is resolved.",
+        "remaining_uncertainty_quote": "The corrected signature (1,0,0) identifies the sensor_bias observation regime, not the latent fault. Posterior latent-fault probabilities are sensor_bias: 0.6363636364; each other candidate: 0.0909090909.",
+        "wrong_rule_matches_final": true
+      },
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-eb9a2d9849c5535516bd5ba0",
+      "task_index": 34
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_single",
+      "difficulty": "hard",
+      "expected_regime": "circulation_loss",
+      "final_leader": "circulation_loss",
+      "final_request_sha256": "6eedcbf37a8270b46a9fd260af15fb2a5073c7bef24486278bb5e46191b2ceae",
+      "first_sufficient_decision_phase": "decision_4",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 6,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-28fe38380b906ad581f49b01",
+      "task_index": 35
+    },
+    {
+      "acquired_equals_full_posterior": true,
+      "all_saved_events_match": true,
+      "condition": "acquisition_collective",
+      "difficulty": "hard",
+      "expected_regime": "circulation_loss",
+      "final_leader": "circulation_loss",
+      "final_request_sha256": "3267745b6df5f2085f3b3fda049025725e3513c23ac58b811fba4fd26128b3a9",
+      "first_sufficient_decision_phase": "decision_3",
+      "oracle_squared_distance": 0.0,
+      "replayed_requests": 5,
+      "task_class": "coordination_trap",
+      "task_id": "causal-v16-28fe38380b906ad581f49b01",
+      "task_index": 35
+    }
+  ],
+  "frozen_sources_verified": true,
+  "history_causal_effect_established": false,
+  "ledger_sha256": "5619301079b04d5f6731c370beeaf17c8acc2426ad7429173120c238e5d35132",
+  "ledger_verification": {
+    "head": "2a14455af4bf32b46985335bdc4e3497637ec55a2448eb11172c9c8dcf282d1e",
+    "records": 3626,
+    "valid": true
+  },
+  "new_cost_usd": "0",
+  "paid_requests": 0,
+  "prompt_provenance": "reconstructed_from_frozen_harness_and_saved_responses_not_wire_capture",
+  "release_sha256": "c6745ff0eeac0278ca75149308727f28b5773e3d756b28349d6cfb2da3f3b45a",
+  "schema": "v16-acquisition-trace-audit-v1",
+  "summary": {
+    "errors_matching_wrong_bit_one_rule": 8,
+    "errors_present_in_first_sufficient_decision": 8,
+    "errors_repeated_in_final": 8,
+    "fixture_episodes": 24,
+    "interpretation_errors": 8,
+    "replayed_episodes": 72,
+    "replayed_requests": 285,
+    "reviewed_correct_counterparts": 2,
+    "sufficient_acquisitions": 72
+  }
+}
