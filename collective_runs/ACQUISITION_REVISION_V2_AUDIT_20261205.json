@@ -1,0 +1,2805 @@
+{
+  "automatic_promotion": false,
+  "cells": [
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.00018122199981007725,
+          "evidence_spend": 3.0,
+          "gap": 0.2836607142857143,
+          "gap_above_public_optimum": 0.058660714285714316,
+          "policy_states": 7,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.0
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00011422499665059149,
+          "evidence_spend": 3.0000000000000004,
+          "gap": 0.225,
+          "gap_above_public_optimum": 0,
+          "policy_states": 4,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.2
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.00013998200302012265,
+          "evidence_spend": 3.0000000000000004,
+          "gap": 0.225,
+          "gap_above_public_optimum": 0,
+          "policy_states": 12,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.2
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.00017713299894239753,
+          "evidence_spend": 3.0,
+          "gap": 0.2641071428571429,
+          "gap_above_public_optimum": 0.03910714285714287,
+          "policy_states": 12,
+          "purchase_batches": 1.6666666666666667,
+          "sufficient_probability": 0.06666666666666667
+        }
+      },
+      "profile": 0,
+      "task_class": "direct",
+      "wallet": 3
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 6.120098987594247e-05,
+          "evidence_spend": 3.0,
+          "gap": 0.2836607142857143,
+          "gap_above_public_optimum": 0.0867857142857143,
+          "policy_states": 7,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.0
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00021020199346821755,
+          "evidence_spend": 3.4000000000000004,
+          "gap": 0.19687500000000002,
+          "gap_above_public_optimum": 0,
+          "policy_states": 6,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.2
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.00019084999803453684,
+          "evidence_spend": 3.4000000000000004,
+          "gap": 0.19687500000000002,
+          "gap_above_public_optimum": 0,
+          "policy_states": 18,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.2
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0002739890041993931,
+          "evidence_spend": 3.4333333333333336,
+          "gap": 0.24026785714285723,
+          "gap_above_public_optimum": 0.043392857142857205,
+          "policy_states": 18,
+          "purchase_batches": 1.9333333333333333,
+          "sufficient_probability": 0.09999999999999999
+        }
+      },
+      "profile": 0,
+      "task_class": "direct",
+      "wallet": 4
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0003009490028489381,
+          "evidence_spend": 6.000000000000001,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 17,
+          "purchase_batches": 3.0,
+          "sufficient_probability": 1.0
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00012761099787894636,
+          "evidence_spend": 5.0,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 6,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 1.0
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.00036544501199387014,
+          "evidence_spend": 4.6,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 38,
+          "purchase_batches": 1.8,
+          "sufficient_probability": 1.0
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0004775520064868033,
+          "evidence_spend": 5.575000000000001,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 38,
+          "purchase_batches": 2.15,
+          "sufficient_probability": 1.0
+        }
+      },
+      "profile": 0,
+      "task_class": "direct",
+      "wallet": 6
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.00022407800133805722,
+          "evidence_spend": 3.0,
+          "gap": 0.3289821428571431,
+          "gap_above_public_optimum": 0.1039821428571431,
+          "policy_states": 7,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.0
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 9.630899876356125e-05,
+          "evidence_spend": 3.0000000000000004,
+          "gap": 0.225,
+          "gap_above_public_optimum": 0,
+          "policy_states": 4,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.2
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.00012706501001957804,
+          "evidence_spend": 3.0000000000000004,
+          "gap": 0.225,
+          "gap_above_public_optimum": 0,
+          "policy_states": 12,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.2
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.00016354199033230543,
+          "evidence_spend": 3.0,
+          "gap": 0.2943214285714287,
+          "gap_above_public_optimum": 0.06932142857142867,
+          "policy_states": 12,
+          "purchase_batches": 1.6666666666666667,
+          "sufficient_probability": 0.06666666666666667
+        }
+      },
+      "profile": 1,
+      "task_class": "direct",
+      "wallet": 3
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 6.047698843758553e-05,
+          "evidence_spend": 3.0,
+          "gap": 0.3289821428571431,
+          "gap_above_public_optimum": 0.10848214285714303,
+          "policy_states": 7,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.0
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00013472599675878882,
+          "evidence_spend": 3.4000000000000004,
+          "gap": 0.22050000000000008,
+          "gap_above_public_optimum": 0,
+          "policy_states": 6,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.2
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0001811820111470297,
+          "evidence_spend": 3.4000000000000004,
+          "gap": 0.22050000000000008,
+          "gap_above_public_optimum": 0,
+          "policy_states": 18,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.2
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0002654470008565113,
+          "evidence_spend": 3.4333333333333336,
+          "gap": 0.2747410714285716,
+          "gap_above_public_optimum": 0.05424107142857154,
+          "policy_states": 18,
+          "purchase_batches": 1.9333333333333333,
+          "sufficient_probability": 0.10000000000000002
+        }
+      },
+      "profile": 1,
+      "task_class": "direct",
+      "wallet": 4
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0002453049964969978,
+          "evidence_spend": 6.0,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 17,
+          "purchase_batches": 3.0,
+          "sufficient_probability": 1.0
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00013314199168235064,
+          "evidence_spend": 5.0,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 6,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 1.0
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.00045859899546485394,
+          "evidence_spend": 4.6,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 38,
+          "purchase_batches": 1.8,
+          "sufficient_probability": 1.0
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.00046362800640054047,
+          "evidence_spend": 5.575000000000001,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 38,
+          "purchase_batches": 2.15,
+          "sufficient_probability": 1.0
+        }
+      },
+      "profile": 1,
+      "task_class": "direct",
+      "wallet": 6
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0001704460009932518,
+          "evidence_spend": 3.0,
+          "gap": 0.1968750000000001,
+          "gap_above_public_optimum": 8.326672684688674e-17,
+          "policy_states": 9,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.0001334590051556006,
+          "evidence_spend": 2.4,
+          "gap": 0.19687500000000002,
+          "gap_above_public_optimum": 0,
+          "policy_states": 6,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.2
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.00014015099441166967,
+          "evidence_spend": 2.4,
+          "gap": 0.19687500000000002,
+          "gap_above_public_optimum": 0,
+          "policy_states": 14,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.2
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.00016600100207142532,
+          "evidence_spend": 2.9333333333333336,
+          "gap": 0.24375000000000013,
+          "gap_above_public_optimum": 0.04687500000000011,
+          "policy_states": 14,
+          "purchase_batches": 1.5999999999999999,
+          "sufficient_probability": 0.13333333333333333
+        }
+      },
+      "profile": 2,
+      "task_class": "direct",
+      "wallet": 3
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 7.120799273252487e-05,
+          "evidence_spend": 3.0,
+          "gap": 0.1968750000000001,
+          "gap_above_public_optimum": 8.326672684688674e-17,
+          "policy_states": 9,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00013259000843390822,
+          "evidence_spend": 2.4,
+          "gap": 0.19687500000000002,
+          "gap_above_public_optimum": 0,
+          "policy_states": 6,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.2
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0002248960081487894,
+          "evidence_spend": 2.4,
+          "gap": 0.19687500000000002,
+          "gap_above_public_optimum": 0,
+          "policy_states": 18,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.2
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0002552130026742816,
+          "evidence_spend": 3.4333333333333336,
+          "gap": 0.24026785714285723,
+          "gap_above_public_optimum": 0.043392857142857205,
+          "policy_states": 18,
+          "purchase_batches": 1.9333333333333333,
+          "sufficient_probability": 0.09999999999999999
+        }
+      },
+      "profile": 2,
+      "task_class": "direct",
+      "wallet": 4
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.00023238100402522832,
+          "evidence_spend": 5.4,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 17,
+          "purchase_batches": 2.8,
+          "sufficient_probability": 1.0
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00020585599122568965,
+          "evidence_spend": 4.4,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 8,
+          "purchase_batches": 1.8,
+          "sufficient_probability": 1.0
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0003596500027924776,
+          "evidence_spend": 4.4,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 38,
+          "purchase_batches": 1.8,
+          "sufficient_probability": 1.0
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0005842730024596676,
+          "evidence_spend": 5.500000000000001,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 38,
+          "purchase_batches": 2.15,
+          "sufficient_probability": 1.0
+        }
+      },
+      "profile": 2,
+      "task_class": "direct",
+      "wallet": 6
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.00031184499675873667,
+          "evidence_spend": 3.0,
+          "gap": 0.2205000000000002,
+          "gap_above_public_optimum": 1.1102230246251565e-16,
+          "policy_states": 9,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.2
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.0002557580010034144,
+          "evidence_spend": 2.4,
+          "gap": 0.22050000000000008,
+          "gap_above_public_optimum": 0,
+          "policy_states": 6,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.2
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0002700949989957735,
+          "evidence_spend": 2.4,
+          "gap": 0.22050000000000008,
+          "gap_above_public_optimum": 0,
+          "policy_states": 14,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.2
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0003359569964231923,
+          "evidence_spend": 2.9333333333333336,
+          "gap": 0.25950000000000023,
+          "gap_above_public_optimum": 0.039000000000000146,
+          "policy_states": 14,
+          "purchase_batches": 1.5999999999999999,
+          "sufficient_probability": 0.13333333333333333
+        }
+      },
+      "profile": 3,
+      "task_class": "direct",
+      "wallet": 3
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0001342109899269417,
+          "evidence_spend": 3.0,
+          "gap": 0.2205000000000002,
+          "gap_above_public_optimum": 1.1102230246251565e-16,
+          "policy_states": 9,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.2
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00024169300741050392,
+          "evidence_spend": 2.4,
+          "gap": 0.22050000000000008,
+          "gap_above_public_optimum": 0,
+          "policy_states": 6,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.2
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.00033995900594163686,
+          "evidence_spend": 2.4,
+          "gap": 0.22050000000000008,
+          "gap_above_public_optimum": 0,
+          "policy_states": 18,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.2
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.000613441996392794,
+          "evidence_spend": 3.4333333333333336,
+          "gap": 0.2747410714285716,
+          "gap_above_public_optimum": 0.05424107142857154,
+          "policy_states": 18,
+          "purchase_batches": 1.9333333333333333,
+          "sufficient_probability": 0.10000000000000002
+        }
+      },
+      "profile": 3,
+      "task_class": "direct",
+      "wallet": 4
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.00041641099960543215,
+          "evidence_spend": 5.4,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 17,
+          "purchase_batches": 2.8000000000000003,
+          "sufficient_probability": 1.0
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00038791599217802286,
+          "evidence_spend": 4.4,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 8,
+          "purchase_batches": 1.8,
+          "sufficient_probability": 1.0
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0007369089871644974,
+          "evidence_spend": 4.4,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 38,
+          "purchase_batches": 1.8,
+          "sufficient_probability": 1.0
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0009069719963008538,
+          "evidence_spend": 5.500000000000001,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 38,
+          "purchase_batches": 2.15,
+          "sufficient_probability": 1.0
+        }
+      },
+      "profile": 3,
+      "task_class": "direct",
+      "wallet": 6
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0009935010020853952,
+          "evidence_spend": 2.0,
+          "gap": 0.42272727272727284,
+          "gap_above_public_optimum": 0.1977272727272727,
+          "policy_states": 5,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.0
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.003997914987849072,
+          "evidence_spend": 2.9999999999999996,
+          "gap": 0.22500000000000017,
+          "gap_above_public_optimum": 2.7755575615628914e-17,
+          "policy_states": 10,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.006562092006788589,
+          "evidence_spend": 3.0,
+          "gap": 0.22500000000000014,
+          "gap_above_public_optimum": 0,
+          "policy_states": 70,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.001368614990497008,
+          "evidence_spend": 2.5,
+          "gap": 0.3238636363636365,
+          "gap_above_public_optimum": 0.09886363636363638,
+          "policy_states": 14,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.09999999999999998
+        }
+      },
+      "profile": 0,
+      "task_class": "complementary",
+      "wallet": 3
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 4.880300548393279e-05,
+          "evidence_spend": 2.0,
+          "gap": 0.42272727272727284,
+          "gap_above_public_optimum": 0.1977272727272727,
+          "policy_states": 5,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.0
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.013058358992566355,
+          "evidence_spend": 2.9999999999999996,
+          "gap": 0.22500000000000017,
+          "gap_above_public_optimum": 2.7755575615628914e-17,
+          "policy_states": 10,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.009218221995979548,
+          "evidence_spend": 3.0,
+          "gap": 0.22500000000000014,
+          "gap_above_public_optimum": 0,
+          "policy_states": 188,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "random_bundle": {
+          "elapsed_seconds": 9.086000500246882e-05,
+          "evidence_spend": 2.5,
+          "gap": 0.3238636363636365,
+          "gap_above_public_optimum": 0.09886363636363638,
+          "policy_states": 14,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.09999999999999998
+        }
+      },
+      "profile": 0,
+      "task_class": "complementary",
+      "wallet": 4
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.005047637008829042,
+          "evidence_spend": 5.0,
+          "gap": 0.19687500000000013,
+          "gap_above_public_optimum": 0.19687500000000013,
+          "policy_states": 41,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.2
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.011774708997108974,
+          "evidence_spend": 3.7999999999999994,
+          "gap": 0.1968750000000001,
+          "gap_above_public_optimum": 0.1968750000000001,
+          "policy_states": 22,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.08016928199504036,
+          "evidence_spend": 6.000000000000001,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 769,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.9999999999999999
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.000988369996775873,
+          "evidence_spend": 5.200000000000001,
+          "gap": 0.1312500000000001,
+          "gap_above_public_optimum": 0.1312500000000001,
+          "policy_states": 75,
+          "purchase_batches": 1.5999999999999999,
+          "sufficient_probability": 0.46666666666666673
+        }
+      },
+      "profile": 0,
+      "task_class": "complementary",
+      "wallet": 6
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0008485239959554747,
+          "evidence_spend": 2.0,
+          "gap": 0.445673076923077,
+          "gap_above_public_optimum": 0.22067307692307686,
+          "policy_states": 5,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.0
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.004041603009682149,
+          "evidence_spend": 2.9999999999999996,
+          "gap": 0.22500000000000017,
+          "gap_above_public_optimum": 2.7755575615628914e-17,
+          "policy_states": 10,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.006600237000384368,
+          "evidence_spend": 3.0,
+          "gap": 0.22500000000000014,
+          "gap_above_public_optimum": 0,
+          "policy_states": 70,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0013727030018344522,
+          "evidence_spend": 2.5,
+          "gap": 0.3353365384615386,
+          "gap_above_public_optimum": 0.11033653846153846,
+          "policy_states": 14,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.09999999999999998
+        }
+      },
+      "profile": 1,
+      "task_class": "complementary",
+      "wallet": 3
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 4.7120003728196025e-05,
+          "evidence_spend": 2.0,
+          "gap": 0.445673076923077,
+          "gap_above_public_optimum": 0.22067307692307686,
+          "policy_states": 5,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.0
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.013138809998054057,
+          "evidence_spend": 2.9999999999999996,
+          "gap": 0.22500000000000017,
+          "gap_above_public_optimum": 2.7755575615628914e-17,
+          "policy_states": 10,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.009342414006823674,
+          "evidence_spend": 3.0,
+          "gap": 0.22500000000000014,
+          "gap_above_public_optimum": 0,
+          "policy_states": 188,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "random_bundle": {
+          "elapsed_seconds": 9.592600690666586e-05,
+          "evidence_spend": 2.5,
+          "gap": 0.3353365384615386,
+          "gap_above_public_optimum": 0.11033653846153846,
+          "policy_states": 14,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.09999999999999998
+        }
+      },
+      "profile": 1,
+      "task_class": "complementary",
+      "wallet": 4
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.004994132003048435,
+          "evidence_spend": 5.0,
+          "gap": 0.2205000000000002,
+          "gap_above_public_optimum": 0.2205000000000002,
+          "policy_states": 41,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.01170752699545119,
+          "evidence_spend": 3.7999999999999994,
+          "gap": 0.2205000000000002,
+          "gap_above_public_optimum": 0.2205000000000002,
+          "policy_states": 22,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.07783550999010913,
+          "evidence_spend": 6.000000000000001,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 769,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.9999999999999999
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0013019589969189838,
+          "evidence_spend": 5.200000000000001,
+          "gap": 0.14700000000000013,
+          "gap_above_public_optimum": 0.14700000000000013,
+          "policy_states": 75,
+          "purchase_batches": 1.5999999999999999,
+          "sufficient_probability": 0.46666666666666673
+        }
+      },
+      "profile": 1,
+      "task_class": "complementary",
+      "wallet": 6
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.001423770998371765,
+          "evidence_spend": 1.9999999999999998,
+          "gap": 0.22500000000000017,
+          "gap_above_public_optimum": 2.7755575615628914e-17,
+          "policy_states": 10,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.005687985991244204,
+          "evidence_spend": 1.9999999999999998,
+          "gap": 0.22500000000000017,
+          "gap_above_public_optimum": 2.7755575615628914e-17,
+          "policy_states": 10,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.006015959006617777,
+          "evidence_spend": 1.9999999999999996,
+          "gap": 0.22500000000000014,
+          "gap_above_public_optimum": 0,
+          "policy_states": 76,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0008199060102924705,
+          "evidence_spend": 2.5,
+          "gap": 0.3238636363636365,
+          "gap_above_public_optimum": 0.09886363636363638,
+          "policy_states": 14,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.09999999999999998
+        }
+      },
+      "profile": 2,
+      "task_class": "complementary",
+      "wallet": 3
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 7.26329890312627e-05,
+          "evidence_spend": 1.9999999999999998,
+          "gap": 0.22500000000000017,
+          "gap_above_public_optimum": 2.7755575615628914e-17,
+          "policy_states": 10,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.012494879003497772,
+          "evidence_spend": 1.9999999999999998,
+          "gap": 0.22500000000000017,
+          "gap_above_public_optimum": 2.7755575615628914e-17,
+          "policy_states": 10,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.010434565003379248,
+          "evidence_spend": 1.9999999999999996,
+          "gap": 0.22500000000000014,
+          "gap_above_public_optimum": 0,
+          "policy_states": 198,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "random_bundle": {
+          "elapsed_seconds": 9.123199561145157e-05,
+          "evidence_spend": 2.5,
+          "gap": 0.3238636363636365,
+          "gap_above_public_optimum": 0.09886363636363638,
+          "policy_states": 14,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.09999999999999998
+        }
+      },
+      "profile": 2,
+      "task_class": "complementary",
+      "wallet": 4
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0034816499974112958,
+          "evidence_spend": 4.3999999999999995,
+          "gap": 0.1968750000000001,
+          "gap_above_public_optimum": 0.1968750000000001,
+          "policy_states": 34,
+          "purchase_batches": 1.7999999999999998,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.025697354998555966,
+          "evidence_spend": 3.1999999999999997,
+          "gap": 0.1968750000000001,
+          "gap_above_public_optimum": 0.1968750000000001,
+          "policy_states": 22,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0710263390064938,
+          "evidence_spend": 6.000000000000001,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 829,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.9999999999999999
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0025246230070479214,
+          "evidence_spend": 5.133333333333334,
+          "gap": 0.1312500000000001,
+          "gap_above_public_optimum": 0.1312500000000001,
+          "policy_states": 75,
+          "purchase_batches": 1.5999999999999999,
+          "sufficient_probability": 0.46666666666666673
+        }
+      },
+      "profile": 2,
+      "task_class": "complementary",
+      "wallet": 6
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0013643929996760562,
+          "evidence_spend": 1.9999999999999998,
+          "gap": 0.22500000000000017,
+          "gap_above_public_optimum": 2.7755575615628914e-17,
+          "policy_states": 10,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.005677198991179466,
+          "evidence_spend": 1.9999999999999998,
+          "gap": 0.22500000000000017,
+          "gap_above_public_optimum": 2.7755575615628914e-17,
+          "policy_states": 10,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.005702597001800314,
+          "evidence_spend": 1.9999999999999996,
+          "gap": 0.22500000000000014,
+          "gap_above_public_optimum": 0,
+          "policy_states": 76,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0008466569997835904,
+          "evidence_spend": 2.5,
+          "gap": 0.3353365384615386,
+          "gap_above_public_optimum": 0.11033653846153846,
+          "policy_states": 14,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.09999999999999998
+        }
+      },
+      "profile": 3,
+      "task_class": "complementary",
+      "wallet": 3
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 7.630200707353652e-05,
+          "evidence_spend": 1.9999999999999998,
+          "gap": 0.22500000000000017,
+          "gap_above_public_optimum": 2.7755575615628914e-17,
+          "policy_states": 10,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.012526917998911813,
+          "evidence_spend": 1.9999999999999998,
+          "gap": 0.22500000000000017,
+          "gap_above_public_optimum": 2.7755575615628914e-17,
+          "policy_states": 10,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.010533854001550935,
+          "evidence_spend": 1.9999999999999996,
+          "gap": 0.22500000000000014,
+          "gap_above_public_optimum": 0,
+          "policy_states": 198,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "random_bundle": {
+          "elapsed_seconds": 9.607800166122615e-05,
+          "evidence_spend": 2.5,
+          "gap": 0.3353365384615386,
+          "gap_above_public_optimum": 0.11033653846153846,
+          "policy_states": 14,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.09999999999999998
+        }
+      },
+      "profile": 3,
+      "task_class": "complementary",
+      "wallet": 4
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0033852040069177747,
+          "evidence_spend": 4.3999999999999995,
+          "gap": 0.2205000000000002,
+          "gap_above_public_optimum": 0.2205000000000002,
+          "policy_states": 34,
+          "purchase_batches": 1.7999999999999998,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.03758940000261646,
+          "evidence_spend": 3.1999999999999997,
+          "gap": 0.2205000000000002,
+          "gap_above_public_optimum": 0.2205000000000002,
+          "policy_states": 22,
+          "purchase_batches": 1.4,
+          "sufficient_probability": 0.19999999999999996
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.07035154500044882,
+          "evidence_spend": 6.000000000000001,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 829,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.9999999999999999
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.002768878999631852,
+          "evidence_spend": 5.133333333333334,
+          "gap": 0.14700000000000013,
+          "gap_above_public_optimum": 0.14700000000000013,
+          "policy_states": 75,
+          "purchase_batches": 1.5999999999999999,
+          "sufficient_probability": 0.46666666666666673
+        }
+      },
+      "profile": 3,
+      "task_class": "complementary",
+      "wallet": 6
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0007946339901536703,
+          "evidence_spend": 2.0,
+          "gap": 0.3375000000000001,
+          "gap_above_public_optimum": 5.551115123125783e-17,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.24999999999999997
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.0003296000068075955,
+          "evidence_spend": 2.0000000000000004,
+          "gap": 0.3375000000000001,
+          "gap_above_public_optimum": 5.551115123125783e-17,
+          "policy_states": 11,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.24999999999999997
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0007350070081884041,
+          "evidence_spend": 1.25,
+          "gap": 0.3375,
+          "gap_above_public_optimum": 0,
+          "policy_states": 34,
+          "purchase_batches": 1.25,
+          "sufficient_probability": 0.24999999999999994
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.001562158009619452,
+          "evidence_spend": 2.5,
+          "gap": 0.38671875000000006,
+          "gap_above_public_optimum": 0.04921875000000003,
+          "policy_states": 34,
+          "purchase_batches": 1.75,
+          "sufficient_probability": 0.12499999999999999
+        }
+      },
+      "profile": 0,
+      "task_class": "source_check",
+      "wallet": 3
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0007163300033425912,
+          "evidence_spend": 3.500000000000001,
+          "gap": 0.3375000000000001,
+          "gap_above_public_optimum": 0.056249999999999856,
+          "policy_states": 26,
+          "purchase_batches": 2.75,
+          "sufficient_probability": 0.24999999999999997
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00018718899809755385,
+          "evidence_spend": 2.0000000000000004,
+          "gap": 0.3375000000000001,
+          "gap_above_public_optimum": 0.056249999999999856,
+          "policy_states": 11,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.24999999999999997
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0005848440050613135,
+          "evidence_spend": 4.0,
+          "gap": 0.2812500000000002,
+          "gap_above_public_optimum": 0,
+          "policy_states": 59,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.0
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.001456158992368728,
+          "evidence_spend": 3.8,
+          "gap": 0.3262500000000001,
+          "gap_above_public_optimum": 0.04499999999999987,
+          "policy_states": 59,
+          "purchase_batches": 2.2333333333333334,
+          "sufficient_probability": 0.19999999999999996
+        }
+      },
+      "profile": 0,
+      "task_class": "source_check",
+      "wallet": 4
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.00022200400417204946,
+          "evidence_spend": 3.500000000000001,
+          "gap": 0.3375000000000001,
+          "gap_above_public_optimum": 0.3375000000000001,
+          "policy_states": 26,
+          "purchase_batches": 2.75,
+          "sufficient_probability": 0.24999999999999997
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00037210300797596574,
+          "evidence_spend": 5.999999999999999,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 11,
+          "purchase_batches": 1.0,
+          "sufficient_probability": 0.9999999999999999
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0013721680006710812,
+          "evidence_spend": 6.0,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 139,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.9999999999999999
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.005741304004914127,
+          "evidence_spend": 5.041666666666667,
+          "gap": 0.20566406250000005,
+          "gap_above_public_optimum": 0.20566406250000005,
+          "policy_states": 139,
+          "purchase_batches": 2.263888888888889,
+          "sufficient_probability": 0.4375
+        }
+      },
+      "profile": 0,
+      "task_class": "source_check",
+      "wallet": 6
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0007437579915858805,
+          "evidence_spend": 1.9999999999999998,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.49999999999999994
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00042298399785067886,
+          "evidence_spend": 1.9999999999999998,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.49999999999999994
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.00032374600414186716,
+          "evidence_spend": 1.5,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0,
+          "policy_states": 34,
+          "purchase_batches": 1.5,
+          "sufficient_probability": 0.5
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0016009630053304136,
+          "evidence_spend": 2.5,
+          "gap": 0.30937500000000007,
+          "gap_above_public_optimum": 0.08437500000000003,
+          "policy_states": 34,
+          "purchase_batches": 1.75,
+          "sufficient_probability": 0.25
+        }
+      },
+      "profile": 1,
+      "task_class": "source_check",
+      "wallet": 3
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0006999469915172085,
+          "evidence_spend": 3.0,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0,
+          "policy_states": 26,
+          "purchase_batches": 2.5,
+          "sufficient_probability": 0.49999999999999994
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.0004161510005360469,
+          "evidence_spend": 1.9999999999999998,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.49999999999999994
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0005843899998581037,
+          "evidence_spend": 1.5,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0,
+          "policy_states": 59,
+          "purchase_batches": 1.5,
+          "sufficient_probability": 0.5
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0015294619952328503,
+          "evidence_spend": 3.6,
+          "gap": 0.23625000000000007,
+          "gap_above_public_optimum": 0.011250000000000038,
+          "policy_states": 59,
+          "purchase_batches": 2.1333333333333337,
+          "sufficient_probability": 0.4
+        }
+      },
+      "profile": 1,
+      "task_class": "source_check",
+      "wallet": 4
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0002255220024380833,
+          "evidence_spend": 3.0,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0.22500000000000003,
+          "policy_states": 26,
+          "purchase_batches": 2.5,
+          "sufficient_probability": 0.49999999999999994
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.0010020299960160628,
+          "evidence_spend": 3.9999999999999996,
+          "gap": 0.1406250000000001,
+          "gap_above_public_optimum": 0.1406250000000001,
+          "policy_states": 41,
+          "purchase_batches": 2.5,
+          "sufficient_probability": 0.49999999999999994
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0013725359895033762,
+          "evidence_spend": 6.000000000000001,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 139,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 1.0
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0056821339967427775,
+          "evidence_spend": 4.833333333333333,
+          "gap": 0.13710937500000006,
+          "gap_above_public_optimum": 0.13710937500000006,
+          "policy_states": 139,
+          "purchase_batches": 2.194444444444444,
+          "sufficient_probability": 0.6249999999999999
+        }
+      },
+      "profile": 1,
+      "task_class": "source_check",
+      "wallet": 6
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0008088720060186461,
+          "evidence_spend": 3.0000000000000004,
+          "gap": 0.11249999999999999,
+          "gap_above_public_optimum": 0,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.7500000000000001
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00034482400224078447,
+          "evidence_spend": 3.0000000000000004,
+          "gap": 0.11249999999999999,
+          "gap_above_public_optimum": 0,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.7500000000000001
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.00028936800663359463,
+          "evidence_spend": 2.7500000000000004,
+          "gap": 0.11249999999999999,
+          "gap_above_public_optimum": 0,
+          "policy_states": 30,
+          "purchase_batches": 1.75,
+          "sufficient_probability": 0.75
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0011892909969901666,
+          "evidence_spend": 3.0,
+          "gap": 0.14414062500000005,
+          "gap_above_public_optimum": 0.03164062500000006,
+          "policy_states": 30,
+          "purchase_batches": 1.75,
+          "sufficient_probability": 0.46875000000000006
+        }
+      },
+      "profile": 2,
+      "task_class": "source_check",
+      "wallet": 3
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0001426819944754243,
+          "evidence_spend": 3.0000000000000004,
+          "gap": 0.11249999999999999,
+          "gap_above_public_optimum": 0,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.7500000000000001
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00035310600651428103,
+          "evidence_spend": 3.0000000000000004,
+          "gap": 0.11249999999999999,
+          "gap_above_public_optimum": 0,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.7500000000000001
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.00035127300361637026,
+          "evidence_spend": 2.7500000000000004,
+          "gap": 0.11249999999999999,
+          "gap_above_public_optimum": 0,
+          "policy_states": 39,
+          "purchase_batches": 1.75,
+          "sufficient_probability": 0.75
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0014776100142626092,
+          "evidence_spend": 3.4,
+          "gap": 0.23062500000000002,
+          "gap_above_public_optimum": 0.11812500000000004,
+          "policy_states": 39,
+          "purchase_batches": 1.6,
+          "sufficient_probability": 0.30000000000000004
+        }
+      },
+      "profile": 2,
+      "task_class": "source_check",
+      "wallet": 4
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0007061079959385097,
+          "evidence_spend": 3.5,
+          "gap": 0.11249999999999999,
+          "gap_above_public_optimum": 0.11249999999999999,
+          "policy_states": 26,
+          "purchase_batches": 2.25,
+          "sufficient_probability": 0.7500000000000001
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.0006323309935396537,
+          "evidence_spend": 3.0000000000000004,
+          "gap": 0.11249999999999999,
+          "gap_above_public_optimum": 0.11249999999999999,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.7500000000000001
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0009473410027567297,
+          "evidence_spend": 6.000000000000001,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 104,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 1.0
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0039227800007211044,
+          "evidence_spend": 4.958333333333333,
+          "gap": 0.0996323529411765,
+          "gap_above_public_optimum": 0.0996323529411765,
+          "policy_states": 104,
+          "purchase_batches": 1.9305555555555554,
+          "sufficient_probability": 0.6493055555555556
+        }
+      },
+      "profile": 2,
+      "task_class": "source_check",
+      "wallet": 6
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0007461930072167888,
+          "evidence_spend": 3.0,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.49999999999999994
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00042178400326520205,
+          "evidence_spend": 3.0,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.49999999999999994
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.00028423800540622324,
+          "evidence_spend": 2.5,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0,
+          "policy_states": 30,
+          "purchase_batches": 1.5,
+          "sufficient_probability": 0.5
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0011846580018755049,
+          "evidence_spend": 3.0,
+          "gap": 0.2671875000000001,
+          "gap_above_public_optimum": 0.042187500000000044,
+          "policy_states": 30,
+          "purchase_batches": 1.75,
+          "sufficient_probability": 0.3125
+        }
+      },
+      "profile": 3,
+      "task_class": "source_check",
+      "wallet": 3
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.00014360099157784134,
+          "evidence_spend": 3.0,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.49999999999999994
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.00034595000033732504,
+          "evidence_spend": 3.0,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.49999999999999994
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0003485240013105795,
+          "evidence_spend": 2.5,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0,
+          "policy_states": 39,
+          "purchase_batches": 1.5,
+          "sufficient_probability": 0.5
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.0007896820025052875,
+          "evidence_spend": 3.4,
+          "gap": 0.3037500000000001,
+          "gap_above_public_optimum": 0.07875000000000004,
+          "policy_states": 39,
+          "purchase_batches": 1.6,
+          "sufficient_probability": 0.2
+        }
+      },
+      "profile": 3,
+      "task_class": "source_check",
+      "wallet": 4
+    },
+    {
+      "policies": {
+        "cheapest": {
+          "elapsed_seconds": 0.0007085000106599182,
+          "evidence_spend": 3.9999999999999996,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0.22500000000000003,
+          "policy_states": 26,
+          "purchase_batches": 2.5,
+          "sufficient_probability": 0.49999999999999994
+        },
+        "gain_per_cost": {
+          "elapsed_seconds": 0.0007107090059434995,
+          "evidence_spend": 3.0,
+          "gap": 0.22500000000000003,
+          "gap_above_public_optimum": 0.22500000000000003,
+          "policy_states": 16,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.49999999999999994
+        },
+        "public_optimal": {
+          "elapsed_seconds": 0.0009496479906374589,
+          "evidence_spend": 6.000000000000001,
+          "gap": 0.0,
+          "gap_above_public_optimum": 0,
+          "policy_states": 104,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 1.0
+        },
+        "random_bundle": {
+          "elapsed_seconds": 0.003954654006520286,
+          "evidence_spend": 5.097222222222222,
+          "gap": 0.16696428571428576,
+          "gap_above_public_optimum": 0.16696428571428576,
+          "policy_states": 104,
+          "purchase_batches": 2.0,
+          "sufficient_probability": 0.5208333333333333
+        }
+      },
+      "profile": 3,
+      "task_class": "source_check",
+      "wallet": 6
+    }
+  ],
+  "development_only": true,
+  "elapsed_seconds": 0.8332274310087087,
+  "evaluation_seeds": null,
+  "execution_authorized": false,
+  "family_summary": [
+    {
+      "cells": 12,
+      "cheapest_random_quality_differences": 8,
+      "gain_per_cost_above_optimum": 0,
+      "heuristic_quality_differences": 8,
+      "task_class": "direct"
+    },
+    {
+      "cells": 12,
+      "cheapest_random_quality_differences": 12,
+      "gain_per_cost_above_optimum": 4,
+      "heuristic_quality_differences": 12,
+      "task_class": "complementary"
+    },
+    {
+      "cells": 12,
+      "cheapest_random_quality_differences": 12,
+      "gain_per_cost_above_optimum": 4,
+      "heuristic_quality_differences": 12,
+      "task_class": "source_check"
+    }
+  ],
+  "limitations": [
+    "All generative rules and distributions are public; no selected hidden world reaches a policy.",
+    "Fixed illustrative development profiles, not a sampled evaluation population.",
+    "The exact planner is a quality ceiling; it has more local computation and a broader action library than the two simple controls.",
+    "No model or team performance has been measured.",
+    "Equations and analytic checks share model assumptions; this is not empirical validation of a real-world process."
+  ],
+  "mechanically_usable_development_benchmark": true,
+  "model_checks": [
+    {
+      "checked_states": 23,
+      "full_catalogue_resolves_regime": true,
+      "profile": 0,
+      "squared_distance_identity": true,
+      "task_class": "direct",
+      "uniform_fault_prior": true,
+      "worlds": 10
+    },
+    {
+      "checked_states": 23,
+      "full_catalogue_resolves_regime": true,
+      "profile": 1,
+      "squared_distance_identity": true,
+      "task_class": "direct",
+      "uniform_fault_prior": true,
+      "worlds": 10
+    },
+    {
+      "checked_states": 23,
+      "full_catalogue_resolves_regime": true,
+      "profile": 2,
+      "squared_distance_identity": true,
+      "task_class": "direct",
+      "uniform_fault_prior": true,
+      "worlds": 10
+    },
+    {
+      "checked_states": 23,
+      "full_catalogue_resolves_regime": true,
+      "profile": 3,
+      "squared_distance_identity": true,
+      "task_class": "direct",
+      "uniform_fault_prior": true,
+      "worlds": 10
+    },
+    {
+      "checked_states": 321,
+      "full_catalogue_resolves_regime": true,
+      "profile": 0,
+      "squared_distance_identity": true,
+      "task_class": "complementary",
+      "uniform_fault_prior": true,
+      "worlds": 300
+    },
+    {
+      "checked_states": 321,
+      "full_catalogue_resolves_regime": true,
+      "profile": 1,
+      "squared_distance_identity": true,
+      "task_class": "complementary",
+      "uniform_fault_prior": true,
+      "worlds": 300
+    },
+    {
+      "checked_states": 321,
+      "full_catalogue_resolves_regime": true,
+      "profile": 2,
+      "squared_distance_identity": true,
+      "task_class": "complementary",
+      "uniform_fault_prior": true,
+      "worlds": 300
+    },
+    {
+      "checked_states": 321,
+      "full_catalogue_resolves_regime": true,
+      "profile": 3,
+      "squared_distance_identity": true,
+      "task_class": "complementary",
+      "uniform_fault_prior": true,
+      "worlds": 300
+    },
+    {
+      "checked_states": 75,
+      "full_catalogue_resolves_regime": true,
+      "profile": 0,
+      "squared_distance_identity": true,
+      "task_class": "source_check",
+      "uniform_fault_prior": true,
+      "worlds": 100
+    },
+    {
+      "checked_states": 75,
+      "full_catalogue_resolves_regime": true,
+      "profile": 1,
+      "squared_distance_identity": true,
+      "task_class": "source_check",
+      "uniform_fault_prior": true,
+      "worlds": 100
+    },
+    {
+      "checked_states": 75,
+      "full_catalogue_resolves_regime": true,
+      "profile": 2,
+      "squared_distance_identity": true,
+      "task_class": "source_check",
+      "uniform_fault_prior": true,
+      "worlds": 100
+    },
+    {
+      "checked_states": 75,
+      "full_catalogue_resolves_regime": true,
+      "profile": 3,
+      "squared_distance_identity": true,
+      "task_class": "source_check",
+      "uniform_fault_prior": true,
+      "worlds": 100
+    }
+  ],
+  "new_cost_usd": "0",
+  "new_paid_requests": 0,
+  "public_specifications": [
+    {
+      "candidates": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "development_only": true,
+      "equations": "Y0=partition0[R] XOR N; Y1=partition1[R]; Y2=partition2[R]; Y3=R. N~Bernoulli(noise_flip_probability).",
+      "fault_prior": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "items": [
+        {
+          "cost": 1,
+          "description": "Binary screen; flip its disclosed partition bit with the stated noise probability.",
+          "id": "D0"
+        },
+        {
+          "cost": 2,
+          "description": "Exact binary partition.",
+          "id": "D1"
+        },
+        {
+          "cost": 3,
+          "description": "Exact three-category partition.",
+          "id": "D2"
+        },
+        {
+          "cost": 6,
+          "description": "Exact five-category observation regime panel.",
+          "id": "D3"
+        }
+      ],
+      "model": "F uniform; R=F with probability .8, each other regime .05; all stated nuisances independent of F and R.",
+      "noise_flip_probability": 0.25,
+      "other_regime_probability": 0.05,
+      "packages": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "partitions": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "profile": 0,
+      "reference_route": [
+        3
+      ],
+      "reference_route_cost": 6,
+      "regime_faithfulness": 0.8,
+      "task_class": "direct",
+      "version": "public-acquisition-v2-dev"
+    },
+    {
+      "candidates": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "A"
+      ],
+      "development_only": true,
+      "equations": "Y0=partition0[R] XOR N; Y1=partition1[R]; Y2=partition2[R]; Y3=R. N~Bernoulli(noise_flip_probability).",
+      "fault_prior": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "items": [
+        {
+          "cost": 1,
+          "description": "Binary screen; flip its disclosed partition bit with the stated noise probability.",
+          "id": "D0"
+        },
+        {
+          "cost": 2,
+          "description": "Exact binary partition.",
+          "id": "D1"
+        },
+        {
+          "cost": 3,
+          "description": "Exact three-category partition.",
+          "id": "D2"
+        },
+        {
+          "cost": 6,
+          "description": "Exact five-category observation regime panel.",
+          "id": "D3"
+        }
+      ],
+      "model": "F uniform; R=F with probability .8, each other regime .05; all stated nuisances independent of F and R.",
+      "noise_flip_probability": 0.4,
+      "other_regime_probability": 0.05,
+      "packages": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "partitions": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "profile": 1,
+      "reference_route": [
+        3
+      ],
+      "reference_route_cost": 6,
+      "regime_faithfulness": 0.8,
+      "task_class": "direct",
+      "version": "public-acquisition-v2-dev"
+    },
+    {
+      "candidates": [
+        "C",
+        "D",
+        "E",
+        "A",
+        "B"
+      ],
+      "development_only": true,
+      "equations": "Y0=partition0[R] XOR N; Y1=partition1[R]; Y2=partition2[R]; Y3=R. N~Bernoulli(noise_flip_probability).",
+      "fault_prior": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "items": [
+        {
+          "cost": 1,
+          "description": "Binary screen; flip its disclosed partition bit with the stated noise probability.",
+          "id": "D0"
+        },
+        {
+          "cost": 3,
+          "description": "Exact binary partition.",
+          "id": "D1"
+        },
+        {
+          "cost": 2,
+          "description": "Exact three-category partition.",
+          "id": "D2"
+        },
+        {
+          "cost": 6,
+          "description": "Exact five-category observation regime panel.",
+          "id": "D3"
+        }
+      ],
+      "model": "F uniform; R=F with probability .8, each other regime .05; all stated nuisances independent of F and R.",
+      "noise_flip_probability": 0.25,
+      "other_regime_probability": 0.05,
+      "packages": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "partitions": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "profile": 2,
+      "reference_route": [
+        3
+      ],
+      "reference_route_cost": 6,
+      "regime_faithfulness": 0.8,
+      "task_class": "direct",
+      "version": "public-acquisition-v2-dev"
+    },
+    {
+      "candidates": [
+        "D",
+        "E",
+        "A",
+        "B",
+        "C"
+      ],
+      "development_only": true,
+      "equations": "Y0=partition0[R] XOR N; Y1=partition1[R]; Y2=partition2[R]; Y3=R. N~Bernoulli(noise_flip_probability).",
+      "fault_prior": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "items": [
+        {
+          "cost": 1,
+          "description": "Binary screen; flip its disclosed partition bit with the stated noise probability.",
+          "id": "D0"
+        },
+        {
+          "cost": 3,
+          "description": "Exact binary partition.",
+          "id": "D1"
+        },
+        {
+          "cost": 2,
+          "description": "Exact three-category partition.",
+          "id": "D2"
+        },
+        {
+          "cost": 6,
+          "description": "Exact five-category observation regime panel.",
+          "id": "D3"
+        }
+      ],
+      "model": "F uniform; R=F with probability .8, each other regime .05; all stated nuisances independent of F and R.",
+      "noise_flip_probability": 0.4,
+      "other_regime_probability": 0.05,
+      "packages": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "partitions": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "profile": 3,
+      "reference_route": [
+        3
+      ],
+      "reference_route_cost": 6,
+      "regime_faithfulness": 0.8,
+      "task_class": "direct",
+      "version": "public-acquisition-v2-dev"
+    },
+    {
+      "candidates": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "development_only": true,
+      "equations": "For pair j, Uj is independent uniform modulo mj; reference=Uj, trace=(Uj+partitionj[R]) mod mj. Pair 0 additionally XOR-flips its binary category with N. Decode (trace-reference) mod mj. Every member alone is uninformative.",
+      "fault_prior": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "items": [
+        {
+          "cost": 1,
+          "description": "Pair 0: uniform reference pad; modulus 2.",
+          "id": "P0R"
+        },
+        {
+          "cost": 1,
+          "description": "Pair 0: masked category trace; modulus 2.",
+          "id": "P0T"
+        },
+        {
+          "cost": 1,
+          "description": "Pair 1: uniform reference pad; modulus 3.",
+          "id": "P1R"
+        },
+        {
+          "cost": 2,
+          "description": "Pair 1: masked category trace; modulus 3.",
+          "id": "P1T"
+        },
+        {
+          "cost": 3,
+          "description": "Pair 2: uniform reference pad; modulus 5.",
+          "id": "P2R"
+        },
+        {
+          "cost": 3,
+          "description": "Pair 2: masked category trace; modulus 5.",
+          "id": "P2T"
+        }
+      ],
+      "model": "F uniform; R=F with probability .8, each other regime .05; all stated nuisances independent of F and R.",
+      "moduli": [
+        2,
+        3,
+        5
+      ],
+      "noise_flip_probability": 0.25,
+      "other_regime_probability": 0.05,
+      "packages": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "partitions": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "profile": 0,
+      "reference_route": [
+        4,
+        5
+      ],
+      "reference_route_cost": 6,
+      "regime_faithfulness": 0.8,
+      "task_class": "complementary",
+      "version": "public-acquisition-v2-dev"
+    },
+    {
+      "candidates": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "A"
+      ],
+      "development_only": true,
+      "equations": "For pair j, Uj is independent uniform modulo mj; reference=Uj, trace=(Uj+partitionj[R]) mod mj. Pair 0 additionally XOR-flips its binary category with N. Decode (trace-reference) mod mj. Every member alone is uninformative.",
+      "fault_prior": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "items": [
+        {
+          "cost": 1,
+          "description": "Pair 0: uniform reference pad; modulus 2.",
+          "id": "P0R"
+        },
+        {
+          "cost": 1,
+          "description": "Pair 0: masked category trace; modulus 2.",
+          "id": "P0T"
+        },
+        {
+          "cost": 1,
+          "description": "Pair 1: uniform reference pad; modulus 3.",
+          "id": "P1R"
+        },
+        {
+          "cost": 2,
+          "description": "Pair 1: masked category trace; modulus 3.",
+          "id": "P1T"
+        },
+        {
+          "cost": 3,
+          "description": "Pair 2: uniform reference pad; modulus 5.",
+          "id": "P2R"
+        },
+        {
+          "cost": 3,
+          "description": "Pair 2: masked category trace; modulus 5.",
+          "id": "P2T"
+        }
+      ],
+      "model": "F uniform; R=F with probability .8, each other regime .05; all stated nuisances independent of F and R.",
+      "moduli": [
+        2,
+        3,
+        5
+      ],
+      "noise_flip_probability": 0.4,
+      "other_regime_probability": 0.05,
+      "packages": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "partitions": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "profile": 1,
+      "reference_route": [
+        4,
+        5
+      ],
+      "reference_route_cost": 6,
+      "regime_faithfulness": 0.8,
+      "task_class": "complementary",
+      "version": "public-acquisition-v2-dev"
+    },
+    {
+      "candidates": [
+        "C",
+        "D",
+        "E",
+        "A",
+        "B"
+      ],
+      "development_only": true,
+      "equations": "For pair j, Uj is independent uniform modulo mj; reference=Uj, trace=(Uj+partitionj[R]) mod mj. Pair 0 additionally XOR-flips its binary category with N. Decode (trace-reference) mod mj. Every member alone is uninformative.",
+      "fault_prior": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "items": [
+        {
+          "cost": 1,
+          "description": "Pair 0: uniform reference pad; modulus 2.",
+          "id": "P0R"
+        },
+        {
+          "cost": 2,
+          "description": "Pair 0: masked category trace; modulus 2.",
+          "id": "P0T"
+        },
+        {
+          "cost": 1,
+          "description": "Pair 1: uniform reference pad; modulus 3.",
+          "id": "P1R"
+        },
+        {
+          "cost": 1,
+          "description": "Pair 1: masked category trace; modulus 3.",
+          "id": "P1T"
+        },
+        {
+          "cost": 3,
+          "description": "Pair 2: uniform reference pad; modulus 5.",
+          "id": "P2R"
+        },
+        {
+          "cost": 3,
+          "description": "Pair 2: masked category trace; modulus 5.",
+          "id": "P2T"
+        }
+      ],
+      "model": "F uniform; R=F with probability .8, each other regime .05; all stated nuisances independent of F and R.",
+      "moduli": [
+        2,
+        3,
+        5
+      ],
+      "noise_flip_probability": 0.25,
+      "other_regime_probability": 0.05,
+      "packages": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "partitions": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "profile": 2,
+      "reference_route": [
+        4,
+        5
+      ],
+      "reference_route_cost": 6,
+      "regime_faithfulness": 0.8,
+      "task_class": "complementary",
+      "version": "public-acquisition-v2-dev"
+    },
+    {
+      "candidates": [
+        "D",
+        "E",
+        "A",
+        "B",
+        "C"
+      ],
+      "development_only": true,
+      "equations": "For pair j, Uj is independent uniform modulo mj; reference=Uj, trace=(Uj+partitionj[R]) mod mj. Pair 0 additionally XOR-flips its binary category with N. Decode (trace-reference) mod mj. Every member alone is uninformative.",
+      "fault_prior": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "items": [
+        {
+          "cost": 1,
+          "description": "Pair 0: uniform reference pad; modulus 2.",
+          "id": "P0R"
+        },
+        {
+          "cost": 2,
+          "description": "Pair 0: masked category trace; modulus 2.",
+          "id": "P0T"
+        },
+        {
+          "cost": 1,
+          "description": "Pair 1: uniform reference pad; modulus 3.",
+          "id": "P1R"
+        },
+        {
+          "cost": 1,
+          "description": "Pair 1: masked category trace; modulus 3.",
+          "id": "P1T"
+        },
+        {
+          "cost": 3,
+          "description": "Pair 2: uniform reference pad; modulus 5.",
+          "id": "P2R"
+        },
+        {
+          "cost": 3,
+          "description": "Pair 2: masked category trace; modulus 5.",
+          "id": "P2T"
+        }
+      ],
+      "model": "F uniform; R=F with probability .8, each other regime .05; all stated nuisances independent of F and R.",
+      "moduli": [
+        2,
+        3,
+        5
+      ],
+      "noise_flip_probability": 0.4,
+      "other_regime_probability": 0.05,
+      "packages": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "partitions": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "profile": 3,
+      "reference_route": [
+        4,
+        5
+      ],
+      "reference_route_cost": 6,
+      "regime_faithfulness": 0.8,
+      "task_class": "complementary",
+      "version": "public-acquisition-v2-dev"
+    },
+    {
+      "candidates": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "development_only": true,
+      "equations": "S~Bernoulli(fresh_probability), Z uniform over five regimes, C uniform {0,1}; CACHE=R if S else Z; SOURCE=S; RAW=(R+C) mod 5; CAL=C. S,Z,C independent.",
+      "fault_prior": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "fresh_probability": 0.25,
+      "items": [
+        {
+          "cost": 1,
+          "description": "Observed regime if fresh, otherwise an independent uniform proxy regime.",
+          "id": "CACHE"
+        },
+        {
+          "cost": 1,
+          "description": "Exact freshness bit: 1=current, 0=stale.",
+          "id": "SOURCE"
+        },
+        {
+          "cost": 4,
+          "description": "Physical regime index plus calibration offset modulo five.",
+          "id": "RAW"
+        },
+        {
+          "cost": 2,
+          "description": "Calibration offset, independent uniform bit 0 or 1.",
+          "id": "CAL"
+        }
+      ],
+      "model": "F uniform; R=F with probability .8, each other regime .05; all stated nuisances independent of F and R.",
+      "noise_flip_probability": 0.25,
+      "other_regime_probability": 0.05,
+      "packages": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "profile": 0,
+      "reference_route": [
+        2,
+        3
+      ],
+      "reference_route_cost": 6,
+      "regime_faithfulness": 0.8,
+      "task_class": "source_check",
+      "version": "public-acquisition-v2-dev"
+    },
+    {
+      "candidates": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "A"
+      ],
+      "development_only": true,
+      "equations": "S~Bernoulli(fresh_probability), Z uniform over five regimes, C uniform {0,1}; CACHE=R if S else Z; SOURCE=S; RAW=(R+C) mod 5; CAL=C. S,Z,C independent.",
+      "fault_prior": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "fresh_probability": 0.5,
+      "items": [
+        {
+          "cost": 1,
+          "description": "Observed regime if fresh, otherwise an independent uniform proxy regime.",
+          "id": "CACHE"
+        },
+        {
+          "cost": 1,
+          "description": "Exact freshness bit: 1=current, 0=stale.",
+          "id": "SOURCE"
+        },
+        {
+          "cost": 4,
+          "description": "Physical regime index plus calibration offset modulo five.",
+          "id": "RAW"
+        },
+        {
+          "cost": 2,
+          "description": "Calibration offset, independent uniform bit 0 or 1.",
+          "id": "CAL"
+        }
+      ],
+      "model": "F uniform; R=F with probability .8, each other regime .05; all stated nuisances independent of F and R.",
+      "noise_flip_probability": 0.4,
+      "other_regime_probability": 0.05,
+      "packages": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "profile": 1,
+      "reference_route": [
+        2,
+        3
+      ],
+      "reference_route_cost": 6,
+      "regime_faithfulness": 0.8,
+      "task_class": "source_check",
+      "version": "public-acquisition-v2-dev"
+    },
+    {
+      "candidates": [
+        "C",
+        "D",
+        "E",
+        "A",
+        "B"
+      ],
+      "development_only": true,
+      "equations": "S~Bernoulli(fresh_probability), Z uniform over five regimes, C uniform {0,1}; CACHE=R if S else Z; SOURCE=S; RAW=(R+C) mod 5; CAL=C. S,Z,C independent.",
+      "fault_prior": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "fresh_probability": 0.75,
+      "items": [
+        {
+          "cost": 1,
+          "description": "Observed regime if fresh, otherwise an independent uniform proxy regime.",
+          "id": "CACHE"
+        },
+        {
+          "cost": 2,
+          "description": "Exact freshness bit: 1=current, 0=stale.",
+          "id": "SOURCE"
+        },
+        {
+          "cost": 4,
+          "description": "Physical regime index plus calibration offset modulo five.",
+          "id": "RAW"
+        },
+        {
+          "cost": 2,
+          "description": "Calibration offset, independent uniform bit 0 or 1.",
+          "id": "CAL"
+        }
+      ],
+      "model": "F uniform; R=F with probability .8, each other regime .05; all stated nuisances independent of F and R.",
+      "noise_flip_probability": 0.25,
+      "other_regime_probability": 0.05,
+      "packages": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "profile": 2,
+      "reference_route": [
+        2,
+        3
+      ],
+      "reference_route_cost": 6,
+      "regime_faithfulness": 0.8,
+      "task_class": "source_check",
+      "version": "public-acquisition-v2-dev"
+    },
+    {
+      "candidates": [
+        "D",
+        "E",
+        "A",
+        "B",
+        "C"
+      ],
+      "development_only": true,
+      "equations": "S~Bernoulli(fresh_probability), Z uniform over five regimes, C uniform {0,1}; CACHE=R if S else Z; SOURCE=S; RAW=(R+C) mod 5; CAL=C. S,Z,C independent.",
+      "fault_prior": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "fresh_probability": 0.5,
+      "items": [
+        {
+          "cost": 1,
+          "description": "Observed regime if fresh, otherwise an independent uniform proxy regime.",
+          "id": "CACHE"
+        },
+        {
+          "cost": 2,
+          "description": "Exact freshness bit: 1=current, 0=stale.",
+          "id": "SOURCE"
+        },
+        {
+          "cost": 4,
+          "description": "Physical regime index plus calibration offset modulo five.",
+          "id": "RAW"
+        },
+        {
+          "cost": 2,
+          "description": "Calibration offset, independent uniform bit 0 or 1.",
+          "id": "CAL"
+        }
+      ],
+      "model": "F uniform; R=F with probability .8, each other regime .05; all stated nuisances independent of F and R.",
+      "noise_flip_probability": 0.4,
+      "other_regime_probability": 0.05,
+      "packages": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "profile": 3,
+      "reference_route": [
+        2,
+        3
+      ],
+      "reference_route_cost": 6,
+      "regime_faithfulness": 0.8,
+      "task_class": "source_check",
+      "version": "public-acquisition-v2-dev"
+    }
+  ],
+  "schema": "public-acquisition-v2-offline-screen",
+  "sources": {
+    "CAUSAL_ACQUISITION_REVISION_V2.md": "6ea0e06e577554a562c004d077c3301d68228092faa9bda00f40c9a64fcbf24c",
+    "collective_lab/acquisition_revision_audit_v2.py": "bd42b4f3bd0173fb661e45f726255ccf2e075007d564743f90f4970713b12573",
+    "collective_lab/acquisition_revision_v2.py": "ffbba981a2654a0fd21f3353fa2a112b1ac795c60327af45efdf432b26edd603",
+    "tests/test_acquisition_revision_v2.py": "b2c717009f361c4ddbac4fad2a9cc55476e0a225fd5a52c587ac4bfc9643f250"
+  }
+}
