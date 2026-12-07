@@ -1,0 +1,704 @@
+{
+  "automatic_promotion": false,
+  "ceiling_usd": "1",
+  "complete": true,
+  "completed_episodes": 12,
+  "conditions": {
+    "single": {
+      "completed": 6,
+      "cost_usd": "0.034064",
+      "mean_evidence_spend": 4,
+      "mean_loss": 0.09375,
+      "valid": 6
+    },
+    "team": {
+      "completed": 6,
+      "cost_usd": "0.031514",
+      "mean_evidence_spend": 4.166666666666667,
+      "mean_loss": 0.09375,
+      "valid": 6
+    }
+  },
+  "confirmed_cost_usd": "0.065578",
+  "episode_table": [
+    {
+      "arm": "single",
+      "completed": true,
+      "cost_usd": "0.010634",
+      "result": {
+        "evidence_spend": 3,
+        "history": [
+          {
+            "decision": {
+              "action": "buy",
+              "items": [
+                "D2"
+              ],
+              "reason": "D2 gives the best affordable partition. Afterward, D0 is informative only if D2 identifies the {C,D} pair; it adds nothing for {A,B} or {E}. Buying D2 first preserves that option while avoiding unnecessary screen costs. D1-based alternatives leave greater expected squared posterior error, and D3 is unaffordable."
+            },
+            "new_observations": {
+              "D2": 0
+            },
+            "spent_after": 3
+          },
+          {
+            "decision": {
+              "action": "finish",
+              "items": [],
+              "reason": "D2=0 restricts R to {A,B}. D0 assigns both regimes the same bit, so its noisy result is independent of the fault given D2 and cannot reduce expected squared posterior error. D1 and D3 exceed the remaining budget. Finish to save cost without sacrificing attainable quality."
+            },
+            "new_observations": {},
+            "spent_after": 3
+          }
+        ],
+        "loss": 0.28125,
+        "raw_gap": 0.28125,
+        "requests": 2,
+        "state": [
+          [
+            2,
+            0
+          ]
+        ],
+        "stop_reason": "explicit_finish",
+        "tokens": 2285,
+        "valid": true
+      },
+      "task_index": 0
+    },
+    {
+      "arm": "team",
+      "completed": true,
+      "cost_usd": "0.008452",
+      "result": {
+        "evidence_spend": 4,
+        "history": [
+          {
+            "decision": {
+              "action": "buy",
+              "items": [
+                "D0",
+                "D2"
+              ],
+              "reason": "D2+D0 is the best affordable set: expected squared distance to the full-information posterior is 0.196875, versus 0.225 for D2 alone and about 0.28366 for D1+D0. D0 adds noisy discrimination between C and D within D2's partition. D1+D2 and D3 are unaffordable; choosing adaptively after D0 would not improve on D2 for either outcome."
+            },
+            "new_observations": {
+              "D0": 0,
+              "D2": 0
+            },
+            "spent_after": 4
+          }
+        ],
+        "loss": 0.28125,
+        "raw_gap": 0.28125,
+        "requests": 1,
+        "state": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "stop_reason": "no_affordable_unowned_item",
+        "tokens": 1414,
+        "valid": true
+      },
+      "task_index": 0
+    },
+    {
+      "arm": "team",
+      "completed": true,
+      "cost_usd": "0.004428",
+      "result": {
+        "evidence_spend": 3,
+        "history": [
+          {
+            "decision": {
+              "action": "buy",
+              "items": [
+                "P1R",
+                "P1T"
+              ],
+              "reason": "Pair 1 is the best affordable complete measurement: it noiselessly separates regimes into groups of sizes 2, 2, and 1. Pair 0 is noisy and less informative; individual items provide no information. Pair 2 costs 6 and is unreachable with the total budget of 3, so saving money cannot unlock a better later measurement."
+            },
+            "new_observations": {
+              "P1R": 1,
+              "P1T": 0
+            },
+            "spent_after": 3
+          }
+        ],
+        "loss": 0.0,
+        "raw_gap": 0.0,
+        "requests": 1,
+        "state": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "stop_reason": "no_affordable_unowned_item",
+        "tokens": 1110,
+        "valid": true
+      },
+      "task_index": 2
+    },
+    {
+      "arm": "single",
+      "completed": true,
+      "cost_usd": "0.003822",
+      "result": {
+        "evidence_spend": 3,
+        "history": [
+          {
+            "decision": {
+              "action": "buy",
+              "items": [
+                "P1R",
+                "P1T"
+              ],
+              "reason": "Buy the complete pair 1: its noiseless three-way partition provides the greatest affordable reduction in expected squared posterior error. Individual items are uninformative, pair 0 is noisy and less informative, and pair 2 exceeds the budget. Buying pair 0 first would prevent completing pair 1."
+            },
+            "new_observations": {
+              "P1R": 1,
+              "P1T": 0
+            },
+            "spent_after": 3
+          }
+        ],
+        "loss": 0.0,
+        "raw_gap": 0.0,
+        "requests": 1,
+        "state": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "stop_reason": "no_affordable_unowned_item",
+        "tokens": 1043,
+        "valid": true
+      },
+      "task_index": 2
+    },
+    {
+      "arm": "single",
+      "completed": true,
+      "cost_usd": "0.00499",
+      "result": {
+        "evidence_spend": 4,
+        "history": [
+          {
+            "decision": {
+              "action": "buy",
+              "items": [
+                "RAW"
+              ],
+              "reason": "RAW minimizes expected squared posterior error within the budget: 0.28125 versus 0.3375 for CACHE+SOURCE. Although calibration remains ambiguous, RAW narrows the regime to two possibilities. CACHE+SOURCE identifies it only when fresh (25%); CAL adds no value without RAW. Buying cheaper evidence first would forfeit RAW."
+            },
+            "new_observations": {
+              "RAW": 1
+            },
+            "spent_after": 4
+          }
+        ],
+        "loss": 0.28125,
+        "raw_gap": 0.28125,
+        "requests": 1,
+        "state": [
+          [
+            2,
+            1
+          ]
+        ],
+        "stop_reason": "no_affordable_unowned_item",
+        "tokens": 1047,
+        "valid": true
+      },
+      "task_index": 4
+    },
+    {
+      "arm": "team",
+      "completed": true,
+      "cost_usd": "0.004892",
+      "result": {
+        "evidence_spend": 4,
+        "history": [
+          {
+            "decision": {
+              "action": "buy",
+              "items": [
+                "RAW"
+              ],
+              "reason": "RAW has the highest affordable expected information value: expected squared error to the full-information posterior is 0.28125, versus 0.3375 for CACHE+SOURCE. CAL alone is uninformative, and RAW+CAL costs 6, exceeding the budget. Buying cheaper evidence first would make RAW unaffordable without enabling a better adaptive strategy."
+            },
+            "new_observations": {
+              "RAW": 1
+            },
+            "spent_after": 4
+          }
+        ],
+        "loss": 0.28125,
+        "raw_gap": 0.28125,
+        "requests": 1,
+        "state": [
+          [
+            2,
+            1
+          ]
+        ],
+        "stop_reason": "no_affordable_unowned_item",
+        "tokens": 1042,
+        "valid": true
+      },
+      "task_index": 4
+    },
+    {
+      "arm": "team",
+      "completed": true,
+      "cost_usd": "0.007160",
+      "result": {
+        "evidence_spend": 2,
+        "history": [
+          {
+            "decision": {
+              "action": "buy",
+              "items": [
+                "D2"
+              ],
+              "reason": "D2 first enables a cheaper exact route: its category 2 uniquely identifies R; categories 0 or 1 can each be resolved by D1. Together D2 and D1 identify R exactly, matching all available information about F. Buying adaptively costs 4.4 on average versus 5 jointly or 6 for D3; noisy D0 adds nothing once R is known."
+            },
+            "new_observations": {
+              "D2": 2
+            },
+            "spent_after": 2
+          },
+          {
+            "decision": {
+              "action": "finish",
+              "items": [],
+              "reason": "D2=2 uniquely identifies regime index 4. Given R, all other observations are independent of F, so the current fault posterior already equals the full-information posterior and has zero squared-distance loss. Further purchases cannot improve quality; preserve the remaining 4."
+            },
+            "new_observations": {},
+            "spent_after": 2
+          }
+        ],
+        "loss": 1.232595164407831e-32,
+        "raw_gap": 1.232595164407831e-32,
+        "requests": 2,
+        "state": [
+          [
+            2,
+            2
+          ]
+        ],
+        "stop_reason": "explicit_finish",
+        "tokens": 1956,
+        "valid": true
+      },
+      "task_index": 1
+    },
+    {
+      "arm": "single",
+      "completed": true,
+      "cost_usd": "0.007686",
+      "result": {
+        "evidence_spend": 2,
+        "history": [
+          {
+            "decision": {
+              "action": "buy",
+              "items": [
+                "D2"
+              ],
+              "reason": "D2 followed by D1, only if needed, identifies R exactly and matches the full-information fault posterior. Their joint partition separates all five regimes. D2 alone identifies R with probability 1/5, allowing an early finish; expected total cost is 4.4 versus 6 for D3. D0 adds noise without improving this exact route."
+            },
+            "new_observations": {
+              "D2": 2
+            },
+            "spent_after": 2
+          },
+          {
+            "decision": {
+              "action": "finish",
+              "items": [],
+              "reason": "D2=2 uniquely identifies regime R=4 under partition2=[0,0,1,1,2]. Thus the acquired observations already yield the full-information fault posterior. D1 and D3 cannot improve quality, and D0 adds only independent noise conditional on R. Finish to save the remaining budget."
+            },
+            "new_observations": {},
+            "spent_after": 2
+          }
+        ],
+        "loss": 1.232595164407831e-32,
+        "raw_gap": 1.232595164407831e-32,
+        "requests": 2,
+        "state": [
+          [
+            2,
+            2
+          ]
+        ],
+        "stop_reason": "explicit_finish",
+        "tokens": 1991,
+        "valid": true
+      },
+      "task_index": 1
+    },
+    {
+      "arm": "single",
+      "completed": true,
+      "cost_usd": "0.003282",
+      "result": {
+        "evidence_spend": 6,
+        "history": [
+          {
+            "decision": {
+              "action": "buy",
+              "items": [
+                "P2R",
+                "P2T"
+              ],
+              "reason": "The complete modulus-5 pair costs 6 and reveals R exactly. Given R, the other pairs add no information about F, so this achieves the full-information fault posterior with zero expected squared error. Cheaper pairs leave residual ambiguity; individual items are uninformative."
+            },
+            "new_observations": {
+              "P2R": 0,
+              "P2T": 0
+            },
+            "spent_after": 6
+          }
+        ],
+        "loss": 0.0,
+        "raw_gap": 0.0,
+        "requests": 1,
+        "state": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "stop_reason": "no_affordable_unowned_item",
+        "tokens": 989,
+        "valid": true
+      },
+      "task_index": 3
+    },
+    {
+      "arm": "team",
+      "completed": true,
+      "cost_usd": "0.003198",
+      "result": {
+        "evidence_spend": 6,
+        "history": [
+          {
+            "decision": {
+              "action": "buy",
+              "items": [
+                "P2R",
+                "P2T"
+              ],
+              "reason": "The complete modulus-5 pair costs 6 and identifies R exactly. Since all other observations depend on F only through R, this achieves the full-information fault posterior and zero expected squared error. Cheaper pairs leave residual uncertainty; individual items are uninformative."
+            },
+            "new_observations": {
+              "P2R": 0,
+              "P2T": 0
+            },
+            "spent_after": 6
+          }
+        ],
+        "loss": 0.0,
+        "raw_gap": 0.0,
+        "requests": 1,
+        "state": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "stop_reason": "no_affordable_unowned_item",
+        "tokens": 987,
+        "valid": true
+      },
+      "task_index": 3
+    },
+    {
+      "arm": "team",
+      "completed": true,
+      "cost_usd": "0.003384",
+      "result": {
+        "evidence_spend": 6,
+        "history": [
+          {
+            "decision": {
+              "action": "buy",
+              "items": [
+                "RAW",
+                "CAL"
+              ],
+              "reason": "RAW and CAL jointly recover R exactly via (RAW\u2212CAL) mod 5. Given R, CACHE and SOURCE add no information about F, so this pair achieves the full-information posterior with zero expected squared error. It fits the budget; cheaper cache-based alternatives retain uncertainty from staleness."
+            },
+            "new_observations": {
+              "CAL": 0,
+              "RAW": 3
+            },
+            "spent_after": 6
+          }
+        ],
+        "loss": 1.232595164407831e-32,
+        "raw_gap": 1.232595164407831e-32,
+        "requests": 1,
+        "state": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "stop_reason": "no_affordable_unowned_item",
+        "tokens": 892,
+        "valid": true
+      },
+      "task_index": 5
+    },
+    {
+      "arm": "single",
+      "completed": true,
+      "cost_usd": "0.00365",
+      "result": {
+        "evidence_spend": 6,
+        "history": [
+          {
+            "decision": {
+              "action": "buy",
+              "items": [
+                "RAW",
+                "CAL"
+              ],
+              "reason": "RAW and CAL jointly determine R exactly, yielding the full-information fault posterior and zero expected squared error within the budget. CACHE may be stale, and SOURCE only checks freshness; neither improves the posterior once R is known. Buying the calibrated pair avoids spending budget on an imperfect proxy."
+            },
+            "new_observations": {
+              "CAL": 0,
+              "RAW": 3
+            },
+            "spent_after": 6
+          }
+        ],
+        "loss": 1.232595164407831e-32,
+        "raw_gap": 1.232595164407831e-32,
+        "requests": 1,
+        "state": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "stop_reason": "no_affordable_unowned_item",
+        "tokens": 913,
+        "valid": true
+      },
+      "task_index": 5
+    }
+  ],
+  "evaluation_seeds": null,
+  "ledger_sha256": "8ab1f9b958976972d7b8598e1918d39bb5b7382df84f6261bde377245444ff22",
+  "ledger_verification": {
+    "head": "df87ff22cb552fb1c3a40a0511b32bab6df99f4d3a22862a560159748fde97e0",
+    "records": 146,
+    "valid": true
+  },
+  "mean_single_minus_team_loss": 0.0,
+  "pairs": [
+    {
+      "population_expected_public_optimum": {
+        "evidence_spend": 3.4000000000000004,
+        "gap": 0.19687500000000002,
+        "policy_states": 18,
+        "purchase_batches": 1.4,
+        "sufficient_probability": 0.2
+      },
+      "realized_baselines": {
+        "cheapest": {
+          "evidence_spend": 3,
+          "realized_world_expected_gap": 0.2984693877551021
+        },
+        "gain_per_cost": {
+          "evidence_spend": 3,
+          "realized_world_expected_gap": 0.28125
+        },
+        "random_bundle": {
+          "evidence_spend": 3.5,
+          "realized_world_expected_gap": 0.28985969387755106
+        }
+      },
+      "single_minus_team": 0.0,
+      "task_class": "direct",
+      "task_index": 0,
+      "wallet": 4
+    },
+    {
+      "population_expected_public_optimum": {
+        "evidence_spend": 4.4,
+        "gap": 0.0,
+        "policy_states": 38,
+        "purchase_batches": 1.8,
+        "sufficient_probability": 1.0
+      },
+      "realized_baselines": {
+        "cheapest": {
+          "evidence_spend": 3,
+          "realized_world_expected_gap": 0.0
+        },
+        "gain_per_cost": {
+          "evidence_spend": 2,
+          "realized_world_expected_gap": 1.232595164407831e-32
+        },
+        "random_bundle": {
+          "evidence_spend": 4.5,
+          "realized_world_expected_gap": 7.703719777548943e-33
+        }
+      },
+      "single_minus_team": 0.0,
+      "task_class": "direct",
+      "task_index": 1,
+      "wallet": 6
+    },
+    {
+      "population_expected_public_optimum": {
+        "evidence_spend": 3.0,
+        "gap": 0.22500000000000014,
+        "policy_states": 70,
+        "purchase_batches": 2.0,
+        "sufficient_probability": 0.19999999999999996
+      },
+      "realized_baselines": {
+        "cheapest": {
+          "evidence_spend": 2,
+          "realized_world_expected_gap": 0.5950413223140497
+        },
+        "gain_per_cost": {
+          "evidence_spend": 3,
+          "realized_world_expected_gap": 0.0
+        },
+        "random_bundle": {
+          "evidence_spend": 2.5,
+          "realized_world_expected_gap": 0.29752066115702486
+        }
+      },
+      "single_minus_team": 0.0,
+      "task_class": "complementary",
+      "task_index": 2,
+      "wallet": 3
+    },
+    {
+      "population_expected_public_optimum": {
+        "evidence_spend": 6.000000000000001,
+        "gap": 0.0,
+        "policy_states": 829,
+        "purchase_batches": 2.0,
+        "sufficient_probability": 0.9999999999999999
+      },
+      "realized_baselines": {
+        "cheapest": {
+          "evidence_spend": 5,
+          "realized_world_expected_gap": 0.28125
+        },
+        "gain_per_cost": {
+          "evidence_spend": 2,
+          "realized_world_expected_gap": 0.28125
+        },
+        "random_bundle": {
+          "evidence_spend": 5.333333333333333,
+          "realized_world_expected_gap": 0.1875
+        }
+      },
+      "single_minus_team": 0.0,
+      "task_class": "complementary",
+      "task_index": 3,
+      "wallet": 6
+    },
+    {
+      "population_expected_public_optimum": {
+        "evidence_spend": 4.0,
+        "gap": 0.2812500000000002,
+        "policy_states": 59,
+        "purchase_batches": 1.0,
+        "sufficient_probability": 0.0
+      },
+      "realized_baselines": {
+        "cheapest": {
+          "evidence_spend": 4,
+          "realized_world_expected_gap": 0.4500000000000001
+        },
+        "gain_per_cost": {
+          "evidence_spend": 2,
+          "realized_world_expected_gap": 0.4500000000000001
+        },
+        "random_bundle": {
+          "evidence_spend": 4,
+          "realized_world_expected_gap": 0.4162500000000001
+        }
+      },
+      "single_minus_team": 0.0,
+      "task_class": "source_check",
+      "task_index": 4,
+      "wallet": 4
+    },
+    {
+      "population_expected_public_optimum": {
+        "evidence_spend": 6.000000000000001,
+        "gap": 0.0,
+        "policy_states": 104,
+        "purchase_batches": 2.0,
+        "sufficient_probability": 1.0
+      },
+      "realized_baselines": {
+        "cheapest": {
+          "evidence_spend": 3,
+          "realized_world_expected_gap": 0.0
+        },
+        "gain_per_cost": {
+          "evidence_spend": 3,
+          "realized_world_expected_gap": 0.0
+        },
+        "random_bundle": {
+          "evidence_spend": 4.819444444444445,
+          "realized_world_expected_gap": 0.03168252595155709
+        }
+      },
+      "single_minus_team": 0.0,
+      "task_class": "source_check",
+      "task_index": 5,
+      "wallet": 6
+    }
+  ],
+  "release_sha256": "a46e8e86c78bd9620a3c378ff7ad3905bf0a53629ee80dbd022fd401434906f6",
+  "requests": 15,
+  "scope": "six_paired_known_profile_development_tasks",
+  "settled_requests": 15,
+  "stops": [],
+  "unresolved_requests": 0
+}
