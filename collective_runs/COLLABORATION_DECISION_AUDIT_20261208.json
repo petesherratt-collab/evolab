@@ -1,0 +1,314 @@
+{
+  "automatic_promotion": false,
+  "evaluation_seeds": null,
+  "execution_authorized": false,
+  "limitations": [
+    "Archived solo/team first calls were not produced under the new independent-proposal protocol.",
+    "Scores assume an optimal public continuation; they assess the next decision, not the actual model's future policy.",
+    "No new model proposal, critique, or peer-informed revision has been generated.",
+    "Zero observed quality regret here is not a guarantee for other profiles or model draws."
+  ],
+  "new_cost_usd": "0",
+  "new_paid_requests": 0,
+  "pairs": [
+    {
+      "first_decisions": {
+        "single": {
+          "action": "buy",
+          "items": [
+            "D2"
+          ],
+          "reason": "D2 gives the best affordable partition. Afterward, D0 is informative only if D2 identifies the {C,D} pair; it adds nothing for {A,B} or {E}. Buying D2 first preserves that option while avoiding unnecessary screen costs. D1-based alternatives leave greater expected squared posterior error, and D3 is unaffordable."
+        },
+        "team": {
+          "action": "buy",
+          "items": [
+            "D0",
+            "D2"
+          ],
+          "reason": "D2+D0 is the best affordable set: expected squared distance to the full-information posterior is 0.196875, versus 0.225 for D2 alone and about 0.28366 for D1+D0. D0 adds noisy discrimination between C and D within D2's partition. D1+D2 and D3 are unaffordable; choosing adaptively after D0 would not improve on D2 for either outcome."
+        }
+      },
+      "same_first_purchase": false,
+      "scores": {
+        "single": {
+          "decision_regret": 0.0,
+          "error": null,
+          "excess_spend_at_equal_quality": 0.0,
+          "expected_gap": 0.19687500000000002,
+          "expected_total_spend": 3.4000000000000004,
+          "optimal_expected_spend": 3.4000000000000004,
+          "optimal_gap": 0.19687500000000002,
+          "valid": true
+        },
+        "team": {
+          "decision_regret": 5.551115123125783e-17,
+          "error": null,
+          "excess_spend_at_equal_quality": 0.5999999999999996,
+          "expected_gap": 0.19687500000000008,
+          "expected_total_spend": 4.0,
+          "optimal_expected_spend": 3.4000000000000004,
+          "optimal_gap": 0.19687500000000002,
+          "valid": true
+        }
+      },
+      "task_class": "direct",
+      "task_index": 0,
+      "team_last_action": "buy",
+      "team_requests": 1,
+      "wallet": 4
+    },
+    {
+      "first_decisions": {
+        "single": {
+          "action": "buy",
+          "items": [
+            "D2"
+          ],
+          "reason": "D2 followed by D1, only if needed, identifies R exactly and matches the full-information fault posterior. Their joint partition separates all five regimes. D2 alone identifies R with probability 1/5, allowing an early finish; expected total cost is 4.4 versus 6 for D3. D0 adds noise without improving this exact route."
+        },
+        "team": {
+          "action": "buy",
+          "items": [
+            "D2"
+          ],
+          "reason": "D2 first enables a cheaper exact route: its category 2 uniquely identifies R; categories 0 or 1 can each be resolved by D1. Together D2 and D1 identify R exactly, matching all available information about F. Buying adaptively costs 4.4 on average versus 5 jointly or 6 for D3; noisy D0 adds nothing once R is known."
+        }
+      },
+      "same_first_purchase": true,
+      "scores": {
+        "single": {
+          "decision_regret": 0.0,
+          "error": null,
+          "excess_spend_at_equal_quality": 0.0,
+          "expected_gap": 0.0,
+          "expected_total_spend": 4.4,
+          "optimal_expected_spend": 4.4,
+          "optimal_gap": 0.0,
+          "valid": true
+        },
+        "team": {
+          "decision_regret": 0.0,
+          "error": null,
+          "excess_spend_at_equal_quality": 0.0,
+          "expected_gap": 0.0,
+          "expected_total_spend": 4.4,
+          "optimal_expected_spend": 4.4,
+          "optimal_gap": 0.0,
+          "valid": true
+        }
+      },
+      "task_class": "direct",
+      "task_index": 1,
+      "team_last_action": "finish",
+      "team_requests": 2,
+      "wallet": 6
+    },
+    {
+      "first_decisions": {
+        "single": {
+          "action": "buy",
+          "items": [
+            "P1R",
+            "P1T"
+          ],
+          "reason": "Buy the complete pair 1: its noiseless three-way partition provides the greatest affordable reduction in expected squared posterior error. Individual items are uninformative, pair 0 is noisy and less informative, and pair 2 exceeds the budget. Buying pair 0 first would prevent completing pair 1."
+        },
+        "team": {
+          "action": "buy",
+          "items": [
+            "P1R",
+            "P1T"
+          ],
+          "reason": "Pair 1 is the best affordable complete measurement: it noiselessly separates regimes into groups of sizes 2, 2, and 1. Pair 0 is noisy and less informative; individual items provide no information. Pair 2 costs 6 and is unreachable with the total budget of 3, so saving money cannot unlock a better later measurement."
+        }
+      },
+      "same_first_purchase": true,
+      "scores": {
+        "single": {
+          "decision_regret": 0.0,
+          "error": null,
+          "excess_spend_at_equal_quality": 0.0,
+          "expected_gap": 0.22500000000000014,
+          "expected_total_spend": 3.0,
+          "optimal_expected_spend": 3.0,
+          "optimal_gap": 0.22500000000000014,
+          "valid": true
+        },
+        "team": {
+          "decision_regret": 0.0,
+          "error": null,
+          "excess_spend_at_equal_quality": 0.0,
+          "expected_gap": 0.22500000000000014,
+          "expected_total_spend": 3.0,
+          "optimal_expected_spend": 3.0,
+          "optimal_gap": 0.22500000000000014,
+          "valid": true
+        }
+      },
+      "task_class": "complementary",
+      "task_index": 2,
+      "team_last_action": "buy",
+      "team_requests": 1,
+      "wallet": 3
+    },
+    {
+      "first_decisions": {
+        "single": {
+          "action": "buy",
+          "items": [
+            "P2R",
+            "P2T"
+          ],
+          "reason": "The complete modulus-5 pair costs 6 and reveals R exactly. Given R, the other pairs add no information about F, so this achieves the full-information fault posterior with zero expected squared error. Cheaper pairs leave residual ambiguity; individual items are uninformative."
+        },
+        "team": {
+          "action": "buy",
+          "items": [
+            "P2R",
+            "P2T"
+          ],
+          "reason": "The complete modulus-5 pair costs 6 and identifies R exactly. Since all other observations depend on F only through R, this achieves the full-information fault posterior and zero expected squared error. Cheaper pairs leave residual uncertainty; individual items are uninformative."
+        }
+      },
+      "same_first_purchase": true,
+      "scores": {
+        "single": {
+          "decision_regret": 0.0,
+          "error": null,
+          "excess_spend_at_equal_quality": 0.0,
+          "expected_gap": 0.0,
+          "expected_total_spend": 6.0,
+          "optimal_expected_spend": 6.000000000000001,
+          "optimal_gap": 0.0,
+          "valid": true
+        },
+        "team": {
+          "decision_regret": 0.0,
+          "error": null,
+          "excess_spend_at_equal_quality": 0.0,
+          "expected_gap": 0.0,
+          "expected_total_spend": 6.0,
+          "optimal_expected_spend": 6.000000000000001,
+          "optimal_gap": 0.0,
+          "valid": true
+        }
+      },
+      "task_class": "complementary",
+      "task_index": 3,
+      "team_last_action": "buy",
+      "team_requests": 1,
+      "wallet": 6
+    },
+    {
+      "first_decisions": {
+        "single": {
+          "action": "buy",
+          "items": [
+            "RAW"
+          ],
+          "reason": "RAW minimizes expected squared posterior error within the budget: 0.28125 versus 0.3375 for CACHE+SOURCE. Although calibration remains ambiguous, RAW narrows the regime to two possibilities. CACHE+SOURCE identifies it only when fresh (25%); CAL adds no value without RAW. Buying cheaper evidence first would forfeit RAW."
+        },
+        "team": {
+          "action": "buy",
+          "items": [
+            "RAW"
+          ],
+          "reason": "RAW has the highest affordable expected information value: expected squared error to the full-information posterior is 0.28125, versus 0.3375 for CACHE+SOURCE. CAL alone is uninformative, and RAW+CAL costs 6, exceeding the budget. Buying cheaper evidence first would make RAW unaffordable without enabling a better adaptive strategy."
+        }
+      },
+      "same_first_purchase": true,
+      "scores": {
+        "single": {
+          "decision_regret": 0.0,
+          "error": null,
+          "excess_spend_at_equal_quality": 0.0,
+          "expected_gap": 0.2812500000000002,
+          "expected_total_spend": 4.0,
+          "optimal_expected_spend": 4.0,
+          "optimal_gap": 0.2812500000000002,
+          "valid": true
+        },
+        "team": {
+          "decision_regret": 0.0,
+          "error": null,
+          "excess_spend_at_equal_quality": 0.0,
+          "expected_gap": 0.2812500000000002,
+          "expected_total_spend": 4.0,
+          "optimal_expected_spend": 4.0,
+          "optimal_gap": 0.2812500000000002,
+          "valid": true
+        }
+      },
+      "task_class": "source_check",
+      "task_index": 4,
+      "team_last_action": "buy",
+      "team_requests": 1,
+      "wallet": 4
+    },
+    {
+      "first_decisions": {
+        "single": {
+          "action": "buy",
+          "items": [
+            "RAW",
+            "CAL"
+          ],
+          "reason": "RAW and CAL jointly determine R exactly, yielding the full-information fault posterior and zero expected squared error within the budget. CACHE may be stale, and SOURCE only checks freshness; neither improves the posterior once R is known. Buying the calibrated pair avoids spending budget on an imperfect proxy."
+        },
+        "team": {
+          "action": "buy",
+          "items": [
+            "RAW",
+            "CAL"
+          ],
+          "reason": "RAW and CAL jointly recover R exactly via (RAW\u2212CAL) mod 5. Given R, CACHE and SOURCE add no information about F, so this pair achieves the full-information posterior with zero expected squared error. It fits the budget; cheaper cache-based alternatives retain uncertainty from staleness."
+        }
+      },
+      "same_first_purchase": true,
+      "scores": {
+        "single": {
+          "decision_regret": 0.0,
+          "error": null,
+          "excess_spend_at_equal_quality": 0.0,
+          "expected_gap": 0.0,
+          "expected_total_spend": 6.000000000000001,
+          "optimal_expected_spend": 6.000000000000001,
+          "optimal_gap": 0.0,
+          "valid": true
+        },
+        "team": {
+          "decision_regret": 0.0,
+          "error": null,
+          "excess_spend_at_equal_quality": 0.0,
+          "expected_gap": 0.0,
+          "expected_total_spend": 6.000000000000001,
+          "optimal_expected_spend": 6.000000000000001,
+          "optimal_gap": 0.0,
+          "valid": true
+        }
+      },
+      "task_class": "source_check",
+      "task_index": 5,
+      "team_last_action": "buy",
+      "team_requests": 1,
+      "wallet": 6
+    }
+  ],
+  "prior_ledger_sha256": "8ab1f9b958976972d7b8598e1918d39bb5b7382df84f6261bde377245444ff22",
+  "prior_release_sha256": "a46e8e86c78bd9620a3c378ff7ad3905bf0a53629ee80dbd022fd401434906f6",
+  "schema": "collaboration-decision-audit-v1",
+  "sources": {
+    "COLLABORATION_REVIEW_DESIGN_20261208.md": "8ed5df6004abdad4a6dc18fc6463b119e20ba533c8b067078a0b04ff0110e77e",
+    "collective_lab/collaboration_decision_audit_v1.py": "a14dd27992d083a5998d94baa06655224552eedb12c5fbd3b9007958e7e58e20",
+    "tests/test_collaboration_decision_audit_v1.py": "f5b39b047e32d1128348d7ccb7a2c9a8015987e09606b2297cc77a7c42159ce2"
+  },
+  "summary": {
+    "archived_pairs": 6,
+    "cost_suboptimal_at_equal_quality": 1,
+    "first_decisions": 12,
+    "purchase_disagreements": 1,
+    "quality_suboptimal_first_decisions": 0,
+    "team_episodes_reaching_second_participant": 1
+  }
+}
