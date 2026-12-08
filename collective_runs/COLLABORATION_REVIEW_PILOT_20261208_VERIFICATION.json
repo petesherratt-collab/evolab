@@ -1,0 +1,14 @@
+{
+  "schema": "collaboration-independent-verification-v1",
+  "verified_decisions": 84,
+  "ledger_verification": {
+    "records": 674,
+    "head": "dcce9164a13a0af83007e70dccdeeb86caabc8a1e000bb8411b4cf38b62f511f",
+    "valid": true
+  },
+  "ledger_sha256": "779799529693c463eff5db7d1ea7f5622d2116326bb43ab47aba5d70e2c1dcae",
+  "results_sha256": "3fc3c3b87afefdf92184aa08d16ec6869457c04062dd773e802557ee0add0d0c",
+  "verifier_sha256": "f32f135d742fc509eff9c5232026caf01df77f1087d8fbb22db47568fcd6b0f2",
+  "new_paid_requests": 0,
+  "method": "Expand latent-fault masses directly from public scenarios; independently recurse over affordable continuation actions. Shares the public scenario compiler, not the posterior or action scorer."
+}
