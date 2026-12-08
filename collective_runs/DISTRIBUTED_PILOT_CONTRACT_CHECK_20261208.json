@@ -1,0 +1,145 @@
+{
+  "schema": "distributed-pilot-contract-check-v1",
+  "allocation": [
+    {
+      "index": 0,
+      "family": "calibration",
+      "size": 3,
+      "arm_order": [
+        "S1",
+        "S3",
+        "D3"
+      ],
+      "specialist_order": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "index": 1,
+      "family": "provenance",
+      "size": 3,
+      "arm_order": [
+        "S3",
+        "D3",
+        "S1"
+      ],
+      "specialist_order": [
+        "right",
+        "left"
+      ]
+    },
+    {
+      "index": 2,
+      "family": "routing",
+      "size": 3,
+      "arm_order": [
+        "D3",
+        "S1",
+        "S3"
+      ],
+      "specialist_order": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "index": 3,
+      "family": "calibration",
+      "size": 4,
+      "arm_order": [
+        "S3",
+        "D3",
+        "S1"
+      ],
+      "specialist_order": [
+        "right",
+        "left"
+      ]
+    },
+    {
+      "index": 4,
+      "family": "provenance",
+      "size": 4,
+      "arm_order": [
+        "D3",
+        "S1",
+        "S3"
+      ],
+      "specialist_order": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "index": 5,
+      "family": "routing",
+      "size": 4,
+      "arm_order": [
+        "S1",
+        "S3",
+        "D3"
+      ],
+      "specialist_order": [
+        "right",
+        "left"
+      ]
+    },
+    {
+      "index": 6,
+      "family": "calibration",
+      "size": 5,
+      "arm_order": [
+        "D3",
+        "S1",
+        "S3"
+      ],
+      "specialist_order": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "index": 7,
+      "family": "provenance",
+      "size": 5,
+      "arm_order": [
+        "S1",
+        "S3",
+        "D3"
+      ],
+      "specialist_order": [
+        "right",
+        "left"
+      ]
+    },
+    {
+      "index": 8,
+      "family": "routing",
+      "size": 5,
+      "arm_order": [
+        "S3",
+        "D3",
+        "S1"
+      ],
+      "specialist_order": [
+        "left",
+        "right"
+      ]
+    }
+  ],
+  "maximum_requests": 63,
+  "proposed_ceiling_usd": "5",
+  "maximum_reservation_total_usd": "4.92912",
+  "maximum_fixture_prompt_bytes": 9222,
+  "size_check_scope": "One maximum-integer-width world per cell, maximum-length four-byte Unicode reasons; no actual pilot sampling. Runtime must still enforce request size.",
+  "targeted_tests_passed": 11,
+  "new_paid_requests": 0,
+  "execution_authorized": false,
+  "evaluation_seeds": null,
+  "source_sha256": {
+    "DISTRIBUTED_INFORMATION_PILOT_PLAN_20261208.md": "f612c82def5ff6876814c4897bc21c3e58b1bed8fd6b0074a43db288e2cf2c83",
+    "collective_lab/distributed_pilot_contract_v1.py": "cb845986232894b98a2b2decb76c2ed97ffff46b83d6b2b3ad09f29e8b3c93ce",
+    "tests/test_distributed_pilot_contract_v1.py": "f232e855578ef125b0436f6d601bbdbcdf1c5675bdf2a55c9bfe099ea91de942"
+  }
+}
