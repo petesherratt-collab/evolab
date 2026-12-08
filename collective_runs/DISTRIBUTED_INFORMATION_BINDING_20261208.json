@@ -1,0 +1,10 @@
+{
+  "sources_sha256": {
+    "DISTRIBUTED_INFORMATION_DESIGN_20261208.md": "a84f84f62b8383ce2cd59b00b5650a91ab647b63a94684a343eeb383e304253c",
+    "collective_lab/distributed_information_v1.py": "746ef6fd00931b658e32dc486e00c974f4ffd27a5141ab187792f9d078cf00f0",
+    "tests/test_distributed_information_v1.py": "150f067fb3039d992ef892a65029ad257f4ec19e0afc315bc744370c99024754",
+    "collective_runs/DISTRIBUTED_INFORMATION_AUDIT_20261208.json": "b240ab7a86a9169e5d1979193d60340a5addaae30c1a9833035ec122196fadec"
+  },
+  "paid_requests": 0,
+  "execution_authorized": false
+}
