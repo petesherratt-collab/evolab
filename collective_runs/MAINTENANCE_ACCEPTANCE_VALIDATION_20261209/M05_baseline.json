@@ -1,0 +1,14 @@
+{
+  "task": "M05",
+  "tests_run": 3,
+  "failures": 1,
+  "errors": 0,
+  "skipped": 0,
+  "passed": false,
+  "failed_tests": [
+    "maintenance_acceptance_checks.M05.test_deep_public_mutation_cannot_persist"
+  ],
+  "errored_tests": [],
+  "log": "test_deep_public_mutation_cannot_persist (maintenance_acceptance_checks.M05.test_deep_public_mutation_cannot_persist) ... FAIL\ntest_existing_json_payload_and_id_are_stable (maintenance_acceptance_checks.M05.test_existing_json_payload_and_id_are_stable) ... ok\ntest_input_and_payload_are_detached (maintenance_acceptance_checks.M05.test_input_and_payload_are_detached) ... ok\n\n======================================================================\nFAIL: test_deep_public_mutation_cannot_persist (maintenance_acceptance_checks.M05.test_deep_public_mutation_cannot_persist)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/peter/.codex/worktrees/558c/evolutionary-strategy-lab/maintenance_tasks/20261209/acceptance/checks.py\", line 255, in test_deep_public_mutation_cannot_persist\n    self.assertEqual(plain(outcome.metrics),original)\nAssertionError: {'nested': {'score': 99}, 'rows': [{'values': [2, 3]}]} != {'nested': {'score': 1}, 'rows': [{'values': [2, 3]}]}\n- {'nested': {'score': 99}, 'rows': [{'values': [2, 3]}]}\n?                      ^^\n\n+ {'nested': {'score': 1}, 'rows': [{'values': [2, 3]}]}\n?                      ^\n\n\n----------------------------------------------------------------------\nRan 3 tests in 0.007s\n\nFAILED (failures=1)\n",
+  "new_paid_requests": 0
+}

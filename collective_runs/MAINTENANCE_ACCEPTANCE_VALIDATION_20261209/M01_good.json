@@ -1,0 +1,12 @@
+{
+  "task": "M01",
+  "tests_run": 5,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "failed_tests": [],
+  "errored_tests": [],
+  "log": "test_duplicate_stops_before_third_request_and_retains_evidence (maintenance_acceptance_checks.M01.test_duplicate_stops_before_third_request_and_retains_evidence) ... ok\ntest_invalid_id_types_are_not_settled_or_coerced (maintenance_acceptance_checks.M01.test_invalid_id_types_are_not_settled_or_coerced) ... ok\ntest_invalid_persisted_receipts_rejected (maintenance_acceptance_checks.M01.test_invalid_persisted_receipts_rejected) ... ok\ntest_valid_campaign_and_replay (maintenance_acceptance_checks.M01.test_valid_campaign_and_replay) ... ok\ntest_wallet_ceiling_and_unknown_charge_remain_blocked (maintenance_acceptance_checks.M01.test_wallet_ceiling_and_unknown_charge_remain_blocked) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 9.802s\n\nOK\n",
+  "new_paid_requests": 0
+}

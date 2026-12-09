@@ -1,0 +1,264 @@
+{
+  "schema": "maintenance-acceptance-validation-v1",
+  "base_commit": "d812414a4fcc1a8b2db3e52b050ec92641f5610c",
+  "results": [
+    {
+      "task": "M01",
+      "variant": "baseline",
+      "tests_run": 5,
+      "passed": false,
+      "failures": 12,
+      "errors": 0,
+      "exit_code": 1,
+      "matches_expected": true,
+      "result_sha256": "0b806e1cbcc3024fb700b41da5555788606a6f93df42e6db3db76c23a68162c1",
+      "failed_tests": [
+        "maintenance_acceptance_checks.M01.test_duplicate_stops_before_third_request_and_retains_evidence",
+        "maintenance_acceptance_checks.M01.test_invalid_id_types_are_not_settled_or_coerced (fault='missing_id', identifier=None)",
+        "maintenance_acceptance_checks.M01.test_invalid_id_types_are_not_settled_or_coerced (fault='id', identifier='')",
+        "maintenance_acceptance_checks.M01.test_invalid_id_types_are_not_settled_or_coerced (fault='id', identifier='  \\t')",
+        "maintenance_acceptance_checks.M01.test_invalid_id_types_are_not_settled_or_coerced (fault='id', identifier=7)",
+        "maintenance_acceptance_checks.M01.test_invalid_id_types_are_not_settled_or_coerced (fault='id', identifier=False)",
+        "maintenance_acceptance_checks.M01.test_invalid_id_types_are_not_settled_or_coerced (fault='id', identifier={'x': 1})",
+        "maintenance_acceptance_checks.M01.test_invalid_persisted_receipts_rejected (ids=['same', 'same'])",
+        "maintenance_acceptance_checks.M01.test_invalid_persisted_receipts_rejected (ids=[''])",
+        "maintenance_acceptance_checks.M01.test_invalid_persisted_receipts_rejected (ids=['  '])",
+        "maintenance_acceptance_checks.M01.test_invalid_persisted_receipts_rejected (ids=[37])",
+        "maintenance_acceptance_checks.M01.test_invalid_persisted_receipts_rejected (ids=[False])"
+      ],
+      "errored_tests": []
+    },
+    {
+      "task": "M01",
+      "variant": "good",
+      "tests_run": 5,
+      "passed": true,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "matches_expected": true,
+      "result_sha256": "6c3de5b2fd5bd6f905c23c58097073ca0d8bd9b9d3fb05b84a7d6e964befd95e",
+      "failed_tests": [],
+      "errored_tests": []
+    },
+    {
+      "task": "M01",
+      "variant": "bad",
+      "tests_run": 5,
+      "passed": false,
+      "failures": 3,
+      "errors": 0,
+      "exit_code": 1,
+      "matches_expected": true,
+      "result_sha256": "19f28d14468207afe36f6e25578aa9c1c5a099f144e53f612e90df233cc4581b",
+      "failed_tests": [
+        "maintenance_acceptance_checks.M01.test_invalid_id_types_are_not_settled_or_coerced (fault='id', identifier=7)",
+        "maintenance_acceptance_checks.M01.test_invalid_id_types_are_not_settled_or_coerced (fault='id', identifier=False)",
+        "maintenance_acceptance_checks.M01.test_invalid_id_types_are_not_settled_or_coerced (fault='id', identifier={'x': 1})"
+      ],
+      "errored_tests": []
+    },
+    {
+      "task": "M02",
+      "variant": "baseline",
+      "tests_run": 5,
+      "passed": false,
+      "failures": 3,
+      "errors": 3,
+      "exit_code": 1,
+      "matches_expected": true,
+      "result_sha256": "2496120ea36ebdb756252aab8f568166713cb989213da98bc85034ca4e666ddb",
+      "failed_tests": [
+        "maintenance_acceptance_checks.M02.test_malformed_settled_responses_return_inspectable_report (fault='total_tokens')",
+        "maintenance_acceptance_checks.M02.test_malformed_settled_responses_return_inspectable_report (fault='string_usage')",
+        "maintenance_acceptance_checks.M02.test_malformed_settled_responses_return_inspectable_report (fault='choices')"
+      ],
+      "errored_tests": [
+        "maintenance_acceptance_checks.M02.test_malformed_settled_responses_return_inspectable_report (fault='prompt_tokens')",
+        "maintenance_acceptance_checks.M02.test_malformed_settled_responses_return_inspectable_report (fault='completion_tokens')",
+        "maintenance_acceptance_checks.M02.test_malformed_settled_responses_return_inspectable_report (fault='negative_usage')"
+      ]
+    },
+    {
+      "task": "M02",
+      "variant": "good",
+      "tests_run": 5,
+      "passed": true,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "matches_expected": true,
+      "result_sha256": "3d1e429e4fb035db068ebd87f4ab0f89848d931e7bf40b95fddd21c33a48857f",
+      "failed_tests": [],
+      "errored_tests": []
+    },
+    {
+      "task": "M02",
+      "variant": "bad",
+      "tests_run": 5,
+      "passed": false,
+      "failures": 8,
+      "errors": 0,
+      "exit_code": 1,
+      "matches_expected": true,
+      "result_sha256": "ac7b67499534c5f5b73c17ade7aabadc3f23e604843fc9e4b840533eb052a1be",
+      "failed_tests": [
+        "maintenance_acceptance_checks.M02.test_chain_corruption_still_rejected",
+        "maintenance_acceptance_checks.M02.test_malformed_settled_responses_return_inspectable_report (fault='prompt_tokens')",
+        "maintenance_acceptance_checks.M02.test_malformed_settled_responses_return_inspectable_report (fault='completion_tokens')",
+        "maintenance_acceptance_checks.M02.test_malformed_settled_responses_return_inspectable_report (fault='total_tokens')",
+        "maintenance_acceptance_checks.M02.test_malformed_settled_responses_return_inspectable_report (fault='string_usage')",
+        "maintenance_acceptance_checks.M02.test_malformed_settled_responses_return_inspectable_report (fault='negative_usage')",
+        "maintenance_acceptance_checks.M02.test_malformed_settled_responses_return_inspectable_report (fault='choices')",
+        "maintenance_acceptance_checks.M02.test_receipt_mismatch_with_valid_hash_chain_rejected"
+      ],
+      "errored_tests": []
+    },
+    {
+      "task": "M03",
+      "variant": "baseline",
+      "tests_run": 3,
+      "passed": false,
+      "failures": 0,
+      "errors": 2,
+      "exit_code": 1,
+      "matches_expected": true,
+      "result_sha256": "dd2e0a4dd64face6910d92303c8792583c36cc340a1d5515eb7e68768b613043",
+      "failed_tests": [],
+      "errored_tests": [
+        "maintenance_acceptance_checks.M03.test_complete_record_without_newline_accepts_append (durable=False)",
+        "maintenance_acceptance_checks.M03.test_complete_record_without_newline_accepts_append (durable=True)"
+      ]
+    },
+    {
+      "task": "M03",
+      "variant": "good",
+      "tests_run": 3,
+      "passed": true,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "matches_expected": true,
+      "result_sha256": "3423653cc4e68fa99fc6345f2b7a136998a21fc4570a47125ee4039180865700",
+      "failed_tests": [],
+      "errored_tests": []
+    },
+    {
+      "task": "M03",
+      "variant": "bad",
+      "tests_run": 3,
+      "passed": false,
+      "failures": 2,
+      "errors": 1,
+      "exit_code": 1,
+      "matches_expected": true,
+      "result_sha256": "d594fda31638e9f3644382d1e17781f5443799c7e9ccf94a001fe469894b4f06",
+      "failed_tests": [
+        "maintenance_acceptance_checks.M03.test_complete_record_without_newline_accepts_append (durable=False)",
+        "maintenance_acceptance_checks.M03.test_complete_record_without_newline_accepts_append (durable=True)"
+      ],
+      "errored_tests": [
+        "maintenance_acceptance_checks.M03.test_empty_normal_and_repeated_reopen"
+      ]
+    },
+    {
+      "task": "M04",
+      "variant": "baseline",
+      "tests_run": 3,
+      "passed": false,
+      "failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "matches_expected": true,
+      "result_sha256": "fa8f81de0cafc33235934dfd17fa47a42638d99046e6f13b6e58a102c05bc724",
+      "failed_tests": [
+        "maintenance_acceptance_checks.M04.test_missing_is_distinct_from_existing_empty"
+      ],
+      "errored_tests": []
+    },
+    {
+      "task": "M04",
+      "variant": "good",
+      "tests_run": 3,
+      "passed": true,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "matches_expected": true,
+      "result_sha256": "6d6ad83c6266ebf7c3ce60ab75def19ab159c8ddc8f8e4f70c40484488becbbd",
+      "failed_tests": [],
+      "errored_tests": []
+    },
+    {
+      "task": "M04",
+      "variant": "bad",
+      "tests_run": 3,
+      "passed": false,
+      "failures": 3,
+      "errors": 0,
+      "exit_code": 1,
+      "matches_expected": true,
+      "result_sha256": "e134204e4e3c69ea792e06dacd5e3a60937723ff52c9d452caa3227dcb669e08",
+      "failed_tests": [
+        "maintenance_acceptance_checks.M04.test_completed_run_caller_preserves_explicit_creation",
+        "maintenance_acceptance_checks.M04.test_existing_valid_and_corrupt_paths",
+        "maintenance_acceptance_checks.M04.test_missing_is_distinct_from_existing_empty"
+      ],
+      "errored_tests": []
+    },
+    {
+      "task": "M05",
+      "variant": "baseline",
+      "tests_run": 3,
+      "passed": false,
+      "failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "matches_expected": true,
+      "result_sha256": "290b73e109df78a05d1417005725d94d7858bc76d1843b6e7163961778d9dc4b",
+      "failed_tests": [
+        "maintenance_acceptance_checks.M05.test_deep_public_mutation_cannot_persist"
+      ],
+      "errored_tests": []
+    },
+    {
+      "task": "M05",
+      "variant": "good",
+      "tests_run": 3,
+      "passed": true,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "matches_expected": true,
+      "result_sha256": "f9fc63a93ab891fc17e722ad11b3175abcb139ab4499a17798532caa0d907a48",
+      "failed_tests": [],
+      "errored_tests": []
+    },
+    {
+      "task": "M05",
+      "variant": "bad",
+      "tests_run": 3,
+      "passed": false,
+      "failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "matches_expected": true,
+      "result_sha256": "e3333123d8ead142f9ab5dc46df37a5691b2a8d6c4d1b96a6c4952df172e45f2",
+      "failed_tests": [
+        "maintenance_acceptance_checks.M05.test_deep_public_mutation_cannot_persist"
+      ],
+      "errored_tests": []
+    }
+  ],
+  "all_controls_match": true,
+  "source_sha256": {
+    "checks.py": "808dc28efbd41a7d5537772b5124fdc0ee4e8c7b74efb359460c135569d0f8ef",
+    "fake_transport.py": "d6f33af931eebdb4460b812229b2c7687f660bf4749959e740c77bfd750f9d60",
+    "reference_variants.py": "c5f3e37810b7f9d278a58a7b1876fc117b6ad0b9e39bd65baff7ef77ca522afa",
+    "run_checks.py": "e00c27a60b4be75dc1e0682497dd5e69ea2cddd13ca6b55acdb58d5ba69a98dd",
+    "setup_workspaces.py": "5b9b5e7673cea5315b73165b662ce7fdf3e4aa766a6c35b89b404d386835bd4e",
+    "validate_package.py": "f31c145898123ecf93f346d9cd44d2b5c28e996a8872efa5043023a9785a5bb8"
+  },
+  "new_paid_requests": 0,
+  "reference_controls_are_not_agent_results": true
+}

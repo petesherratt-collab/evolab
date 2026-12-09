@@ -1,0 +1,16 @@
+{
+  "task": "M04",
+  "tests_run": 3,
+  "failures": 3,
+  "errors": 0,
+  "skipped": 0,
+  "passed": false,
+  "failed_tests": [
+    "maintenance_acceptance_checks.M04.test_completed_run_caller_preserves_explicit_creation",
+    "maintenance_acceptance_checks.M04.test_existing_valid_and_corrupt_paths",
+    "maintenance_acceptance_checks.M04.test_missing_is_distinct_from_existing_empty"
+  ],
+  "errored_tests": [],
+  "log": "test_completed_run_caller_preserves_explicit_creation (maintenance_acceptance_checks.M04.test_completed_run_caller_preserves_explicit_creation) ... FAIL\ntest_existing_valid_and_corrupt_paths (maintenance_acceptance_checks.M04.test_existing_valid_and_corrupt_paths) ... FAIL\ntest_missing_is_distinct_from_existing_empty (maintenance_acceptance_checks.M04.test_missing_is_distinct_from_existing_empty) ... FAIL\n\n======================================================================\nFAIL: test_completed_run_caller_preserves_explicit_creation (maintenance_acceptance_checks.M04.test_completed_run_caller_preserves_explicit_creation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/peter/.codex/worktrees/558c/evolutionary-strategy-lab/maintenance_tasks/20261209/acceptance/checks.py\", line 232, in test_completed_run_caller_preserves_explicit_creation\n    self.assertTrue(loaded['verification']['valid']);self.assertEqual(loaded['run']['results'],[])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: False is not true\n\n======================================================================\nFAIL: test_existing_valid_and_corrupt_paths (maintenance_acceptance_checks.M04.test_existing_valid_and_corrupt_paths)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/peter/.codex/worktrees/558c/evolutionary-strategy-lab/maintenance_tasks/20261209/acceptance/checks.py\", line 220, in test_existing_valid_and_corrupt_paths\n    self.assertEqual(verified['records'],1);self.assertEqual(verified['head'],record['record_hash']);self.assertIs(verified['valid'],True)\n                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: False is not True\n\n======================================================================\nFAIL: test_missing_is_distinct_from_existing_empty (maintenance_acceptance_checks.M04.test_missing_is_distinct_from_existing_empty)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/peter/.codex/worktrees/558c/evolutionary-strategy-lab/maintenance_tasks/20261209/acceptance/checks.py\", line 214, in test_missing_is_distinct_from_existing_empty\n    self.assertTrue(verify_ledger(empty)['valid'])\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 3 tests in 0.016s\n\nFAILED (failures=3)\n",
+  "new_paid_requests": 0
+}
