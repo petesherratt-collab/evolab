@@ -1,0 +1,109 @@
+{
+  "schema": "maintenance-candidate-audit-v1",
+  "base_commit": "d812414a4fcc1a8b2db3e52b050ec92641f5610c",
+  "new_paid_requests": 0,
+  "production_code_modified": false,
+  "evaluation_seeds": null,
+  "source_sha256": {
+    "collective_lab/pilot_v16.py": "0703876a4b70f78b72d0eb25da1b29e32e535d1cb35964cc40bfc912cffb23de",
+    "collective_lab/distributed_pilot_v1.py": "99e2da9647ec43772ecd37464b3ddb7cfcb8b71133bf479cce59ea32fa445082",
+    "evolutionary_lab/evidence.py": "a8788ade304c78f624dcc90c5b635f0a3c8057af5583314c67f211f881723006",
+    "evolutionary_lab/outcomes.py": "a72b4944129056d8e5726da9bfb199867fd4cacf795195bd319931b2920780e6",
+    "tests/test_distributed_pilot_v1.py": "85ed75c3272466d4f563ef52cdf3b6fa2f9a5eeba4fafb4e3a3682d3bd1f3f23"
+  },
+  "audit_source_sha256": "07920f72d930d72a736ed07d5c71e4daff6b7822b49230baa3862181b1d1150e",
+  "findings": {
+    "M01_receipt_identity": {
+      "duplicate": {
+        "run": {
+          "complete": true,
+          "requests": 63,
+          "cost_usd": "0.063"
+        },
+        "fake_paid_posts": 63,
+        "settled_receipts": 63,
+        "unique_receipt_ids": 1,
+        "blank_receipt_ids": 0,
+        "analysis": {
+          "returned": false,
+          "exception": "PilotStop",
+          "message": "DUPLICATE_RECEIPT"
+        },
+        "ledger_chain_valid": true
+      },
+      "missing": {
+        "run": {
+          "complete": false,
+          "reason": "'id'",
+          "cost_usd": "0.001"
+        },
+        "fake_paid_posts": 1,
+        "settled_receipts": 1,
+        "unique_receipt_ids": 1,
+        "blank_receipt_ids": 1,
+        "analysis": {
+          "returned": false,
+          "exception": "KeyError",
+          "message": "'id'"
+        },
+        "ledger_chain_valid": true
+      }
+    },
+    "M02_interrupted_report": {
+      "run": {
+        "complete": false,
+        "reason": "INVALID_DOLLAR_AMOUNT",
+        "cost_usd": "0.001"
+      },
+      "fake_paid_posts": 1,
+      "settled_receipts": 1,
+      "unique_receipt_ids": 1,
+      "blank_receipt_ids": 0,
+      "analysis": {
+        "returned": false,
+        "exception": "KeyError",
+        "message": "'prompt_tokens'"
+      },
+      "ledger_chain_valid": true
+    },
+    "M03_append_without_newline": {
+      "before": {
+        "records": 1,
+        "head": "4d02a932c71087a0d018b1e05f1d4a2fa0104a9576841387d7cf22c0744e7b98",
+        "valid": true
+      },
+      "after": {
+        "returned": false,
+        "exception": "JSONDecodeError",
+        "message": "Extra data: line 1 column 226 (char 225)"
+      }
+    },
+    "M04_missing_ledger": {
+      "exists_before": false,
+      "verification": {
+        "records": 0,
+        "head": "0000000000000000000000000000000000000000000000000000000000000000",
+        "valid": true
+      },
+      "exists_after": false
+    },
+    "M05_nested_frozen_metrics": {
+      "visible_nested_score": 99,
+      "visible_samples": [
+        1,
+        2,
+        3
+      ],
+      "payload_metrics": {
+        "nested": {
+          "score": 1
+        },
+        "samples": [
+          1,
+          2
+        ]
+      },
+      "outcome_id_unchanged": true
+    }
+  }
+}

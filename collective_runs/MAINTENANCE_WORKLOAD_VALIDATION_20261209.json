@@ -1,0 +1,33 @@
+{
+  "modules": [
+    "tests.test_framework",
+    "tests.test_pilot_v16",
+    "tests.test_distributed_pilot_v1"
+  ],
+  "tests_run": 38,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "successful": true,
+  "network_blocked": true,
+  "full_suite_status": "interrupted_by_auditor_before_completion; not a pass",
+  "production_code_modified": false,
+  "schema": "maintenance-workload-validation-v1",
+  "baseline_commit": "d812414a4fcc1a8b2db3e52b050ec92641f5610c",
+  "candidate_count": 5,
+  "full_suite_discovered_tests": 280,
+  "existing_signed_release_verified": true,
+  "new_paid_requests": 0,
+  "acceptance_tests_frozen": false,
+  "source_sha256": {
+    "maintenance_tasks/20261209/M01_RECEIPT_IDENTITY.md": "4737c2a3fec184a8458aaf87582507042b84acd4feadb781ecb574015d3d4247",
+    "maintenance_tasks/20261209/M02_INTERRUPTED_REPORT.md": "63c98efa004de33b6a35f30ce1f6a7bf0a9516b34d78b4310833ee7438b58856",
+    "maintenance_tasks/20261209/M03_LEDGER_APPEND.md": "70461b3ecc5ae0c881edde65b869d8d10a82487724ab4f8bfe78e4a4eace61f5",
+    "maintenance_tasks/20261209/M04_MISSING_LEDGER.md": "17a1211bdc80d63993b5ce9d8c2af3e403e6377f3340872c4eb29caa81d1ae21",
+    "maintenance_tasks/20261209/M05_FROZEN_METRICS.md": "e0f3e880edc87a700e8ac14e7dbdaabd9391a23054c91082c8b9e70e14999723",
+    "maintenance_tasks/20261209/README.md": "224e59b562c88e604f0ad39d3a8570726b77258e4a44e07ac6ceaac37c7bbbbf",
+    "collective_lab/maintenance_audit_v1.py": "07920f72d930d72a736ed07d5c71e4daff6b7822b49230baa3862181b1d1150e",
+    "collective_runs/MAINTENANCE_CANDIDATE_AUDIT_20261209.json": "e2b1d95f0afe2b06f1be7011d3bada16afc5e1c77bb4d85d9888c7a053692e0a",
+    "collective_runs/MAINTENANCE_WORKLOAD_AUDIT_20261209_REPORT.md": "925ebcdf45c123c14145ac3644b56b660c82170a8e6388295012e87660f9ea90"
+  }
+}
