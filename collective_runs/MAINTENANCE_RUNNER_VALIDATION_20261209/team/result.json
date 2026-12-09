@@ -1,0 +1,12 @@
+{
+  "mode": "offline_scripted",
+  "status": "submitted",
+  "error": null,
+  "simulated_cost_usd": "0.006",
+  "new_paid_requests": 0,
+  "tokens": 180,
+  "calls": 6,
+  "tools": 6,
+  "unresolved_reservation": null,
+  "elapsed_seconds": 19.782556501999352
+}

@@ -1,0 +1,15 @@
+test_call_limit_and_pending_reservation (test_runner.RunnerTests.test_call_limit_and_pending_reservation) ... ok
+test_duplicate_receipt_retains_pending_and_blocks_edit (test_runner.RunnerTests.test_duplicate_receipt_retains_pending_and_blocks_edit) ... ok
+test_frozen_contract_and_saved_patch (test_runner.RunnerTests.test_frozen_contract_and_saved_patch) ... ok
+test_path_and_test_scope (test_runner.RunnerTests.test_path_and_test_scope) ... ok
+test_real_isolation_and_disposable_writes (test_runner.RunnerTests.test_real_isolation_and_disposable_writes) ... ok
+test_shared_budget_and_hard_limits (test_runner.RunnerTests.test_shared_budget_and_hard_limits) ... ok
+test_solo_submission_and_durable_chain (test_runner.RunnerTests.test_solo_submission_and_durable_chain) ... ok
+test_source_provenance_rejects_tampering (test_runner.RunnerTests.test_source_provenance_rejects_tampering) ... ok
+test_team_role_order_review_and_submission (test_runner.RunnerTests.test_team_role_order_review_and_submission) ... ok
+test_unknown_overcharge_and_invalid_usage_stop_before_action (test_runner.RunnerTests.test_unknown_overcharge_and_invalid_usage_stop_before_action) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.607s
+
+OK

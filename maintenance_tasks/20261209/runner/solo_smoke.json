@@ -1,0 +1,61 @@
+[
+  {
+    "role": "solo",
+    "reservation_usd": ".02",
+    "reservation_tokens": 100,
+    "receipt": {
+      "id": "offline-solo-0",
+      "cost": ".001",
+      "input_tokens": 20,
+      "output_tokens": 10
+    },
+    "action": {
+      "kind": "test",
+      "module": "tests.test_framework"
+    }
+  },
+  {
+    "role": "solo",
+    "reservation_usd": ".02",
+    "reservation_tokens": 100,
+    "receipt": {
+      "id": "offline-solo-1",
+      "cost": ".001",
+      "input_tokens": 20,
+      "output_tokens": 10
+    },
+    "action": {
+      "kind": "test",
+      "module": "tests.test_pilot_v16"
+    }
+  },
+  {
+    "role": "solo",
+    "reservation_usd": ".02",
+    "reservation_tokens": 100,
+    "receipt": {
+      "id": "offline-solo-2",
+      "cost": ".001",
+      "input_tokens": 20,
+      "output_tokens": 10
+    },
+    "action": {
+      "kind": "test",
+      "module": "tests.test_distributed_pilot_v1"
+    }
+  },
+  {
+    "role": "solo",
+    "reservation_usd": ".02",
+    "reservation_tokens": 100,
+    "receipt": {
+      "id": "offline-solo-3",
+      "cost": ".001",
+      "input_tokens": 20,
+      "output_tokens": 10
+    },
+    "action": {
+      "kind": "finish"
+    }
+  }
+]

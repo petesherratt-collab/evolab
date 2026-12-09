@@ -1,0 +1,25 @@
+{
+  "schema": "maintenance-offline-runner-freeze-v1",
+  "base_acceptance_commit": "4b8cc57",
+  "new_paid_requests": 0,
+  "model_attempts": 0,
+  "paid_execution_enabled": false,
+  "files_sha256": {
+    "collective_runs/MAINTENANCE_RUNNER_REPORT_20261209.md": "75914198aab2fd13209e09d5b3802483b363322f8ac73f01abb387d6241ac10b",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/solo/events.jsonl": "d5d419b00981080da76b74e11f7e8af72d3b712f8e046c340f8f8f0a65de8161",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/solo/patch_manifest.json": "484aa45ae68024b0f0bed27a7390690ad41154128a7a42a5c16c1b3085783fc5",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/solo/result.json": "c769e6a9962087d2e434c759b5dbcc717d9bc9be182bde538e2f311996dc810c",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/team/events.jsonl": "7089b71e2b3a19730c96f8b9dbed16096adcc829506f92e499f2988753d01bcf",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/team/patch_manifest.json": "484aa45ae68024b0f0bed27a7390690ad41154128a7a42a5c16c1b3085783fc5",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/team/result.json": "07146024c5cf5bacf9499693dacfa60449f619b527b8fd14a31429cf93fdae4f",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/unit_tests.txt": "6420368a8e50eb56979dcc1d6e5afeede8f574f2b53a61f48fb19f1369c6cd89",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/validation.json": "4db2181b15d97c25054b9ac4b5252fc736d28f5120eb8d70c7678b00f6339969",
+    "maintenance_tasks/20261209/runner/PROTOCOL.md": "940f642cf8881bf297fa99847d7e073d7ad0f2ab7624596bb13536f2758aed08",
+    "maintenance_tasks/20261209/runner/README.md": "56e3b079c4c2f25a71463f5f3d9833588cf378206eecc0ce3ffd94a3ab24e53e",
+    "maintenance_tasks/20261209/runner/runner.py": "ea1b2b860b13a8a4178b58862e07ae9f37429e350011143f8da1e6b4f26b9e5c",
+    "maintenance_tasks/20261209/runner/solo_smoke.json": "d4ad266c40f6363bd60d2de6e2fe6b7b9fb2586c2367de7ca4d26b7eb7ccce56",
+    "maintenance_tasks/20261209/runner/team_smoke.json": "15574d2156d73b4321df534ff7c5fa6654054c16fce1d2554b0c027751614475",
+    "maintenance_tasks/20261209/runner/test_runner.py": "f51446f79006db3f5792c72eea5995470767744feb30aaae132a931ea87f03c8",
+    "maintenance_tasks/20261209/runner/validate.py": "5d4dc5a96e10c2e9e5e22dac7cc33d2978ac37ce24821e890c81f0a72adefeff"
+  }
+}

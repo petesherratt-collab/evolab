@@ -1,0 +1,92 @@
+[
+  {
+    "role": "implementer",
+    "reservation_usd": ".02",
+    "reservation_tokens": 100,
+    "receipt": {
+      "id": "offline-team-0",
+      "cost": ".001",
+      "input_tokens": 20,
+      "output_tokens": 10
+    },
+    "action": {
+      "kind": "test",
+      "module": "tests.test_framework"
+    }
+  },
+  {
+    "role": "reviewer",
+    "reservation_usd": ".02",
+    "reservation_tokens": 100,
+    "receipt": {
+      "id": "offline-team-1",
+      "cost": ".001",
+      "input_tokens": 20,
+      "output_tokens": 10
+    },
+    "action": {
+      "kind": "test",
+      "module": "tests.test_pilot_v16"
+    }
+  },
+  {
+    "role": "integrator",
+    "reservation_usd": ".02",
+    "reservation_tokens": 100,
+    "receipt": {
+      "id": "offline-team-2",
+      "cost": ".001",
+      "input_tokens": 20,
+      "output_tokens": 10
+    },
+    "action": {
+      "kind": "test",
+      "module": "tests.test_distributed_pilot_v1"
+    }
+  },
+  {
+    "role": "implementer",
+    "reservation_usd": ".02",
+    "reservation_tokens": 100,
+    "receipt": {
+      "id": "offline-team-3",
+      "cost": ".001",
+      "input_tokens": 20,
+      "output_tokens": 10
+    },
+    "action": {
+      "kind": "read",
+      "path": "TASK.md"
+    }
+  },
+  {
+    "role": "reviewer",
+    "reservation_usd": ".02",
+    "reservation_tokens": 100,
+    "receipt": {
+      "id": "offline-team-4",
+      "cost": ".001",
+      "input_tokens": 20,
+      "output_tokens": 10
+    },
+    "action": {
+      "kind": "message",
+      "to": "integrator",
+      "text": "Offline smoke test only; no repair attempted."
+    }
+  },
+  {
+    "role": "integrator",
+    "reservation_usd": ".02",
+    "reservation_tokens": 100,
+    "receipt": {
+      "id": "offline-team-5",
+      "cost": ".001",
+      "input_tokens": 20,
+      "output_tokens": 10
+    },
+    "action": {
+      "kind": "finish"
+    }
+  }
+]
