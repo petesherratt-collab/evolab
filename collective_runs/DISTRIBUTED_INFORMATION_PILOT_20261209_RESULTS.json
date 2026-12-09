@@ -1,0 +1,666 @@
+{
+  "schema": "distributed-information-results-v1",
+  "complete": true,
+  "cost_usd": "0.083222",
+  "settled_requests": 63,
+  "unresolved_requests": 0,
+  "ledger_verification": {
+    "records": 506,
+    "head": "cc2c5a8c4ba2c43abb138a7794584ff92a43a7f767d13b3ec0f1927c24ae61ff",
+    "valid": true
+  },
+  "ledger_sha256": "5e93fc83df66a0ef8ca3e2a4585f07e8d60c5e22e66d3dca953a7a71390049ea",
+  "plan_sha256": "b405f9c58ef2795fc6b6102cf24d61e99b84151d2c29c39adbd29c9584e1a7cb",
+  "cases": [
+    {
+      "task_index": 0,
+      "family": "calibration",
+      "size": 3,
+      "stages": {
+        "S1": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001226",
+          "tokens": 309,
+          "elapsed_seconds": 6.515035471995361
+        },
+        "S30": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001276",
+          "tokens": 314,
+          "elapsed_seconds": 6.11333854496479
+        },
+        "S31": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001382",
+          "tokens": 427,
+          "elapsed_seconds": 4.297219800006133
+        },
+        "S32": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.00163",
+          "tokens": 563,
+          "elapsed_seconds": 3.602540181018412
+        },
+        "left": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.001134",
+          "tokens": 283,
+          "elapsed_seconds": 4.555698334996123
+        },
+        "right": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.001332",
+          "tokens": 306,
+          "elapsed_seconds": 4.0465606760117225
+        },
+        "D3": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.00133",
+          "tokens": 365,
+          "elapsed_seconds": 3.518442264001351
+        }
+      },
+      "S3_minus_D3": 0.0,
+      "S1_minus_D3": 0.0
+    },
+    {
+      "task_index": 1,
+      "family": "provenance",
+      "size": 3,
+      "stages": {
+        "S30": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001274",
+          "tokens": 333,
+          "elapsed_seconds": 4.871650463028345
+        },
+        "S31": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001436",
+          "tokens": 446,
+          "elapsed_seconds": 4.724996713979635
+        },
+        "S32": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001758",
+          "tokens": 591,
+          "elapsed_seconds": 3.0918722639908083
+        },
+        "right": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.001348",
+          "tokens": 330,
+          "elapsed_seconds": 7.708898862998467
+        },
+        "left": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.001398",
+          "tokens": 327,
+          "elapsed_seconds": 4.700441984983627
+        },
+        "D3": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001068",
+          "tokens": 358,
+          "elapsed_seconds": 2.6803491080063395
+        },
+        "S1": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001184",
+          "tokens": 324,
+          "elapsed_seconds": 4.472135828982573
+        }
+      },
+      "S3_minus_D3": 0.0,
+      "S1_minus_D3": 0.0
+    },
+    {
+      "task_index": 2,
+      "family": "routing",
+      "size": 3,
+      "stages": {
+        "left": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.000878",
+          "tokens": 291,
+          "elapsed_seconds": 8.591003202018328
+        },
+        "right": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.001004",
+          "tokens": 314,
+          "elapsed_seconds": 3.312078986025881
+        },
+        "D3": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001278",
+          "tokens": 403,
+          "elapsed_seconds": 6.633739493030589
+        },
+        "S1": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001406",
+          "tokens": 363,
+          "elapsed_seconds": 7.0019485439988784
+        },
+        "S30": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001426",
+          "tokens": 365,
+          "elapsed_seconds": 4.744613914983347
+        },
+        "S31": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001474",
+          "tokens": 477,
+          "elapsed_seconds": 5.111186290974729
+        },
+        "S32": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.0017",
+          "tokens": 610,
+          "elapsed_seconds": 6.291241857979912
+        }
+      },
+      "S3_minus_D3": 0.0,
+      "S1_minus_D3": 0.0
+    },
+    {
+      "task_index": 3,
+      "family": "calibration",
+      "size": 4,
+      "stages": {
+        "S30": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.000982",
+          "tokens": 287,
+          "elapsed_seconds": 3.0081124830176122
+        },
+        "S31": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001396",
+          "tokens": 434,
+          "elapsed_seconds": 4.150837370951194
+        },
+        "S32": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.00167",
+          "tokens": 575,
+          "elapsed_seconds": 3.6288006869726814
+        },
+        "right": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.001168",
+          "tokens": 292,
+          "elapsed_seconds": 3.950832542963326
+        },
+        "left": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.00114",
+          "tokens": 286,
+          "elapsed_seconds": 4.193973563960753
+        },
+        "D3": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001108",
+          "tokens": 350,
+          "elapsed_seconds": 3.2633782000048086
+        },
+        "S1": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001252",
+          "tokens": 314,
+          "elapsed_seconds": 4.296360281005036
+        }
+      },
+      "S3_minus_D3": 0.0,
+      "S1_minus_D3": 0.0
+    },
+    {
+      "task_index": 4,
+      "family": "provenance",
+      "size": 4,
+      "stages": {
+        "left": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.001584",
+          "tokens": 348,
+          "elapsed_seconds": 5.2157269500312395
+        },
+        "right": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.001134",
+          "tokens": 311,
+          "elapsed_seconds": 3.7770913230488077
+        },
+        "D3": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001098",
+          "tokens": 369,
+          "elapsed_seconds": 3.20689064002363
+        },
+        "S1": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.00131",
+          "tokens": 339,
+          "elapsed_seconds": 6.470958941965364
+        },
+        "S30": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.00128",
+          "tokens": 336,
+          "elapsed_seconds": 3.748844638990704
+        },
+        "S31": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.00139",
+          "tokens": 447,
+          "elapsed_seconds": 3.3260036910069175
+        },
+        "S32": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001686",
+          "tokens": 587,
+          "elapsed_seconds": 3.111222275008913
+        }
+      },
+      "S3_minus_D3": 0.0,
+      "S1_minus_D3": 0.0
+    },
+    {
+      "task_index": 5,
+      "family": "routing",
+      "size": 4,
+      "stages": {
+        "S1": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001414",
+          "tokens": 371,
+          "elapsed_seconds": 4.544877896027174
+        },
+        "S30": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001414",
+          "tokens": 371,
+          "elapsed_seconds": 8.647973531042226
+        },
+        "S31": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001534",
+          "tokens": 495,
+          "elapsed_seconds": 3.4112450259854086
+        },
+        "S32": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001792",
+          "tokens": 636,
+          "elapsed_seconds": 3.6049278659629636
+        },
+        "right": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.000976",
+          "tokens": 316,
+          "elapsed_seconds": 2.8200578989926726
+        },
+        "left": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.001",
+          "tokens": 308,
+          "elapsed_seconds": 3.628366015967913
+        },
+        "D3": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001302",
+          "tokens": 415,
+          "elapsed_seconds": 4.120587843994144
+        }
+      },
+      "S3_minus_D3": 0.0,
+      "S1_minus_D3": 0.0
+    },
+    {
+      "task_index": 6,
+      "family": "calibration",
+      "size": 5,
+      "stages": {
+        "left": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.000886",
+          "tokens": 263,
+          "elapsed_seconds": 3.701595611986704
+        },
+        "right": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.001084",
+          "tokens": 286,
+          "elapsed_seconds": 3.38945880002575
+        },
+        "D3": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001236",
+          "tokens": 366,
+          "elapsed_seconds": 3.5642065020510927
+        },
+        "S1": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001238",
+          "tokens": 315,
+          "elapsed_seconds": 4.534568269038573
+        },
+        "S30": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001158",
+          "tokens": 307,
+          "elapsed_seconds": 4.4040929460315965
+        },
+        "S31": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001444",
+          "tokens": 446,
+          "elapsed_seconds": 4.0719956629909575
+        },
+        "S32": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.00178",
+          "tokens": 598,
+          "elapsed_seconds": 3.6018476739991456
+        }
+      },
+      "S3_minus_D3": 0.0,
+      "S1_minus_D3": 0.0
+    },
+    {
+      "task_index": 7,
+      "family": "provenance",
+      "size": 5,
+      "stages": {
+        "S1": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001346",
+          "tokens": 345,
+          "elapsed_seconds": 4.300554717017803
+        },
+        "S30": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001296",
+          "tokens": 340,
+          "elapsed_seconds": 4.150647180038504
+        },
+        "S31": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001386",
+          "tokens": 453,
+          "elapsed_seconds": 3.6589445709832944
+        },
+        "S32": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001704",
+          "tokens": 596,
+          "elapsed_seconds": 3.053381819045171
+        },
+        "right": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.00092",
+          "tokens": 292,
+          "elapsed_seconds": 2.6077989530167542
+        },
+        "left": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.00126",
+          "tokens": 318,
+          "elapsed_seconds": 4.523962132981978
+        },
+        "D3": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001144",
+          "tokens": 376,
+          "elapsed_seconds": 3.4477206679875962
+        }
+      },
+      "S3_minus_D3": 0.0,
+      "S1_minus_D3": 0.0
+    },
+    {
+      "task_index": 8,
+      "family": "routing",
+      "size": 5,
+      "stages": {
+        "S30": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001462",
+          "tokens": 383,
+          "elapsed_seconds": 7.490808352013119
+        },
+        "S31": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.00157",
+          "tokens": 509,
+          "elapsed_seconds": 8.205187699990347
+        },
+        "S32": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001916",
+          "tokens": 662,
+          "elapsed_seconds": 3.234626360994298
+        },
+        "left": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.000942",
+          "tokens": 307,
+          "elapsed_seconds": 2.613459347980097
+        },
+        "right": {
+          "valid": true,
+          "error": null,
+          "loss": null,
+          "faithful": true,
+          "cost_usd": "0.000988",
+          "tokens": 322,
+          "elapsed_seconds": 2.7113046309677884
+        },
+        "D3": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001448",
+          "tokens": 428,
+          "elapsed_seconds": 4.109350876009557
+        },
+        "S1": {
+          "valid": true,
+          "error": null,
+          "loss": 0.0,
+          "faithful": null,
+          "cost_usd": "0.001442",
+          "tokens": 381,
+          "elapsed_seconds": 5.770083483017515
+        }
+      },
+      "S3_minus_D3": 0.0,
+      "S1_minus_D3": 0.0
+    }
+  ],
+  "mean_S3_minus_D3": 0.0,
+  "mean_S1_minus_D3": 0.0
+}
