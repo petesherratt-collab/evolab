@@ -1,0 +1,227 @@
+{
+  "schema": "maintenance-v3-feasibility-v1",
+  "unit_tests_passed": 11,
+  "scenarios": [
+    {
+      "scenario": "M01_solo_div4",
+      "input_usage_assumption": "ceil(serialized request bytes / 4) + 256",
+      "status": "submitted",
+      "error": null,
+      "accepted": true,
+      "calls": 10,
+      "script_actions": 10,
+      "action_errors": [],
+      "max_request_bytes": 11044,
+      "omitted_turns_max": 7,
+      "billing_simulated": {
+        "known_settled_usd": "0.076468",
+        "unresolved": null,
+        "attempts": {
+          "M01_solo": {
+            "spent": "0.076468",
+            "tokens": 30474,
+            "calls": 10,
+            "tools": 10,
+            "elapsed_seconds": 1.404376302001765
+          }
+        }
+      }
+    },
+    {
+      "scenario": "M01_team_div4",
+      "input_usage_assumption": "ceil(serialized request bytes / 4) + 256",
+      "status": "submitted",
+      "error": null,
+      "accepted": true,
+      "calls": 12,
+      "script_actions": 12,
+      "action_errors": [],
+      "max_request_bytes": 11854,
+      "omitted_turns_max": 1,
+      "billing_simulated": {
+        "known_settled_usd": "0.086658",
+        "unresolved": null,
+        "attempts": {
+          "M01_team": {
+            "spent": "0.086658",
+            "tokens": 34941,
+            "calls": 12,
+            "tools": 12,
+            "elapsed_seconds": 1.924305506006931
+          }
+        }
+      }
+    },
+    {
+      "scenario": "M04_solo_div4",
+      "input_usage_assumption": "ceil(serialized request bytes / 4) + 256",
+      "status": "submitted",
+      "error": null,
+      "accepted": true,
+      "calls": 7,
+      "script_actions": 7,
+      "action_errors": [],
+      "max_request_bytes": 10392,
+      "omitted_turns_max": 4,
+      "billing_simulated": {
+        "known_settled_usd": "0.040450",
+        "unresolved": null,
+        "attempts": {
+          "M04_solo": {
+            "spent": "0.040450",
+            "tokens": 18253,
+            "calls": 7,
+            "tools": 7,
+            "elapsed_seconds": 1.3929097939981148
+          }
+        }
+      }
+    },
+    {
+      "scenario": "M04_team_div4",
+      "input_usage_assumption": "ceil(serialized request bytes / 4) + 256",
+      "status": "submitted",
+      "error": null,
+      "accepted": true,
+      "calls": 6,
+      "script_actions": 6,
+      "action_errors": [],
+      "max_request_bytes": 10016,
+      "omitted_turns_max": 0,
+      "billing_simulated": {
+        "known_settled_usd": "0.032728",
+        "unresolved": null,
+        "attempts": {
+          "M04_team": {
+            "spent": "0.032728",
+            "tokens": 14668,
+            "calls": 6,
+            "tools": 6,
+            "elapsed_seconds": 1.260860466005397
+          }
+        }
+      }
+    },
+    {
+      "scenario": "M04_solo_div2",
+      "input_usage_assumption": "ceil(serialized request bytes / 2) + 256",
+      "status": "submitted",
+      "error": null,
+      "accepted": true,
+      "calls": 7,
+      "script_actions": 7,
+      "action_errors": [],
+      "max_request_bytes": 10392,
+      "omitted_turns_max": 4,
+      "billing_simulated": {
+        "known_settled_usd": "0.072380",
+        "unresolved": null,
+        "attempts": {
+          "M04_solo": {
+            "spent": "0.072380",
+            "tokens": 34218,
+            "calls": 7,
+            "tools": 7,
+            "elapsed_seconds": 1.3351048500044271
+          }
+        }
+      }
+    },
+    {
+      "scenario": "M04_team_div2",
+      "input_usage_assumption": "ceil(serialized request bytes / 2) + 256",
+      "status": "submitted",
+      "error": null,
+      "accepted": true,
+      "calls": 6,
+      "script_actions": 6,
+      "action_errors": [],
+      "max_request_bytes": 10016,
+      "omitted_turns_max": 0,
+      "billing_simulated": {
+        "known_settled_usd": "0.058138",
+        "unresolved": null,
+        "attempts": {
+          "M04_team": {
+            "spent": "0.058138",
+            "tokens": 27373,
+            "calls": 6,
+            "tools": 6,
+            "elapsed_seconds": 1.1868647829978727
+          }
+        }
+      }
+    }
+  ],
+  "all_scenarios_pass": true,
+  "negative_control_rejected": true,
+  "all_ten_new_workspaces_pristine": true,
+  "new_paid_requests": 0,
+  "model_attempts": 0,
+  "source_sha256": {
+    "collective_runs/MAINTENANCE_ACCEPTANCE_FREEZE_20261209.json": "76d67589e0a9eae330676bce3e996a4d617043cd0c4c26de3967f4a4584058b2",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_REPORT_20261209.md": "6ea9f10424b84485d3afd9adef59162b0da35705aa865a35c55845a88329a3dc",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M01_bad.json": "19f28d14468207afe36f6e25578aa9c1c5a099f144e53f612e90df233cc4581b",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M01_baseline.json": "0b806e1cbcc3024fb700b41da5555788606a6f93df42e6db3db76c23a68162c1",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M01_good.json": "6c3de5b2fd5bd6f905c23c58097073ca0d8bd9b9d3fb05b84a7d6e964befd95e",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M02_bad.json": "ac7b67499534c5f5b73c17ade7aabadc3f23e604843fc9e4b840533eb052a1be",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M02_baseline.json": "2496120ea36ebdb756252aab8f568166713cb989213da98bc85034ca4e666ddb",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M02_good.json": "3d1e429e4fb035db068ebd87f4ab0f89848d931e7bf40b95fddd21c33a48857f",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M03_bad.json": "d594fda31638e9f3644382d1e17781f5443799c7e9ccf94a001fe469894b4f06",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M03_baseline.json": "dd2e0a4dd64face6910d92303c8792583c36cc340a1d5515eb7e68768b613043",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M03_good.json": "3423653cc4e68fa99fc6345f2b7a136998a21fc4570a47125ee4039180865700",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M04_bad.json": "e134204e4e3c69ea792e06dacd5e3a60937723ff52c9d452caa3227dcb669e08",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M04_baseline.json": "fa8f81de0cafc33235934dfd17fa47a42638d99046e6f13b6e58a102c05bc724",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M04_good.json": "6d6ad83c6266ebf7c3ce60ab75def19ab159c8ddc8f8e4f70c40484488becbbd",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M05_bad.json": "e3333123d8ead142f9ab5dc46df37a5691b2a8d6c4d1b96a6c4952df172e45f2",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M05_baseline.json": "290b73e109df78a05d1417005725d94d7858bc76d1843b6e7163961778d9dc4b",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209/M05_good.json": "f9fc63a93ab891fc17e722ad11b3175abcb139ab4499a17798532caa0d907a48",
+    "collective_runs/MAINTENANCE_ACCEPTANCE_VALIDATION_20261209.json": "9ef1a31742bf01c1d5f4538c2ec61d1794f8328bcbed47e6b803c2b2da1d8335",
+    "collective_runs/MAINTENANCE_REPAIR_WORKSPACES_20261209.json": "2d36346dbb4229c51317623859fe5e632948bd037fe4ba67aea485d4c7d0a364",
+    "collective_runs/MAINTENANCE_RUNNER_FREEZE_20261209.json": "f09db88f691b223e57caf0538d238a51e94eaa47a105596dd2df98185e8537f8",
+    "collective_runs/MAINTENANCE_RUNNER_REPORT_20261209.md": "75914198aab2fd13209e09d5b3802483b363322f8ac73f01abb387d6241ac10b",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/solo/events.jsonl": "d5d419b00981080da76b74e11f7e8af72d3b712f8e046c340f8f8f0a65de8161",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/solo/patch_manifest.json": "484aa45ae68024b0f0bed27a7390690ad41154128a7a42a5c16c1b3085783fc5",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/solo/result.json": "c769e6a9962087d2e434c759b5dbcc717d9bc9be182bde538e2f311996dc810c",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/team/events.jsonl": "7089b71e2b3a19730c96f8b9dbed16096adcc829506f92e499f2988753d01bcf",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/team/patch_manifest.json": "484aa45ae68024b0f0bed27a7390690ad41154128a7a42a5c16c1b3085783fc5",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/team/result.json": "07146024c5cf5bacf9499693dacfa60449f619b527b8fd14a31429cf93fdae4f",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/unit_tests.txt": "6420368a8e50eb56979dcc1d6e5afeede8f574f2b53a61f48fb19f1369c6cd89",
+    "collective_runs/MAINTENANCE_RUNNER_VALIDATION_20261209/validation.json": "4db2181b15d97c25054b9ac4b5252fc736d28f5120eb8d70c7678b00f6339969",
+    "maintenance_tasks/20261209/M01_RECEIPT_IDENTITY.md": "4737c2a3fec184a8458aaf87582507042b84acd4feadb781ecb574015d3d4247",
+    "maintenance_tasks/20261209/M02_INTERRUPTED_REPORT.md": "63c98efa004de33b6a35f30ce1f6a7bf0a9516b34d78b4310833ee7438b58856",
+    "maintenance_tasks/20261209/M03_LEDGER_APPEND.md": "70461b3ecc5ae0c881edde65b869d8d10a82487724ab4f8bfe78e4a4eace61f5",
+    "maintenance_tasks/20261209/M04_MISSING_LEDGER.md": "17a1211bdc80d63993b5ce9d8c2af3e403e6377f3340872c4eb29caa81d1ae21",
+    "maintenance_tasks/20261209/M05_FROZEN_METRICS.md": "e0f3e880edc87a700e8ac14e7dbdaabd9391a23054c91082c8b9e70e14999723",
+    "maintenance_tasks/20261209/README.md": "224e59b562c88e604f0ad39d3a8570726b77258e4a44e07ac6ceaac37c7bbbbf",
+    "maintenance_tasks/20261209/acceptance/ACCEPTANCE_CONTRACT.md": "0c679ae432bbf2601ec08ba128466b24dab9ba610680a0384a400803e47d9682",
+    "maintenance_tasks/20261209/acceptance/README.md": "8fae0ee34a00b654ef9323b0b01744e2477d0b92d197c91efd5a2bc6cc4abfff",
+    "maintenance_tasks/20261209/acceptance/checks.py": "808dc28efbd41a7d5537772b5124fdc0ee4e8c7b74efb359460c135569d0f8ef",
+    "maintenance_tasks/20261209/acceptance/fake_transport.py": "d6f33af931eebdb4460b812229b2c7687f660bf4749959e740c77bfd750f9d60",
+    "maintenance_tasks/20261209/acceptance/reference_variants.py": "c5f3e37810b7f9d278a58a7b1876fc117b6ad0b9e39bd65baff7ef77ca522afa",
+    "maintenance_tasks/20261209/acceptance/run_checks.py": "e00c27a60b4be75dc1e0682497dd5e69ea2cddd13ca6b55acdb58d5ba69a98dd",
+    "maintenance_tasks/20261209/acceptance/setup_workspaces.py": "5b9b5e7673cea5315b73165b662ce7fdf3e4aa766a6c35b89b404d386835bd4e",
+    "maintenance_tasks/20261209/acceptance/validate_package.py": "f31c145898123ecf93f346d9cd44d2b5c28e996a8872efa5043023a9785a5bb8",
+    "maintenance_tasks/20261209/runner/PROTOCOL.md": "940f642cf8881bf297fa99847d7e073d7ad0f2ab7624596bb13536f2758aed08",
+    "maintenance_tasks/20261209/runner/README.md": "56e3b079c4c2f25a71463f5f3d9833588cf378206eecc0ce3ffd94a3ab24e53e",
+    "maintenance_tasks/20261209/runner/runner.py": "ea1b2b860b13a8a4178b58862e07ae9f37429e350011143f8da1e6b4f26b9e5c",
+    "maintenance_tasks/20261209/runner/solo_smoke.json": "d4ad266c40f6363bd60d2de6e2fe6b7b9fb2586c2367de7ca4d26b7eb7ccce56",
+    "maintenance_tasks/20261209/runner/team_smoke.json": "15574d2156d73b4321df534ff7c5fa6654054c16fce1d2554b0c027751614475",
+    "maintenance_tasks/20261209/runner/test_runner.py": "f51446f79006db3f5792c72eea5995470767744feb30aaae132a931ea87f03c8",
+    "maintenance_tasks/20261209/runner/validate.py": "5d4dc5a96e10c2e9e5e22dac7cc33d2978ac37ce24821e890c81f0a72adefeff",
+    "maintenance_tasks/20261210/runner_v3/PROMPT.txt": "f652641e095574319902510c9607f16d01002d07ae8806f609e4e4234a9377db",
+    "maintenance_tasks/20261210/runner_v3/README.md": "4a8057b3b9d34d487bb18d3bfbecb77f9d4255691929239cab44906149a76146",
+    "maintenance_tasks/20261210/runner_v3/accounting.py": "0ccbe0ce6b53e75259937c3563a1f0075b2779cd29f51c741e95ee2db57fc317",
+    "maintenance_tasks/20261210/runner_v3/campaign.py": "bfbfa76345a3243bcffff26cc1142a724cb63c080e01cb717368dbd770c95fc7",
+    "maintenance_tasks/20261210/runner_v3/common.py": "d838171053f525f3ae5e62bfb8fd6c14d53c46affe9b65de605b956bebcd1fc4",
+    "maintenance_tasks/20261210/runner_v3/context.py": "ef9bcd15203340380dc11a9d58ecb871bdaedb995838024ddf63968f504b370b",
+    "maintenance_tasks/20261210/runner_v3/engine.py": "b5eb94ecc38c85886288db80df7469bd583f2a1fbd8b0a9f1d282a6bbf6ac352",
+    "maintenance_tasks/20261210/runner_v3/evidence.py": "20a300e471692f16d39954164b93bff7004659a020e448e482820c4fbd4f0e77",
+    "maintenance_tasks/20261210/runner_v3/isolation.py": "8b98a5d867e9f8a6e18f86152323638c9bcd4a1b8dcd978e2242c2795ade4a13",
+    "maintenance_tasks/20261210/runner_v3/provider.py": "b5561dc6d1b9d776f8c9aa7169eaf14df817413f67f87dd0a7f53b135febe3c8",
+    "maintenance_tasks/20261210/runner_v3/provider_snapshot.json": "1efff36b119589c7fafb6a7e128f54031e5907edf13db155269a071dbb03d689",
+    "maintenance_tasks/20261210/runner_v3/test_v3.py": "29a79f11127a487c7272f195c38e52071c98f2090e75d5edc89c4d9db0646eff",
+    "maintenance_tasks/20261210/runner_v3/validate.py": "05a5dc7d2ebefcd322775692a56e80eb4c0d36169eed67bc1403f67d0751a109"
+  },
+  "limitation": "Known reference edits and synthetic token usage test workflow feasibility, not model repair ability or future billing."
+}

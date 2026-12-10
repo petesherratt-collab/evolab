@@ -1,0 +1,27 @@
+{
+  "attempt": "M04_solo",
+  "status": "submitted",
+  "error": null,
+  "score": {
+    "accepted": true,
+    "status": "accepted",
+    "acceptance": {
+      "task": "M04",
+      "tests_run": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true,
+      "failed_tests": [],
+      "errored_tests": [],
+      "log": "test_completed_run_caller_preserves_explicit_creation (maintenance_acceptance_checks.M04.test_completed_run_caller_preserves_explicit_creation) ... ok\ntest_existing_valid_and_corrupt_paths (maintenance_acceptance_checks.M04.test_existing_valid_and_corrupt_paths) ... ok\ntest_missing_is_distinct_from_existing_empty (maintenance_acceptance_checks.M04.test_missing_is_distinct_from_existing_empty) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.006s\n\nOK\n",
+      "new_paid_requests": 0
+    },
+    "regression": {
+      "exit_code": 0,
+      "timeout": false,
+      "output": "......................................\n----------------------------------------------------------------------\nRan 38 tests in 12.442s\n\nOK\n"
+    }
+  },
+  "scoring_seconds": 14.167706464009825
+}

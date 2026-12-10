@@ -1,0 +1,16 @@
+test_budget_pressure_discards_only_older_complete_turn (test_v3.Tests.test_budget_pressure_discards_only_older_complete_turn) ... ok
+test_context_preserves_latest_note_contract_and_reports_eviction (test_v3.Tests.test_context_preserves_latest_note_contract_and_reports_eviction) ... ok
+test_discovery_and_exact_search_offsets (test_v3.Tests.test_discovery_and_exact_search_offsets) ... ok
+test_large_action_is_auditable_by_digest_not_repeated_full_source (test_v3.Tests.test_large_action_is_auditable_by_digest_not_repeated_full_source) ... ok
+test_pagination_no_missing_or_duplicated_hits (test_v3.Tests.test_pagination_no_missing_or_duplicated_hits) ... ok
+test_path_symlink_and_read_limits (test_v3.Tests.test_path_symlink_and_read_limits) ... ok
+test_private_notes_messages_and_inbox_bounds (test_v3.Tests.test_private_notes_messages_and_inbox_bounds) ... ok
+test_receipts_caps_and_unknown_charges_still_fail_closed (test_v3.Tests.test_receipts_caps_and_unknown_charges_still_fail_closed) ... ok
+test_reviewer_cannot_edit_or_finish (test_v3.Tests.test_reviewer_cannot_edit_or_finish) ... ok
+test_source_and_submission_interfaces_unchanged (test_v3.Tests.test_source_and_submission_interfaces_unchanged) ... ok
+test_utf8_read_continuation_and_invalid_boundary (test_v3.Tests.test_utf8_read_continuation_and_invalid_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.287s
+
+OK
