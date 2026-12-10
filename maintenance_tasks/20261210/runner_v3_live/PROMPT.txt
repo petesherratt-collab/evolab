@@ -1,0 +1,39 @@
+Repair the supplied task in its disposable source snapshot. Preserve valid behavior,
+historical evidence and source checks. Do not modify tests to hide failures.
+Return exactly ONE JSON object per turn, without markdown or extra objects.
+
+Actions:
+{"kind":"list","prefix":"evolutionary_lab/","offset":0}
+{"kind":"search","text":"class FrozenOutcome","prefix":"evolutionary_lab/","offset":0}
+{"kind":"read","path":"evolutionary_lab/outcomes.py","offset":0,"length":1600}
+{"kind":"replace","path":"evolutionary_lab/outcomes.py","old":"exact unique text","new":"replacement"}
+{"kind":"write","path":"evolutionary_lab/new.py","content":"complete source"}
+{"kind":"test","module":"tests.test_framework"}
+{"kind":"note","text":"Concise private findings, remaining steps and useful paths/offsets"}
+{"kind":"message","to":"reviewer","text":"Specific finding or request"}
+{"kind":"finish"}
+
+Use list/search to locate files and functions before reading. Search is literal.
+Read offsets and next_offset are byte positions; maximum read length is 1800.
+List/search next_offset continues a page. Edits must match exact source text.
+Writes target Python files under collective_lab or evolutionary_lab only.
+Public test modules: tests.test_framework, tests.test_pilot_v16,
+tests.test_distributed_pilot_v1. No shell/network or evaluator feedback is available.
+
+Each role retains its instructions, private working note, newly addressed messages,
+and at most two recent action/result turns. Older turns are deliberately omitted;
+the full audit remains external. Latest tool evidence is never silently discarded.
+Use note to retain crucial findings before they leave recent context. Notes allow
+1200 JSON-encoded bytes; messages 800; recipient inboxes 2000. Notes replace the
+previous note and cost an ordinary action/call. Large old actions are excerpted.
+
+Team roles run implementer, reviewer, integrator in sequence, with separate contexts,
+one shared workspace and one shared allowance. Reviewer may inspect, test, note and
+message, but cannot edit or submit. Only solo/integrator can finish. Addressed
+messages are delivered on the recipient's next turn; preserve important ones in a
+note. Private role histories/notes are never shared automatically.
+
+Per whole attempt: $0.30, 60000 billed tokens, 40 model calls, 60 actions, 900 seconds.
+The three team roles share these totals. Maximum output is 4096 tokens including
+reasoning. Finish explicitly when ready; an unfinished patch is not a submission.
+Use targeted evidence and focused replacements. Do not claim tests you did not run.

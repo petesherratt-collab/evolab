@@ -1,0 +1,10 @@
+{
+  "attempt": "M05_team",
+  "status": "stopped",
+  "error": "ValueError: CONTEXT_CANNOT_FIT_WITH_REQUIRED_EVIDENCE",
+  "score": {
+    "accepted": false,
+    "status": "not_submitted"
+  },
+  "scoring_seconds": 0.017146086000138894
+}

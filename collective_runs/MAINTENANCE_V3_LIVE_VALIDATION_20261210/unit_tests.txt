@@ -1,0 +1,13 @@
+test_canonical_plan_digest_matches_written_release (test_launch.Tests.test_canonical_plan_digest_matches_written_release) ... ok
+test_consumed_output_prevents_preflight_and_reuse (test_launch.Tests.test_consumed_output_prevents_preflight_and_reuse) ... ok
+test_credit_failure_prevents_supervisor (test_launch.Tests.test_credit_failure_prevents_supervisor) ... ok
+test_paid_and_simulated_modes_are_explicit (test_launch.Tests.test_paid_and_simulated_modes_are_explicit) ... ok
+test_secondary_after_primary_and_never_promotes_score (test_launch.Tests.test_secondary_after_primary_and_never_promotes_score) ... ok
+test_secondary_checks_saved_and_current_sources (test_launch.Tests.test_secondary_checks_saved_and_current_sources) ... ok
+test_unchanged_validated_components (test_launch.Tests.test_unchanged_validated_components) ... ok
+test_wrong_digest_prevents_any_transport_access (test_launch.Tests.test_wrong_digest_prevents_any_transport_access) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.042s
+
+OK
