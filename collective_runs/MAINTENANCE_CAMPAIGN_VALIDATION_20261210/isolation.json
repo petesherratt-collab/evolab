@@ -1,0 +1,12 @@
+{
+  "boundary": {
+    "exit_code": 0,
+    "timeout": false,
+    "output": "isolation-and-storage-quota-ok\n"
+  },
+  "timeout": {
+    "exit_code": -9,
+    "timeout": true,
+    "output": ""
+  }
+}

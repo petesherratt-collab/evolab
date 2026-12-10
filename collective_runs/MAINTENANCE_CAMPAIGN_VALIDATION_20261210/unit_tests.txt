@@ -1,0 +1,20 @@
+test_attempt_elapsed_is_frozen_on_end (test_v2.Tests.test_attempt_elapsed_is_frozen_on_end) ... ok
+test_byte_quote_and_real_usage_validation (test_v2.Tests.test_byte_quote_and_real_usage_validation) ... ok
+test_duplicate_across_attempts_blocks_campaign (test_v2.Tests.test_duplicate_across_attempts_blocks_campaign) ... ok
+test_endpoint_and_route_price_guard (test_v2.Tests.test_endpoint_and_route_price_guard) ... ok
+test_global_ceiling_and_attempt_limit (test_v2.Tests.test_global_ceiling_and_attempt_limit) ... ok
+test_invalid_action_is_settled_and_can_be_corrected (test_v2.Tests.test_invalid_action_is_settled_and_can_be_corrected) ... ok
+test_overcharge_retains_raw_response_and_pending (test_v2.Tests.test_overcharge_retains_raw_response_and_pending) ... ok
+test_partial_attempt_is_not_mislabelled_unstarted (test_v2.Tests.test_partial_attempt_is_not_mislabelled_unstarted) ... ok
+test_reservation_cannot_exceed_remaining_tokens_or_calls (test_v2.Tests.test_reservation_cannot_exceed_remaining_tokens_or_calls) ... ok
+test_reviewer_cannot_edit_and_replace_requires_exact_match (test_v2.Tests.test_reviewer_cannot_edit_and_replace_requires_exact_match) ... ok
+test_source_drift_stops_before_provider (test_v2.Tests.test_source_drift_stops_before_provider) ... ok
+test_team_private_contexts_and_addressed_messages (test_v2.Tests.test_team_private_contexts_and_addressed_messages) ... ok
+test_timeout_never_retries_and_keeps_reservation (test_v2.Tests.test_timeout_never_retries_and_keeps_reservation) ... ok
+test_unknown_subtier_is_rejected (test_v2.Tests.test_unknown_subtier_is_rejected) ... ok
+test_zero_billing_missing_and_incomplete_output (test_v2.Tests.test_zero_billing_missing_and_incomplete_output) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.214s
+
+OK
