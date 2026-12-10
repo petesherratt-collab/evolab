@@ -1,0 +1,26 @@
+{
+  "schema": "maintenance-v3-pilot-proposal-v1",
+  "status": "prepared_offline_recipe_not_executable_release",
+  "paid_execution_authorized": false,
+  "proposed_campaign_ceiling_usd": "3.00",
+  "attempts": 10,
+  "tasks": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05"
+  ],
+  "normal_usage_trajectories_passed": 10,
+  "additional_stress_trajectories_passed": 2,
+  "new_paid_requests": 0,
+  "remaining_gate": "Reviewed live-capable adapter, end-to-end fake-transport validation, current price/credit checks and source-bound executable release before spending authorization.",
+  "bindings_sha256": {
+    "maintenance_tasks/20261210/v3_pilot/PROTOCOL.md": "75ad2ca852fd71c7f8db05ecf122910017b7e626e9bcd82550378bf26d675a9c",
+    "maintenance_tasks/20261210/v3_pilot/complete_calibration.py": "07096e92332d3646512c6689dad0252412ecb909246f6ec147a1669b074abbbd",
+    "collective_runs/MAINTENANCE_V3_PILOT_20261210_RECIPE.json": "740576085611f405844c60d05b2a123cd27a396de41ca0765d5a11185e2e9f0c",
+    "collective_runs/MAINTENANCE_V3_FULL_CALIBRATION_20261210/validation.json": "a7e2e97be75cca717daa246a01353d5bb613df9d6265f37d2d10e8675dbdd2a7",
+    "collective_runs/MAINTENANCE_CONTEXT_V3_FREEZE_20261210.json": "ce31178d90574204ee19f1240b1e658eeed8ec739cff2526e60293cf58feba09",
+    "collective_runs/MAINTENANCE_CONTEXT_V3_VALIDATION_20261210/validation.json": "41a9e99e609231c3e35e5b13ff36408a146b427d63884d4b27f5a7689bad4dcd"
+  }
+}

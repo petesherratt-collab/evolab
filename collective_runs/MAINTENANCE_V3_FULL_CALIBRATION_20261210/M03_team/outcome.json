@@ -1,0 +1,27 @@
+{
+  "attempt": "M03_team",
+  "status": "submitted",
+  "error": null,
+  "score": {
+    "accepted": true,
+    "status": "accepted",
+    "acceptance": {
+      "task": "M03",
+      "tests_run": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true,
+      "failed_tests": [],
+      "errored_tests": [],
+      "log": "test_complete_record_without_newline_accepts_append (maintenance_acceptance_checks.M03.test_complete_record_without_newline_accepts_append) ... ok\ntest_corrupt_or_truncated_tail_is_not_repaired (maintenance_acceptance_checks.M03.test_corrupt_or_truncated_tail_is_not_repaired) ... ok\ntest_empty_normal_and_repeated_reopen (maintenance_acceptance_checks.M03.test_empty_normal_and_repeated_reopen) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.008s\n\nOK\n",
+      "new_paid_requests": 0
+    },
+    "regression": {
+      "exit_code": 0,
+      "timeout": false,
+      "output": "......................................\n----------------------------------------------------------------------\nRan 38 tests in 12.423s\n\nOK\n"
+    }
+  },
+  "scoring_seconds": 14.085275367004215
+}
