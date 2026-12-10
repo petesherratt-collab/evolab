@@ -1,0 +1,261 @@
+{
+  "schema": "maintenance-paid-campaign-audit-v1",
+  "ledger_records": 550,
+  "ledger_head": "3f4020174d61db02d6f7a64ea516fb6f7c92c3e630576886adfd843c8abfb808",
+  "ledger_sha256": "8034c42ba04f85ba50bc6dad7def1d29627231d0bf7d3aad8823fb1d61fa5e48",
+  "campaign_result_sha256": "474b8ff6ab7a1609408f5ba6677576174b0540d8b827ddabdf576fbb046e0407",
+  "receipts_verified": 73,
+  "total_cost_usd": "0.2857655",
+  "unresolved_charges": 0,
+  "campaign_status": "complete",
+  "attempts": [
+    {
+      "attempt": "M01_solo",
+      "status": "stopped",
+      "error": "ValueError: RESOURCE_LIMIT",
+      "score_status": "not_submitted",
+      "accepted": false,
+      "calls": 3,
+      "billed_tokens": 16765,
+      "cost_usd": "0.0253759",
+      "repair_seconds": 8.22590960299567,
+      "changed_source_files": 0,
+      "successful_edits": 0,
+      "action_errors": [],
+      "resource_diagnosis": {
+        "next_role": "solo",
+        "next_request_token_reservation": 59441,
+        "used_plus_reservation": 76206,
+        "token_ceiling": 60000,
+        "token_reservation_would_exceed_limit": true,
+        "next_request_dollar_reservation": "0.1793225",
+        "dollars_would_exceed_attempt_cap": false
+      }
+    },
+    {
+      "attempt": "M01_team",
+      "status": "stopped",
+      "error": "ValueError: RESOURCE_LIMIT",
+      "score_status": "not_submitted",
+      "accepted": false,
+      "calls": 6,
+      "billed_tokens": 17806,
+      "cost_usd": "0.0365296",
+      "repair_seconds": 28.16736249400128,
+      "changed_source_files": 0,
+      "successful_edits": 0,
+      "action_errors": [
+        "JSONDecodeError: Extra data: line 4 column 1 (char 254)"
+      ],
+      "resource_diagnosis": {
+        "next_role": "implementer",
+        "next_request_token_reservation": 50101,
+        "used_plus_reservation": 67907,
+        "token_ceiling": 60000,
+        "token_reservation_would_exceed_limit": true,
+        "next_request_dollar_reservation": "0.1559725",
+        "dollars_would_exceed_attempt_cap": false
+      }
+    },
+    {
+      "attempt": "M02_team",
+      "status": "stopped",
+      "error": "ValueError: RESOURCE_LIMIT",
+      "score_status": "not_submitted",
+      "accepted": false,
+      "calls": 7,
+      "billed_tokens": 23052,
+      "cost_usd": "0.0367011",
+      "repair_seconds": 26.568408029001148,
+      "changed_source_files": 0,
+      "successful_edits": 0,
+      "action_errors": [
+        "JSONDecodeError: Extra data: line 4 column 1 (char 174)"
+      ],
+      "resource_diagnosis": {
+        "next_role": "reviewer",
+        "next_request_token_reservation": 37043,
+        "used_plus_reservation": 60095,
+        "token_ceiling": 60000,
+        "token_reservation_would_exceed_limit": true,
+        "next_request_dollar_reservation": "0.1233275",
+        "dollars_would_exceed_attempt_cap": false
+      }
+    },
+    {
+      "attempt": "M02_solo",
+      "status": "stopped",
+      "error": "ValueError: RESOURCE_LIMIT",
+      "score_status": "not_submitted",
+      "accepted": false,
+      "calls": 3,
+      "billed_tokens": 13082,
+      "cost_usd": "0.0171857",
+      "repair_seconds": 8.09850280899991,
+      "changed_source_files": 0,
+      "successful_edits": 0,
+      "action_errors": [],
+      "resource_diagnosis": {
+        "next_role": "solo",
+        "next_request_token_reservation": 54154,
+        "used_plus_reservation": 67236,
+        "token_ceiling": 60000,
+        "token_reservation_would_exceed_limit": true,
+        "next_request_dollar_reservation": "0.1661050",
+        "dollars_would_exceed_attempt_cap": false
+      }
+    },
+    {
+      "attempt": "M03_solo",
+      "status": "stopped",
+      "error": "ValueError: RESOURCE_LIMIT",
+      "score_status": "not_submitted",
+      "accepted": false,
+      "calls": 4,
+      "billed_tokens": 18084,
+      "cost_usd": "0.0264252",
+      "repair_seconds": 14.921076155995252,
+      "changed_source_files": 1,
+      "successful_edits": 1,
+      "action_errors": [],
+      "resource_diagnosis": {
+        "next_role": "solo",
+        "next_request_token_reservation": 49853,
+        "used_plus_reservation": 67937,
+        "token_ceiling": 60000,
+        "token_reservation_would_exceed_limit": true,
+        "next_request_dollar_reservation": "0.1553525",
+        "dollars_would_exceed_attempt_cap": false
+      }
+    },
+    {
+      "attempt": "M03_team",
+      "status": "stopped",
+      "error": "ValueError: RESOURCE_LIMIT",
+      "score_status": "not_submitted",
+      "accepted": false,
+      "calls": 9,
+      "billed_tokens": 20841,
+      "cost_usd": "0.0301026",
+      "repair_seconds": 33.14930290800112,
+      "changed_source_files": 0,
+      "successful_edits": 0,
+      "action_errors": [],
+      "resource_diagnosis": {
+        "next_role": "implementer",
+        "next_request_token_reservation": 50276,
+        "used_plus_reservation": 71117,
+        "token_ceiling": 60000,
+        "token_reservation_would_exceed_limit": true,
+        "next_request_dollar_reservation": "0.1564100",
+        "dollars_would_exceed_attempt_cap": false
+      }
+    },
+    {
+      "attempt": "M04_team",
+      "status": "stopped",
+      "error": "ValueError: RESOURCE_LIMIT",
+      "score_status": "not_submitted",
+      "accepted": false,
+      "calls": 13,
+      "billed_tokens": 34438,
+      "cost_usd": "0.0353296",
+      "repair_seconds": 48.45862053699966,
+      "changed_source_files": 0,
+      "successful_edits": 0,
+      "action_errors": [
+        "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/evolab-maintenance-workspaces-20261209/M04_team/evolutionary_lab/cli.py'",
+        "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/evolab-maintenance-workspaces-20261209/M04_team/evolutionary_lab/__main__.py'",
+        "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/evolab-maintenance-workspaces-20261209/M04_team/evolutionary_lab/cli.py'"
+      ],
+      "resource_diagnosis": {
+        "next_role": "reviewer",
+        "next_request_token_reservation": 25806,
+        "used_plus_reservation": 60244,
+        "token_ceiling": 60000,
+        "token_reservation_would_exceed_limit": true,
+        "next_request_dollar_reservation": "0.0952350",
+        "dollars_would_exceed_attempt_cap": false
+      }
+    },
+    {
+      "attempt": "M04_solo",
+      "status": "stopped",
+      "error": "ValueError: RESOURCE_LIMIT",
+      "score_status": "not_submitted",
+      "accepted": false,
+      "calls": 6,
+      "billed_tokens": 20974,
+      "cost_usd": "0.0207712",
+      "repair_seconds": 17.29640018200007,
+      "changed_source_files": 0,
+      "successful_edits": 0,
+      "action_errors": [
+        "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/evolab-maintenance-workspaces-20261209/M04_solo/evolutionary_lab/__main__.py'",
+        "ValueError: PATH_SCOPE"
+      ],
+      "resource_diagnosis": {
+        "next_role": "solo",
+        "next_request_token_reservation": 57917,
+        "used_plus_reservation": 78891,
+        "token_ceiling": 60000,
+        "token_reservation_would_exceed_limit": true,
+        "next_request_dollar_reservation": "0.1755125",
+        "dollars_would_exceed_attempt_cap": false
+      }
+    },
+    {
+      "attempt": "M05_solo",
+      "status": "submitted",
+      "error": null,
+      "score_status": "accepted",
+      "accepted": true,
+      "calls": 8,
+      "billed_tokens": 20424,
+      "cost_usd": "0.0178338",
+      "repair_seconds": 55.56690986299509,
+      "changed_source_files": 1,
+      "successful_edits": 3,
+      "action_errors": [],
+      "resource_diagnosis": null
+    },
+    {
+      "attempt": "M05_team",
+      "status": "stopped",
+      "error": "ValueError: RESOURCE_LIMIT",
+      "score_status": "not_submitted",
+      "accepted": false,
+      "calls": 14,
+      "billed_tokens": 36161,
+      "cost_usd": "0.0395108",
+      "repair_seconds": 74.30966892700235,
+      "changed_source_files": 1,
+      "successful_edits": 2,
+      "action_errors": [],
+      "resource_diagnosis": {
+        "next_role": "integrator",
+        "next_request_token_reservation": 25040,
+        "used_plus_reservation": 61201,
+        "token_ceiling": 60000,
+        "token_reservation_would_exceed_limit": true,
+        "next_request_dollar_reservation": "0.0933200",
+        "dollars_would_exceed_attempt_cap": false
+      }
+    }
+  ],
+  "by_condition": {
+    "solo": {
+      "cost_usd": "0.1075918",
+      "calls": 24,
+      "tokens": 89329,
+      "accepted": 1
+    },
+    "team": {
+      "cost_usd": "0.1781737",
+      "calls": 49,
+      "tokens": 132298,
+      "accepted": 0
+    }
+  },
+  "interpretation": "Development results under this frozen runner. Non-submissions are not acceptance-test failures. Diagnose reservation/tool constraints before drawing conclusions about collaboration."
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "maintenance-paid-results-freeze-v1",
+  "date": "2026-12-10",
+  "paid_requests": 73,
+  "reported_cost_usd": "0.2857655",
+  "official_accepted": {
+    "solo": 1,
+    "team": 0
+  },
+  "posthoc_changes_primary_score": false,
+  "files_sha256": {
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M01_solo/outcome.json": "f64f9d24e54fa7e902e312d37967b30839668b70700de1d916a6aa02a40f1ab2",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M01_solo/patch_manifest.json": "484aa45ae68024b0f0bed27a7390690ad41154128a7a42a5c16c1b3085783fc5",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M01_team/outcome.json": "fe19553aea30d9f4003b43cda3b4e6f453c06a809d5ede5cc1bec53254e10a0a",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M01_team/patch_manifest.json": "484aa45ae68024b0f0bed27a7390690ad41154128a7a42a5c16c1b3085783fc5",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M02_solo/outcome.json": "bcf697ae3da8f824e931ca346dc36f0a614122d301f29a0beef31e341aeab371",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M02_solo/patch_manifest.json": "484aa45ae68024b0f0bed27a7390690ad41154128a7a42a5c16c1b3085783fc5",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M02_team/outcome.json": "e83b109b80273b8d677f01998a1e57bc97a9b5aa7dd958a96601274b10835649",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M02_team/patch_manifest.json": "484aa45ae68024b0f0bed27a7390690ad41154128a7a42a5c16c1b3085783fc5",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M03_solo/changed_sources/evolutionary_lab/evidence.py": "ee5b5ea5e81389fb066a761862bcaad598eb14b7d691afde33493a5b16c10002",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M03_solo/outcome.json": "5e76a51317097db90efab6cd0ce7c9b84fbc424701d83ed1279dafcf52dee25b",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M03_solo/patch_manifest.json": "b1a04771bd63ad9cb6224944668aaef0c945f409aaaf618d0b3bd1e5f302ed24",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M03_team/outcome.json": "d899481144d4a34b78abac2d18c2a19ef1fba37a1c03f00ae83e7a8e4d928ccf",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M03_team/patch_manifest.json": "484aa45ae68024b0f0bed27a7390690ad41154128a7a42a5c16c1b3085783fc5",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M04_solo/outcome.json": "0321110e9b20129b094620555f7eabad8c51d891a905e7173501d88dc75ef8c8",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M04_solo/patch_manifest.json": "484aa45ae68024b0f0bed27a7390690ad41154128a7a42a5c16c1b3085783fc5",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M04_team/outcome.json": "0efbe5c40c5da315dd8c7e2fd60cf88f6f2edb060e7fd364dcbc7a2bdd7d2e9d",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M04_team/patch_manifest.json": "484aa45ae68024b0f0bed27a7390690ad41154128a7a42a5c16c1b3085783fc5",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M05_solo/changed_sources/evolutionary_lab/outcomes.py": "5277efd205735453422b072f4f0f39ec02a0920ea7ab9c68ffc581d320568253",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M05_solo/outcome.json": "49f1ebd25d7a9be9e3852f5cffa8da04bab973f09b8f22ab92e38c7062b5d72e",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M05_solo/patch_manifest.json": "84930f81a6fab492edecb20e24f10e37db7f958d68026eab3e7f9ce66f34ab21",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M05_team/changed_sources/evolutionary_lab/outcomes.py": "30407eedc6e24dbe6b171994c886471ad66f73bf76902287d57fde1b5da8a9f9",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M05_team/outcome.json": "44113454bc8845a568d799b71f3f34d72cc34e43a54533d0f7d2919502e01712",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/M05_team/patch_manifest.json": "3bf93a824a32f46d0347a8a69226bfe8643a804e142d4c7bc79778356aa431d7",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/events.jsonl": "8034c42ba04f85ba50bc6dad7def1d29627231d0bf7d3aad8823fb1d61fa5e48",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210/result.json": "474b8ff6ab7a1609408f5ba6677576174b0540d8b827ddabdf576fbb046e0407",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210_AUDIT.json": "a62b38cee98126ca19842e40fcc4c577bba2e004e58ef8323d3d5d41ae3b5cec",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210_PLAN.json": "81088550a88f9bb0675e9e66a5822076ece787f231fc527973170a619201733c",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210_POSTHOC.json": "67f4e713793276aad73a05d49d69ac7416c9bbc222bda52dd485583b5eb8f2d5",
+    "collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210_REPORT.md": "19e47a244288dfcdc5d365f27f8f1661832fb7424a6265793b3367b692455202",
+    "maintenance_tasks/20261210/analyze_campaign.py": "cb6cca8f01b157ae3b0b4822c5892a871198e95361cb8e6614e65aead95359d1"
+  }
+}

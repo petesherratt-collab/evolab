@@ -1,0 +1,10 @@
+{
+  "attempt": "M03_team",
+  "status": "stopped",
+  "error": "ValueError: RESOURCE_LIMIT",
+  "score": {
+    "accepted": false,
+    "status": "not_submitted"
+  },
+  "scoring_seconds": 0.05201923899585381
+}
