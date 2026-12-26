@@ -1,0 +1,48 @@
+
+== Q1 training fitness (primary): medians of 7 runs, 12 new seeds ==
+seed 20270101: operators +0.0140  newcomers +0.0653  better
+seed 20270102: operators -0.0070  newcomers -0.0070  tie
+seed 20270103: operators -0.0089  newcomers -0.0118  worse
+seed 20270104: operators -0.0111  newcomers -0.0111  tie
+seed 20270105: operators -0.0201  newcomers -0.0119  better
+seed 20270106: operators -0.0050  newcomers +0.0157  better
+seed 20270107: operators -0.0103  newcomers -0.0053  better
+seed 20270108: operators -0.0106  newcomers +0.0162  better
+seed 20270109: operators +0.1170  newcomers +0.1266  better
+seed 20270110: operators +0.0271  newcomers +0.0271  tie
+seed 20270111: operators +0.2606  newcomers +0.2606  tie
+seed 20270112: operators +0.0187  newcomers +0.0209  better
+better 7, worse 1, tie 4; sign test p(helps) 0.035, p(hurts) 0.996 -> HELPS
+
+== Q1 test return (secondary): medians of 7 runs, 12 new seeds ==
+seed 20270101: operators +0.0014  newcomers +0.0351  better
+seed 20270102: operators +0.0000  newcomers +0.0000  tie
+seed 20270103: operators +0.0000  newcomers +0.0000  tie
+seed 20270104: operators -0.0014  newcomers -0.0014  tie
+seed 20270105: operators -0.0029  newcomers +0.0000  better
+seed 20270106: operators +0.0000  newcomers +0.0061  better
+seed 20270107: operators -0.0002  newcomers +0.0000  better
+seed 20270108: operators +0.0000  newcomers +0.0000  tie
+seed 20270109: operators +0.0355  newcomers +0.0645  better
+seed 20270110: operators +0.0030  newcomers +0.0030  tie
+seed 20270111: operators -0.0297  newcomers -0.0210  better
+seed 20270112: operators -0.0422  newcomers +0.0185  better
+better 7, worse 0, tie 5; sign test p(helps) 0.008, p(hurts) 1.000 -> HELPS
+
+== Q2 the three old seeds, training fitness, 21 runs each ==
+seed 20260927: operators median +0.0602 max +0.0796 | newcomers min +0.0301 median +0.0602 max +0.0796
+  model A r0 +0.0039: at or above it, 21 of 21 newcomer runs
+  model A r1 +0.0296: at or above it, 21 of 21 newcomer runs
+  model B r0 +0.0445: at or above it, 20 of 21 newcomer runs
+  model B r1 +0.0450: at or above it, 20 of 21 newcomer runs
+seed 20261215: operators median +0.0072 max +0.0072 | newcomers min -0.0086 median +0.0072 max +0.0072
+  model A r0 -0.0215: at or above it, 21 of 21 newcomer runs
+  model A r1 -0.0343: at or above it, 21 of 21 newcomer runs
+  model B r0 -0.0007: at or above it, 14 of 21 newcomer runs
+  model B r1 -0.0305: at or above it, 21 of 21 newcomer runs
+seed 20261216: operators median -0.0156 max -0.0090 | newcomers min -0.0118 median -0.0081 max -0.0018
+  model A r0 +0.0168: at or above it, 0 of 21 newcomer runs
+  model A r1 +0.0232: at or above it, 0 of 21 newcomer runs
+  model B r0 +0.0038: at or above it, 0 of 21 newcomer runs
+  model B r1 -0.0078: at or above it, 8 of 21 newcomer runs
+  escaped (above all 21 operator runs): 16 of 21 -> MODEL NOT NEEDED TO ESCAPE

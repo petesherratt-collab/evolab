@@ -1,0 +1,106 @@
+[
+ {
+  "arm": "A",
+  "replicate": 0,
+  "seed": 20260927,
+  "train_fitness": 0.0038866223001945525,
+  "test_return": -0.005242403897400272,
+  "ledger": "cloud-4b-seed20260927.jsonl"
+ },
+ {
+  "arm": "A",
+  "replicate": 1,
+  "seed": 20260927,
+  "train_fitness": 0.029621976643535546,
+  "test_return": -0.023684044382032754,
+  "ledger": "v2-A-r1-seed20260927.jsonl"
+ },
+ {
+  "arm": "A",
+  "replicate": 0,
+  "seed": 20261215,
+  "train_fitness": -0.021500000000000002,
+  "test_return": 0.009855962821981201,
+  "ledger": "cloud-4b-seed20261215.jsonl"
+ },
+ {
+  "arm": "A",
+  "replicate": 1,
+  "seed": 20261215,
+  "train_fitness": -0.034273751083994046,
+  "test_return": -0.0002355555378973362,
+  "ledger": "v2-A-r1-seed20261215.jsonl"
+ },
+ {
+  "arm": "A",
+  "replicate": 0,
+  "seed": 20261216,
+  "train_fitness": 0.01683408137962972,
+  "test_return": 0.0,
+  "ledger": "cloud-4b-seed20261216.jsonl"
+ },
+ {
+  "arm": "A",
+  "replicate": 1,
+  "seed": 20261216,
+  "train_fitness": 0.023214559320095536,
+  "test_return": -0.03038946148818822,
+  "ledger": "v2-A-r1-seed20261216.jsonl"
+ },
+ {
+  "arm": "B",
+  "replicate": 0,
+  "seed": 20260927,
+  "train_fitness": 0.04446930046546915,
+  "test_return": -0.022153827347196953,
+  "ledger": "v2-B-r0-seed20260927.jsonl"
+ },
+ {
+  "arm": "B",
+  "replicate": 1,
+  "seed": 20260927,
+  "train_fitness": 0.04504649467753774,
+  "test_return": -0.023040024522742564,
+  "ledger": "v2-B-r1-seed20260927.jsonl"
+ },
+ {
+  "arm": "B",
+  "replicate": 0,
+  "seed": 20261215,
+  "train_fitness": -0.0007171764653768585,
+  "test_return": 0.03709886140521901,
+  "ledger": "v2-B-r0-seed20261215.jsonl"
+ },
+ {
+  "arm": "B",
+  "replicate": 1,
+  "seed": 20261215,
+  "train_fitness": -0.030523693681216834,
+  "test_return": -0.00018572624251878,
+  "ledger": "v2-B-r1-seed20261215.jsonl"
+ },
+ {
+  "arm": "B",
+  "replicate": 0,
+  "seed": 20261216,
+  "train_fitness": 0.0037578721644698568,
+  "test_return": -0.04404219503884943,
+  "ledger": "v2-B-r0-seed20261216.jsonl"
+ },
+ {
+  "arm": "B",
+  "replicate": 1,
+  "seed": 20261216,
+  "train_fitness": -0.007825,
+  "test_return": 0.0,
+  "ledger": "v2-B-r1-seed20261216.jsonl"
+ },
+ {
+  "arm": "ProDesk (older build)",
+  "replicate": 0,
+  "seed": 20260927,
+  "train_fitness": 0.015592151922498765,
+  "test_return": -0.012753207571392089,
+  "ledger": "long-ollama-4b.jsonl"
+ }
+]

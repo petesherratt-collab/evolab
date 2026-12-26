@@ -1,0 +1,40 @@
+
+== Training fitness (primary) ==
+seed 20260927: operators min +0.0301  median +0.0602  max +0.0796  original run +0.0301
+seed 20261215: operators min -0.0077  median +0.0072  max +0.0072  original run +0.0072
+seed 20261216: operators min -0.0156  median -0.0156  max -0.0090  original run -0.0156
+  A r0 seed 20260927: +0.0039  BELOW all, beats 0 of 21
+  A r1 seed 20260927: +0.0296  BELOW all, beats 0 of 21
+  A r0 seed 20261215: -0.0215  BELOW all, beats 0 of 21
+  A r1 seed 20261215: -0.0343  BELOW all, beats 0 of 21
+  A r0 seed 20261216: +0.0168  ABOVE all, beats 21 of 21
+  A r1 seed 20261216: +0.0232  ABOVE all, beats 21 of 21
+  B r0 seed 20260927: +0.0445  within, beats 7 of 21
+  B r1 seed 20260927: +0.0450  within, beats 7 of 21
+  B r0 seed 20261215: -0.0007  within, beats 3 of 21
+  B r1 seed 20261215: -0.0305  BELOW all, beats 0 of 21
+  B r0 seed 20261216: +0.0038  ABOVE all, beats 21 of 21
+  B r1 seed 20261216: -0.0078  ABOVE all, beats 21 of 21
+  ProDesk (older build) r0 seed 20260927: +0.0156  BELOW all, beats 0 of 21
+Arm A: 2 of 6 above the operator median, 4 below -> NOT SEPARATED
+Arm B: 2 of 6 above the operator median, 4 below -> NOT SEPARATED
+
+== Test return (secondary) ==
+seed 20260927: operators min -0.0481  median -0.0144  max +0.0045  original run -0.0223
+seed 20261215: operators min +0.0029  median +0.0479  max +0.0479  original run +0.0479
+seed 20261216: operators min -0.0010  median -0.0004  max +0.0000  original run -0.0004
+  A r0 seed 20260927: -0.0052  within, beats 11 of 21
+  A r1 seed 20260927: -0.0237  within, beats 2 of 21
+  A r0 seed 20261215: +0.0099  within, beats 6 of 21
+  A r1 seed 20261215: -0.0002  BELOW all, beats 0 of 21
+  A r0 seed 20261216: +0.0000  within, beats 16 of 21
+  A r1 seed 20261216: -0.0304  BELOW all, beats 0 of 21
+  B r0 seed 20260927: -0.0222  within, beats 9 of 21
+  B r1 seed 20260927: -0.0230  within, beats 2 of 21
+  B r0 seed 20261215: +0.0371  within, beats 6 of 21
+  B r1 seed 20261215: -0.0002  BELOW all, beats 0 of 21
+  B r0 seed 20261216: -0.0440  BELOW all, beats 0 of 21
+  B r1 seed 20261216: +0.0000  within, beats 16 of 21
+  ProDesk (older build) r0 seed 20260927: -0.0128  within, beats 11 of 21
+Arm A: 2 of 6 above the operator median, 4 below -> NOT SEPARATED
+Arm B: 1 of 6 above the operator median, 5 below -> NOT SEPARATED
