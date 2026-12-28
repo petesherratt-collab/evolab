@@ -29,6 +29,9 @@ class _SnapshotMetrics(Mapping[str, Any]):
     def __len__(self) -> int:
         return len(json.loads(self._json))
 
+    def __repr__(self) -> str:
+        return f"{type(self).__name__}({json.loads(self._json)!r})"
+
 
 @dataclass(frozen=True, slots=True)
 class FrozenOutcome:
