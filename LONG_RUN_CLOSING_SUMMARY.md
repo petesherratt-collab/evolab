@@ -1,6 +1,6 @@
 # Long-run line: closing summary
 
-**Status:** proposed for closure, 2026-12-26. Peter decides.
+**Status:** CLOSED by Peter on 2026-12-28. Reopening conditions are below.
 
 ## Question
 
