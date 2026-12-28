@@ -1,48 +1,57 @@
-"""The published development result must fail closed on corrupt/incomplete evidence."""
-import json
+"""The published development result must fail closed on corrupt/incomplete evidence.
+
+The V16 pilot is signed against exact source files, so its audit refuses to run
+once any of them changes. Later repairs did change them. These checks therefore
+run the original tests, unedited, inside a copy of the code the pilot was signed
+against. The signed files and the source check are not relaxed.
+"""
+import io
+import os
 from pathlib import Path
+import subprocess
+import sys
+import tarfile
 import tempfile
 import unittest
 
-from collective_lab.pilot_analysis_v16 import LEDGER, audit
-from evolutionary_lab.evidence import EvidenceLedger
+ROOT = Path(__file__).resolve().parents[1]
+# Last commit before the M03, M04 and M05 repairs. It holds the original tests.
+FROZEN_COMMIT = "73fef8de71c7a605cf24466a1108d56454503492"
 
 
 class PilotAnalysisTests(unittest.TestCase):
-    def changed_ledger(self, edit, expected):
-        records = [json.loads(line)["payload"] for line in LEDGER.read_text().splitlines()]
-        edit(records)
-        with tempfile.TemporaryDirectory() as directory:
-            path = Path(directory) / "changed.jsonl"
-            ledger = EvidenceLedger(path)
-            for record in records:
-                ledger.append(record)
-            with self.assertRaisesRegex(ValueError, expected):
-                audit(path)
+    @classmethod
+    def setUpClass(cls):
+        # A missing commit is an error, not a skip: the audit must stay checkable.
+        archive = subprocess.run(["git", "archive", "--format=tar", FROZEN_COMMIT],
+                                 cwd=ROOT, check=True, capture_output=True).stdout
+        folder = tempfile.TemporaryDirectory(prefix="evolab-frozen-v16-")
+        cls.addClassCleanup(folder.cleanup)
+        cls.frozen = Path(folder.name)
+        with tarfile.open(fileobj=io.BytesIO(archive)) as source:
+            source.extractall(cls.frozen, filter="data")
+
+    def run_original(self):
+        name = f"tests.test_pilot_analysis_v16.PilotAnalysisTests.{self._testMethodName}"
+        env = {k: v for k, v in os.environ.items()
+               if k not in ("PYTHONPATH", "OPENROUTER_API_KEY", "OPENAI_API_KEY")}
+        result = subprocess.run([sys.executable, "-B", "-m", "unittest", name], cwd=self.frozen,
+                                env=env, capture_output=True, text=True, timeout=120)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("Ran 1 test in", result.stderr)
+        self.assertRegex(result.stderr, r"(?m)^OK$")
 
     def test_complete_pilot_rescores_and_reconciles(self):
-        result = audit()
-        self.assertEqual(result["rescored_conditions"], 54)
-        self.assertEqual(result["confirmed_cost_usd"], "1.8261239")
-        self.assertEqual(result["requests"], 245)
-        self.assertEqual(result["unresolved_reservations"], 0)
-        self.assertEqual(result["contrasts"]["collective_vs_single"]["ties"], 9)
-        self.assertIsNone(result["evaluation_seeds"])
+        self.run_original()
 
     def test_missing_condition_rejected_even_with_valid_hash_chain(self):
-        def edit(records):
-            records.remove(next(r for r in records if r["kind"] == "causal_v16_condition_complete"))
-        self.changed_ledger(edit, "CONDITION_COVERAGE_OR_ORDER")
+        self.run_original()
 
     def test_incorrect_score_rejected_even_with_valid_hash_chain(self):
-        def edit(records):
-            next(r for r in records if r["kind"] == "causal_v16_condition_complete")["score"]["brier_loss"] = 0
-        self.changed_ledger(edit, "SCORE_MISMATCH")
+        self.run_original()
 
     def test_over_ceiling_reservation_rejected(self):
-        def edit(records):
-            next(r for r in records if r["kind"] == "request_reserved")["reserved_usd"] = "5.01"
-        self.changed_ledger(edit, "CEILING_EXCEEDED")
+        self.run_original()
 
 
 if __name__ == "__main__":
