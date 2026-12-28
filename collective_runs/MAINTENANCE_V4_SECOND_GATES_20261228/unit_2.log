@@ -1,0 +1,10 @@
+test_edit_updates_text_drops_stale_lookups_and_shows_change (__main__.Gate2Store.test_edit_updates_text_drops_stale_lookups_and_shows_change) ... ok
+test_latest_lookup_is_never_evicted (__main__.Gate2Store.test_latest_lookup_is_never_evicted) ... ok
+test_long_run_keeps_request_plan_and_index_bounded (__main__.Gate2Store.test_long_run_keeps_request_plan_and_index_bounded) ... ok
+test_random_lookups_and_edits_never_duplicate_or_go_stale (__main__.Gate2Store.test_random_lookups_and_edits_never_duplicate_or_go_stale) ... ok
+test_repeat_is_flagged_and_evicted_text_is_served_again (__main__.Gate2Store.test_repeat_is_flagged_and_evicted_text_is_served_again) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.122s
+
+OK

@@ -1,0 +1,11 @@
+{
+  "attempt": "M02_solo",
+  "status": "stopped",
+  "error": "RuntimeError: OPENROUTER_HTTP_503",
+  "error_kind": "infrastructure",
+  "score": {
+    "accepted": false,
+    "status": "not_submitted"
+  },
+  "scoring_seconds": 0.18939606499043293
+}

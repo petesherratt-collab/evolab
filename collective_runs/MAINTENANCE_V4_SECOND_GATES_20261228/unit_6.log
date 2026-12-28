@@ -1,0 +1,10 @@
+test_bad_replies_are_charged_errors_and_never_edit (__main__.Gate6BadBehaviour.test_bad_replies_are_charged_errors_and_never_edit) ... ok
+test_each_limit_has_its_own_message (__main__.Gate6BadBehaviour.test_each_limit_has_its_own_message) ... ok
+test_failed_edits_forever_stop_cleanly (__main__.Gate6BadBehaviour.test_failed_edits_forever_stop_cleanly) ... ok
+test_repeated_search_ends_on_its_own_message (__main__.Gate6BadBehaviour.test_repeated_search_ends_on_its_own_message) ... ok
+test_several_actions_run_only_the_first (__main__.Gate6BadBehaviour.test_several_actions_run_only_the_first) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 12.547s
+
+OK

@@ -1,0 +1,137 @@
+{
+  "mode": "paid_path_simulation",
+  "status": "complete",
+  "error": null,
+  "billing": {
+    "known_settled_usd": "0.1851320000",
+    "unresolved": null,
+    "attempts": {
+      "M04_solo": {
+        "spent": "0.0180780000",
+        "tokens": 7767,
+        "calls": 4,
+        "tools": 4,
+        "elapsed_seconds": 6.577309945016168
+      },
+      "M02_solo": {
+        "spent": "0.0876240000",
+        "tokens": 34232,
+        "calls": 10,
+        "tools": 10,
+        "elapsed_seconds": 3.5913729460153263
+      },
+      "M01_solo": {
+        "spent": "0.0794300000",
+        "tokens": 31935,
+        "calls": 10,
+        "tools": 10,
+        "elapsed_seconds": 3.1056463610148057
+      }
+    }
+  },
+  "accepted": 3,
+  "decision": {
+    "decision": "TEST_ON_NEW_BUGS",
+    "reason": "V4 is worth testing on new, unseen bugs.",
+    "accepted": [
+      "M04_solo",
+      "M02_solo",
+      "M01_solo"
+    ],
+    "to_replace_once_with_new_approval": [],
+    "to_score_offline": []
+  },
+  "submitted_but_rejected": [],
+  "secondary_diagnostics": [],
+  "secondary_changes_primary_score": false,
+  "outcomes": [
+    {
+      "attempt": "M04_solo",
+      "status": "submitted",
+      "error": null,
+      "error_kind": null,
+      "score": {
+        "accepted": true,
+        "status": "accepted",
+        "acceptance": {
+          "task": "M04",
+          "tests_run": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "passed": true,
+          "failed_tests": [],
+          "errored_tests": [],
+          "log": "test_completed_run_caller_preserves_explicit_creation (maintenance_acceptance_checks.M04.test_completed_run_caller_preserves_explicit_creation) ... ok\ntest_existing_valid_and_corrupt_paths (maintenance_acceptance_checks.M04.test_existing_valid_and_corrupt_paths) ... ok\ntest_missing_is_distinct_from_existing_empty (maintenance_acceptance_checks.M04.test_missing_is_distinct_from_existing_empty) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.012s\n\nOK\n",
+          "new_paid_requests": 0
+        },
+        "regression": {
+          "exit_code": 0,
+          "timeout": false,
+          "output": "......................................\n----------------------------------------------------------------------\nRan 38 tests in 26.532s\n\nOK\n"
+        }
+      },
+      "scoring_seconds": 31.275569563003955
+    },
+    {
+      "attempt": "M02_solo",
+      "status": "submitted",
+      "error": null,
+      "error_kind": null,
+      "score": {
+        "accepted": true,
+        "status": "accepted",
+        "acceptance": {
+          "task": "M02",
+          "tests_run": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "passed": true,
+          "failed_tests": [],
+          "errored_tests": [],
+          "log": "test_chain_corruption_still_rejected (maintenance_acceptance_checks.M02.test_chain_corruption_still_rejected) ... ok\ntest_malformed_settled_responses_return_inspectable_report (maintenance_acceptance_checks.M02.test_malformed_settled_responses_return_inspectable_report) ... ok\ntest_receipt_mismatch_with_valid_hash_chain_rejected (maintenance_acceptance_checks.M02.test_receipt_mismatch_with_valid_hash_chain_rejected) ... ok\ntest_unknown_cost_is_not_made_free (maintenance_acceptance_checks.M02.test_unknown_cost_is_not_made_free) ... ok\ntest_valid_campaign_unchanged (maintenance_acceptance_checks.M02.test_valid_campaign_unchanged) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 6.669s\n\nOK\n",
+          "new_paid_requests": 0
+        },
+        "regression": {
+          "exit_code": 0,
+          "timeout": false,
+          "output": "......................................\n----------------------------------------------------------------------\nRan 38 tests in 28.462s\n\nOK\n"
+        }
+      },
+      "scoring_seconds": 39.1892009099829
+    },
+    {
+      "attempt": "M01_solo",
+      "status": "submitted",
+      "error": null,
+      "error_kind": null,
+      "score": {
+        "accepted": true,
+        "status": "accepted",
+        "acceptance": {
+          "task": "M01",
+          "tests_run": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "passed": true,
+          "failed_tests": [],
+          "errored_tests": [],
+          "log": "test_duplicate_stops_before_third_request_and_retains_evidence (maintenance_acceptance_checks.M01.test_duplicate_stops_before_third_request_and_retains_evidence) ... ok\ntest_invalid_id_types_are_not_settled_or_coerced (maintenance_acceptance_checks.M01.test_invalid_id_types_are_not_settled_or_coerced) ... ok\ntest_invalid_persisted_receipts_rejected (maintenance_acceptance_checks.M01.test_invalid_persisted_receipts_rejected) ... ok\ntest_valid_campaign_and_replay (maintenance_acceptance_checks.M01.test_valid_campaign_and_replay) ... ok\ntest_wallet_ceiling_and_unknown_charge_remain_blocked (maintenance_acceptance_checks.M01.test_wallet_ceiling_and_unknown_charge_remain_blocked) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 6.289s\n\nOK\n",
+          "new_paid_requests": 0
+        },
+        "regression": {
+          "exit_code": 0,
+          "timeout": false,
+          "output": "......................................\n----------------------------------------------------------------------\nRan 38 tests in 37.324s\n\nOK\n"
+        }
+      },
+      "scoring_seconds": 47.13085624098312
+    }
+  ],
+  "not_started": [],
+  "model_attempts": 0,
+  "new_paid_requests": 0,
+  "simulated_model_requests": 24
+}

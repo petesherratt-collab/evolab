@@ -1,0 +1,6 @@
+{
+  "base_commit": "d812414a4fcc1a8b2db3e52b050ec92641f5610c",
+  "changed_sources_sha256": {
+    "collective_lab/pilot_v16.py": "4ef034800cec5bc15bc0f8a96ef7f92f467c9af68e7879cf3b32c0910648675b"
+  }
+}

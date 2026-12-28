@@ -1,0 +1,8 @@
+test_call_over_estimate_is_settled_then_stops_only_when_over_allowance (__main__.Gate3Reserve.test_call_over_estimate_is_settled_then_stops_only_when_over_allowance) ... ok
+test_every_v2_and_v3_receipt_fits (__main__.Gate3Reserve.test_every_v2_and_v3_receipt_fits) ... ok
+test_over_allowance_after_settlement (__main__.Gate3Reserve.test_over_allowance_after_settlement) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.734s
+
+OK

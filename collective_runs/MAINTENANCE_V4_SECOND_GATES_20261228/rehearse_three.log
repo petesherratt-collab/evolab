@@ -1,0 +1,1 @@
+{"scenario": "three", "decision": "TEST_ON_NEW_BUGS", "accepted": ["M04", "M02", "M01"], "rejected_by": {}, "attempts_run": ["M04_solo", "M02_solo", "M01_solo"], "simulated_requests": 24, "new_paid_requests": 0}
