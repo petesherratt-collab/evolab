@@ -3,10 +3,31 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 import hashlib
 import json
-from types import MappingProxyType
 from typing import Any, Mapping
 
 from .types import canonical_json
+
+
+class _SnapshotMetrics(Mapping[str, Any]):
+    """Read-only mapping whose values are detached from its JSON snapshot.
+
+    Decode on access so nested JSON containers retain their usual dict/list
+    behavior without exposing any mutable state held by the outcome.
+    """
+
+    __slots__ = ("_json",)
+
+    def __init__(self, snapshot: str) -> None:
+        self._json = snapshot
+
+    def __getitem__(self, key: str) -> Any:
+        return json.loads(self._json)[key]
+
+    def __iter__(self):
+        return iter(json.loads(self._json))
+
+    def __len__(self) -> int:
+        return len(json.loads(self._json))
 
 
 @dataclass(frozen=True, slots=True)
@@ -46,7 +67,7 @@ class FrozenOutcome:
             metrics_json = canonical_json(dict(self.metrics))
         except (TypeError, ValueError) as exc:
             raise ValueError("OUTCOME_METRICS_NOT_JSON") from exc
-        object.__setattr__(self, "metrics", MappingProxyType(json.loads(metrics_json)))
+        object.__setattr__(self, "metrics", _SnapshotMetrics(metrics_json))
         object.__setattr__(self, "_metrics_json", metrics_json)
 
     def payload(self) -> dict[str, Any]:
