@@ -80,16 +80,21 @@ def _verify_record(record: dict[str, Any], sequence: int, previous_hash: str) ->
 
 
 def verify_ledger(path: str | Path) -> dict[str, Any]:
+    """Verify existing evidence without creating it.
+
+    Missing paths raise FileNotFoundError; corrupt records raise integrity or
+    JSON decoding errors. An existing empty file is a valid zero-record chain
+    with ZERO_HASH as its head, not proof of a completed experiment.
+    """
     path = Path(path)
     count = 0
     head = ZERO_HASH
-    if path.exists():
-        with path.open(encoding="utf-8") as handle:
-            for line in handle:
-                if not line.strip():
-                    continue
-                record = json.loads(line)
-                _verify_record(record, count, head)
-                count += 1
-                head = record["record_hash"]
+    with path.open(encoding="utf-8") as handle:
+        for line in handle:
+            if not line.strip():
+                continue
+            record = json.loads(line)
+            _verify_record(record, count, head)
+            count += 1
+            head = record["record_hash"]
     return {"records": count, "head": head, "valid": True}
