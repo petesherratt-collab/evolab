@@ -20,14 +20,17 @@ class EvidenceLedger:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.sequence = -1
         self.previous_hash = ZERO_HASH
+        self._needs_separator = False
         if self.path.exists():
             self._load_existing()
 
     def _load_existing(self) -> None:
         expected_previous = ZERO_HASH
         expected_sequence = 0
+        last_line = ""
         with self.path.open(encoding="utf-8") as handle:
             for line in handle:
+                last_line = line
                 if not line.strip():
                     continue
                 record = json.loads(line)
@@ -36,6 +39,8 @@ class EvidenceLedger:
                 expected_previous = record["record_hash"]
         self.sequence = expected_sequence - 1
         self.previous_hash = expected_previous
+        # Only mark the boundary after the entire existing chain validates.
+        self._needs_separator = bool(last_line) and not last_line.endswith("\n")
 
     def append(self, payload: dict[str, Any]) -> dict[str, Any]:
         body = {
@@ -45,8 +50,12 @@ class EvidenceLedger:
         }
         record_hash = hashlib.sha256(canonical_json(body).encode("utf-8")).hexdigest()
         record = {**body, "record_hash": record_hash}
+        serialized = canonical_json(record) + "\n"
+        if self._needs_separator:
+            serialized = "\n" + serialized
         with self.path.open("a", encoding="utf-8") as handle:
-            handle.write(canonical_json(record) + "\n")
+            handle.write(serialized)
+        self._needs_separator = False
         self.sequence = body["sequence"]
         self.previous_hash = record_hash
         return record
