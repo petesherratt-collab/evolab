@@ -1,0 +1,95 @@
+{
+  "mode": "paid",
+  "status": "complete",
+  "error": null,
+  "billing": {
+    "known_settled_usd": "0.1656170",
+    "unresolved": null,
+    "attempts": {
+      "M05_solo": {
+        "spent": "0.0645990",
+        "tokens": 22587,
+        "calls": 9,
+        "tools": 9,
+        "elapsed_seconds": 40.25508147999062
+      },
+      "M03_solo": {
+        "spent": "0.1010180",
+        "tokens": 36788,
+        "calls": 13,
+        "tools": 13,
+        "elapsed_seconds": 62.42475908299093
+      }
+    }
+  },
+  "accepted": 2,
+  "decision": {
+    "decision": "RUNNER_WORKS",
+    "reason": "M05 accepted and M03 submitted. One larger test may be proposed.",
+    "M03_repair_accepted": true
+  },
+  "secondary_diagnostics": [],
+  "secondary_changes_primary_score": false,
+  "outcomes": [
+    {
+      "attempt": "M05_solo",
+      "status": "submitted",
+      "error": null,
+      "error_kind": null,
+      "score": {
+        "accepted": true,
+        "status": "accepted",
+        "acceptance": {
+          "task": "M05",
+          "tests_run": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "passed": true,
+          "failed_tests": [],
+          "errored_tests": [],
+          "log": "test_deep_public_mutation_cannot_persist (maintenance_acceptance_checks.M05.test_deep_public_mutation_cannot_persist) ... ok\ntest_existing_json_payload_and_id_are_stable (maintenance_acceptance_checks.M05.test_existing_json_payload_and_id_are_stable) ... ok\ntest_input_and_payload_are_detached (maintenance_acceptance_checks.M05.test_input_and_payload_are_detached) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "new_paid_requests": 0
+        },
+        "regression": {
+          "exit_code": 0,
+          "timeout": false,
+          "output": "......................................\n----------------------------------------------------------------------\nRan 38 tests in 9.673s\n\nOK\n"
+        }
+      },
+      "scoring_seconds": 10.795238407008583
+    },
+    {
+      "attempt": "M03_solo",
+      "status": "submitted",
+      "error": null,
+      "error_kind": null,
+      "score": {
+        "accepted": true,
+        "status": "accepted",
+        "acceptance": {
+          "task": "M03",
+          "tests_run": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "passed": true,
+          "failed_tests": [],
+          "errored_tests": [],
+          "log": "test_complete_record_without_newline_accepts_append (maintenance_acceptance_checks.M03.test_complete_record_without_newline_accepts_append) ... ok\ntest_corrupt_or_truncated_tail_is_not_repaired (maintenance_acceptance_checks.M03.test_corrupt_or_truncated_tail_is_not_repaired) ... ok\ntest_empty_normal_and_repeated_reopen (maintenance_acceptance_checks.M03.test_empty_normal_and_repeated_reopen) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.005s\n\nOK\n",
+          "new_paid_requests": 0
+        },
+        "regression": {
+          "exit_code": 0,
+          "timeout": false,
+          "output": "......................................\n----------------------------------------------------------------------\nRan 38 tests in 9.376s\n\nOK\n"
+        }
+      },
+      "scoring_seconds": 10.47903538501123
+    }
+  ],
+  "not_started": [],
+  "model_attempts": 2,
+  "new_paid_requests": 22,
+  "simulated_model_requests": 0
+}
