@@ -1,0 +1,67 @@
+{
+  "mode": "paid_path_simulation",
+  "status": "complete",
+  "error": null,
+  "billing": {
+    "known_settled_usd": "0.0036320000",
+    "unresolved": null,
+    "attempts": {
+      "M05_solo": {
+        "spent": "0.0036320000",
+        "tokens": 1664,
+        "calls": 1,
+        "tools": 1,
+        "elapsed_seconds": 0.09020727197639644
+      }
+    }
+  },
+  "accepted": 0,
+  "decision": {
+    "decision": "STOP",
+    "reason": "M05 was not accepted. M03 was not run."
+  },
+  "secondary_diagnostics": [],
+  "secondary_changes_primary_score": false,
+  "outcomes": [
+    {
+      "attempt": "M05_solo",
+      "status": "submitted",
+      "error": null,
+      "error_kind": null,
+      "score": {
+        "accepted": false,
+        "status": "rejected",
+        "acceptance": {
+          "task": "M05",
+          "tests_run": 3,
+          "failures": 1,
+          "errors": 0,
+          "skipped": 0,
+          "passed": false,
+          "failed_tests": [
+            "maintenance_acceptance_checks.M05.test_deep_public_mutation_cannot_persist"
+          ],
+          "errored_tests": [],
+          "log": "test_deep_public_mutation_cannot_persist (maintenance_acceptance_checks.M05.test_deep_public_mutation_cannot_persist) ... FAIL\ntest_existing_json_payload_and_id_are_stable (maintenance_acceptance_checks.M05.test_existing_json_payload_and_id_are_stable) ... ok\ntest_input_and_payload_are_detached (maintenance_acceptance_checks.M05.test_input_and_payload_are_detached) ... ok\n\n======================================================================\nFAIL: test_deep_public_mutation_cannot_persist (maintenance_acceptance_checks.M05.test_deep_public_mutation_cannot_persist)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/evaluator/checks.py\", line 255, in test_deep_public_mutation_cannot_persist\n    self.assertEqual(plain(outcome.metrics),original)\nAssertionError: {'nested': {'score': 99}, 'rows': [{'values': [2, 3]}]} != {'nested': {'score': 1}, 'rows': [{'values': [2, 3]}]}\n- {'nested': {'score': 99}, 'rows': [{'values': [2, 3]}]}\n?                      ^^\n\n+ {'nested': {'score': 1}, 'rows': [{'values': [2, 3]}]}\n?                      ^\n\n\n----------------------------------------------------------------------\nRan 3 tests in 0.002s\n\nFAILED (failures=1)\n",
+          "new_paid_requests": 0
+        },
+        "regression": {
+          "exit_code": 0,
+          "timeout": false,
+          "output": "......................................\n----------------------------------------------------------------------\nRan 38 tests in 14.753s\n\nOK\n"
+        }
+      },
+      "scoring_seconds": 16.463103829009924
+    }
+  ],
+  "not_started": [
+    {
+      "attempt": "M03_solo",
+      "status": "not_started",
+      "accepted": false
+    }
+  ],
+  "model_attempts": 0,
+  "new_paid_requests": 0,
+  "simulated_model_requests": 1
+}

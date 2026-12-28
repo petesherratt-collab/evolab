@@ -1,0 +1,1 @@
+{"scenario": "outage", "decision": "VOID", "accepted": 0, "attempts_run": ["M05_solo"], "simulated_requests": 3, "new_paid_requests": 0}

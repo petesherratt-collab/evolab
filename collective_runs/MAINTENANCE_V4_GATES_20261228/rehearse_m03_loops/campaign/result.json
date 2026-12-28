@@ -1,0 +1,83 @@
+{
+  "mode": "paid_path_simulation",
+  "status": "complete",
+  "error": null,
+  "billing": {
+    "known_settled_usd": "0.1819760000",
+    "unresolved": null,
+    "attempts": {
+      "M05_solo": {
+        "spent": "0.0614500000",
+        "tokens": 26869,
+        "calls": 10,
+        "tools": 10,
+        "elapsed_seconds": 3.184002597001381
+      },
+      "M03_solo": {
+        "spent": "0.1205260000",
+        "tokens": 54863,
+        "calls": 27,
+        "tools": 27,
+        "elapsed_seconds": 7.169613385020057
+      }
+    }
+  },
+  "accepted": 1,
+  "decision": {
+    "decision": "STOP",
+    "reason": "M03 was not submitted."
+  },
+  "secondary_diagnostics": [
+    {
+      "attempt": "M03_solo",
+      "status": "no_edits",
+      "accepted": false
+    }
+  ],
+  "secondary_changes_primary_score": false,
+  "outcomes": [
+    {
+      "attempt": "M05_solo",
+      "status": "submitted",
+      "error": null,
+      "error_kind": null,
+      "score": {
+        "accepted": true,
+        "status": "accepted",
+        "acceptance": {
+          "task": "M05",
+          "tests_run": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "passed": true,
+          "failed_tests": [],
+          "errored_tests": [],
+          "log": "test_deep_public_mutation_cannot_persist (maintenance_acceptance_checks.M05.test_deep_public_mutation_cannot_persist) ... ok\ntest_existing_json_payload_and_id_are_stable (maintenance_acceptance_checks.M05.test_existing_json_payload_and_id_are_stable) ... ok\ntest_input_and_payload_are_detached (maintenance_acceptance_checks.M05.test_input_and_payload_are_detached) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+          "new_paid_requests": 0
+        },
+        "regression": {
+          "exit_code": 0,
+          "timeout": false,
+          "output": "......................................\n----------------------------------------------------------------------\nRan 38 tests in 15.611s\n\nOK\n"
+        }
+      },
+      "scoring_seconds": 17.2174737979949
+    },
+    {
+      "attempt": "M03_solo",
+      "status": "stopped",
+      "error": "STOP_TOKENS",
+      "error_kind": "allowance",
+      "score": {
+        "accepted": false,
+        "status": "not_submitted"
+      },
+      "scoring_seconds": 0.028500124986749142
+    }
+  ],
+  "not_started": [],
+  "model_attempts": 0,
+  "new_paid_requests": 0,
+  "simulated_model_requests": 37
+}

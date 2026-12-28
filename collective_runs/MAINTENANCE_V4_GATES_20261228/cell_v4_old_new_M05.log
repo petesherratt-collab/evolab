@@ -1,0 +1,1 @@
+{"engine": "v4", "memory": "old", "reserve": "new", "task": "M05", "status": "stopped", "error": "ValueError: CONTEXT_CANNOT_FIT_WITH_REQUIRED_EVIDENCE", "accepted": false, "calls": 25, "tokens": 56288, "lookups_needed": 6, "edits_needed": 2, "edits_made": 0, "action_errors": 0, "largest_request_bytes": 11786}

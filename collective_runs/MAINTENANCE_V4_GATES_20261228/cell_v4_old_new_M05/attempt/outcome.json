@@ -1,0 +1,11 @@
+{
+  "attempt": "M05_solo",
+  "status": "stopped",
+  "error": "ValueError: CONTEXT_CANNOT_FIT_WITH_REQUIRED_EVIDENCE",
+  "error_kind": "infrastructure",
+  "score": {
+    "accepted": false,
+    "status": "not_submitted"
+  },
+  "scoring_seconds": 0.02228132900199853
+}

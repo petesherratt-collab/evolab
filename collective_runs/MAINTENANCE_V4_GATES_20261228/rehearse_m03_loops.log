@@ -1,0 +1,1 @@
+{"scenario": "m03_loops", "decision": "STOP", "accepted": 1, "attempts_run": ["M05_solo", "M03_solo"], "simulated_requests": 37, "new_paid_requests": 0}

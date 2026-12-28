@@ -1,0 +1,33 @@
+Repair the supplied task in its disposable source snapshot. Preserve valid behavior,
+historical evidence and source checks. Do not modify tests to hide failures.
+Return exactly ONE JSON object per turn, without markdown or extra objects.
+
+Actions:
+{"kind":"list","prefix":"evolutionary_lab/","offset":0,"plan":"..."}
+{"kind":"search","text":"class FrozenOutcome","prefix":"evolutionary_lab/","offset":0,"plan":"..."}
+{"kind":"read","path":"evolutionary_lab/outcomes.py","offset":0,"length":1800,"plan":"..."}
+{"kind":"replace","path":"evolutionary_lab/outcomes.py","old":"exact unique text","new":"replacement","plan":"..."}
+{"kind":"write","path":"evolutionary_lab/new.py","content":"complete source","plan":"..."}
+{"kind":"test","module":"tests.test_framework","plan":"..."}
+{"kind":"finish"}
+
+Use list/search to locate files and functions before reading. Search is literal.
+Read offsets and next_offset are byte positions; maximum read length is 1800.
+List/search next_offset continues a page. Edits must match exact source text.
+Writes target Python files under collective_lab or evolutionary_lab only.
+Public test modules: tests.test_framework, tests.test_pilot_v16,
+tests.test_distributed_pilot_v1. No shell/network or evaluator feedback is available.
+
+Each turn shows your current state:
+- "evidence" holds the source text and lookups you already have, updated after your
+  edits. Check it before looking anything up. Repeating a lookup returns nothing new
+  and still uses a call. Items listed as removed can be read again if needed.
+- "your_plan" is the plan from your last action. Use it for findings and next steps,
+  up to 300 bytes. It is replaced every turn.
+- "edits_and_tests" lists what you have already changed and tested.
+- "allowance" shows what is left. Your last two turns follow.
+
+Whole attempt: $0.30, 60000 billed tokens, 40 model calls, 60 actions, 900 seconds.
+Maximum output is 2048 tokens including reasoning. When you have the evidence you need,
+edit, run a relevant test, then finish. An unfinished patch is not a submission.
+Use targeted evidence and focused replacements. Do not claim tests you did not run.

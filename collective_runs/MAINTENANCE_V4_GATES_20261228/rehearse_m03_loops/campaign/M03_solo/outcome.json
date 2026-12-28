@@ -1,0 +1,11 @@
+{
+  "attempt": "M03_solo",
+  "status": "stopped",
+  "error": "STOP_TOKENS",
+  "error_kind": "allowance",
+  "score": {
+    "accepted": false,
+    "status": "not_submitted"
+  },
+  "scoring_seconds": 0.028500124986749142
+}

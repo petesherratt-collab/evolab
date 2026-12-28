@@ -1,0 +1,23 @@
+test_campaign_and_attempt_dollar_ceilings (__main__.Gate1MoneyAndIsolation.test_campaign_and_attempt_dollar_ceilings) ... ok
+test_dollar_quote_keeps_v3_worst_case (__main__.Gate1MoneyAndIsolation.test_dollar_quote_keeps_v3_worst_case) ... ok
+test_frozen_v3_and_shared_parts_unchanged (__main__.Gate1MoneyAndIsolation.test_frozen_v3_and_shared_parts_unchanged) ... ok
+test_limits_model_and_routing (__main__.Gate1MoneyAndIsolation.test_limits_model_and_routing) ... ok
+test_paid_mode_needs_real_transport_fixed_context_and_gates (__main__.Gate1MoneyAndIsolation.test_paid_mode_needs_real_transport_fixed_context_and_gates) ... /usr/lib/python3.12/traceback.py:241: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkscx9kr6/run1/events.jsonl' mode='x' encoding='UTF-8'>
+  tb.tb_frame.clear()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.12/traceback.py:241: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkscx9kr6/run2/events.jsonl' mode='x' encoding='UTF-8'>
+  tb.tb_frame.clear()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.12/traceback.py:241: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkscx9kr6/run3/events.jsonl' mode='x' encoding='UTF-8'>
+  tb.tb_frame.clear()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_price_guard (__main__.Gate1MoneyAndIsolation.test_price_guard) ... ok
+test_release_digest_output_and_credit_checks (__main__.Gate1MoneyAndIsolation.test_release_digest_output_and_credit_checks) ... ok
+test_stopping_rule_table (__main__.Gate1MoneyAndIsolation.test_stopping_rule_table) ... ok
+test_unknown_duplicate_and_oversized_charges_fail_closed (__main__.Gate1MoneyAndIsolation.test_unknown_duplicate_and_oversized_charges_fail_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.250s
+
+OK

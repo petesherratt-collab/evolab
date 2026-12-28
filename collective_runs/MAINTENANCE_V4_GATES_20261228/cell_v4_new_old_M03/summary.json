@@ -1,0 +1,16 @@
+{
+  "engine": "v4",
+  "memory": "new",
+  "reserve": "old",
+  "task": "M03",
+  "status": "stopped",
+  "error": "STOP_TOKENS",
+  "accepted": false,
+  "calls": 12,
+  "tokens": 34957,
+  "lookups_needed": 11,
+  "edits_needed": 1,
+  "edits_made": 1,
+  "action_errors": 0,
+  "largest_request_bytes": 17601
+}
