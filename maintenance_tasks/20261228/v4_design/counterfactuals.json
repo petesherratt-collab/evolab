@@ -1,0 +1,379 @@
+{
+  "schema": "maintenance-v4-design-counterfactuals-v1",
+  "paid_requests": 0,
+  "source_journal": "collective_runs/MAINTENANCE_V3_LIVE_CAMPAIGN_20261228/events.jsonl",
+  "reserve_accuracy": {
+    "calls": 202,
+    "prompt_tokens_per_byte_max": 0.2114096603892522,
+    "v3_prompt_reserve_over_actual_mean": 7.035282104859958,
+    "largest_output_tokens": 380,
+    "calls_exceeding_tight_token_reserve": 0,
+    "fit_max_abs_error_tokens": 99.29091031015014
+  },
+  "attempts": {
+    "M01_solo": {
+      "calls": 19,
+      "tokens": 44155,
+      "calls_returning_something_new": 12,
+      "invalid_replies": 0,
+      "reference_edits": 5,
+      "minimum_repair_calls": 7,
+      "calls_after_target_code_seen": null,
+      "control_extra_calls_v3_reserve": 0,
+      "target_code_seen_by_one_role_at_call": null,
+      "requests_with_all_target_code_in_view": [],
+      "reserve_only": {
+        "extra_calls_tight": 5,
+        "extra_calls_no_reserve": 6
+      },
+      "memory_only": {
+        "useful_calls": 12,
+        "tokens": 33988,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": null,
+        "calls_left": 0,
+        "largest_request_bytes": 18117
+      },
+      "both": {
+        "useful_calls": 12,
+        "tokens": 33988,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": null,
+        "calls_left": 5,
+        "largest_request_bytes": 18117
+      }
+    },
+    "M01_team": {
+      "calls": 19,
+      "tokens": 41905,
+      "calls_returning_something_new": 17,
+      "invalid_replies": 1,
+      "reference_edits": 5,
+      "minimum_repair_calls": 7,
+      "calls_after_target_code_seen": 3,
+      "control_extra_calls_v3_reserve": 0,
+      "target_code_seen_by_one_role_at_call": 16,
+      "requests_with_all_target_code_in_view": [],
+      "reserve_only": {
+        "extra_calls_tight": 6,
+        "extra_calls_no_reserve": 8
+      },
+      "memory_only": {
+        "useful_calls": 18,
+        "tokens": 41418,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 16,
+        "calls_left": 0,
+        "largest_request_bytes": 18239
+      },
+      "both": {
+        "useful_calls": 18,
+        "tokens": 41418,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 16,
+        "calls_left": 3,
+        "largest_request_bytes": 18239
+      }
+    },
+    "M02_team": {
+      "calls": 20,
+      "tokens": 43047,
+      "calls_returning_something_new": 16,
+      "invalid_replies": 2,
+      "reference_edits": 5,
+      "minimum_repair_calls": 7,
+      "calls_after_target_code_seen": null,
+      "control_extra_calls_v3_reserve": 0,
+      "target_code_seen_by_one_role_at_call": null,
+      "requests_with_all_target_code_in_view": [],
+      "reserve_only": {
+        "extra_calls_tight": 6,
+        "extra_calls_no_reserve": 7
+      },
+      "memory_only": {
+        "useful_calls": 18,
+        "tokens": 38416,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": null,
+        "calls_left": 0,
+        "largest_request_bytes": 15145
+      },
+      "both": {
+        "useful_calls": 18,
+        "tokens": 38416,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": null,
+        "calls_left": 5,
+        "largest_request_bytes": 15145
+      }
+    },
+    "M02_solo": {
+      "calls": 19,
+      "tokens": 43152,
+      "calls_returning_something_new": 8,
+      "invalid_replies": 1,
+      "reference_edits": 5,
+      "minimum_repair_calls": 7,
+      "calls_after_target_code_seen": null,
+      "control_extra_calls_v3_reserve": 0,
+      "target_code_seen_by_one_role_at_call": null,
+      "requests_with_all_target_code_in_view": [],
+      "reserve_only": {
+        "extra_calls_tight": 5,
+        "extra_calls_no_reserve": 7
+      },
+      "memory_only": {
+        "useful_calls": 9,
+        "tokens": 21231,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": null,
+        "calls_left": 5,
+        "largest_request_bytes": 15244
+      },
+      "both": {
+        "useful_calls": 9,
+        "tokens": 21231,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": null,
+        "calls_left": 10,
+        "largest_request_bytes": 15244
+      }
+    },
+    "M03_solo": {
+      "calls": 21,
+      "tokens": 44955,
+      "calls_returning_something_new": 11,
+      "invalid_replies": 0,
+      "reference_edits": 1,
+      "minimum_repair_calls": 3,
+      "calls_after_target_code_seen": 19,
+      "control_extra_calls_v3_reserve": 0,
+      "target_code_seen_by_one_role_at_call": 2,
+      "requests_with_all_target_code_in_view": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        13,
+        14,
+        16,
+        17,
+        20
+      ],
+      "reserve_only": {
+        "extra_calls_tight": 5,
+        "extra_calls_no_reserve": 7
+      },
+      "memory_only": {
+        "useful_calls": 11,
+        "tokens": 27864,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 2,
+        "calls_left": 3,
+        "largest_request_bytes": 15427
+      },
+      "both": {
+        "useful_calls": 11,
+        "tokens": 27864,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 2,
+        "calls_left": 8,
+        "largest_request_bytes": 15427
+      }
+    },
+    "M03_team": {
+      "calls": 22,
+      "tokens": 43794,
+      "calls_returning_something_new": 15,
+      "invalid_replies": 1,
+      "reference_edits": 1,
+      "minimum_repair_calls": 3,
+      "calls_after_target_code_seen": 18,
+      "control_extra_calls_v3_reserve": 0,
+      "target_code_seen_by_one_role_at_call": 4,
+      "requests_with_all_target_code_in_view": [
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        18,
+        19,
+        20
+      ],
+      "reserve_only": {
+        "extra_calls_tight": 6,
+        "extra_calls_no_reserve": 8
+      },
+      "memory_only": {
+        "useful_calls": 16,
+        "tokens": 30701,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 4,
+        "calls_left": 4,
+        "largest_request_bytes": 12968
+      },
+      "both": {
+        "useful_calls": 16,
+        "tokens": 30701,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 4,
+        "calls_left": 9,
+        "largest_request_bytes": 12968
+      }
+    },
+    "M04_team": {
+      "calls": 21,
+      "tokens": 43791,
+      "calls_returning_something_new": 16,
+      "invalid_replies": 0,
+      "reference_edits": 1,
+      "minimum_repair_calls": 3,
+      "calls_after_target_code_seen": 13,
+      "control_extra_calls_v3_reserve": 0,
+      "target_code_seen_by_one_role_at_call": 8,
+      "requests_with_all_target_code_in_view": [
+        11,
+        14,
+        15,
+        18
+      ],
+      "reserve_only": {
+        "extra_calls_tight": 6,
+        "extra_calls_no_reserve": 7
+      },
+      "memory_only": {
+        "useful_calls": 16,
+        "tokens": 33561,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 8,
+        "calls_left": 2,
+        "largest_request_bytes": 13813
+      },
+      "both": {
+        "useful_calls": 16,
+        "tokens": 33561,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 8,
+        "calls_left": 7,
+        "largest_request_bytes": 13813
+      }
+    },
+    "M04_solo": {
+      "calls": 20,
+      "tokens": 43777,
+      "calls_returning_something_new": 7,
+      "invalid_replies": 0,
+      "reference_edits": 1,
+      "minimum_repair_calls": 3,
+      "calls_after_target_code_seen": 9,
+      "control_extra_calls_v3_reserve": 0,
+      "target_code_seen_by_one_role_at_call": 11,
+      "requests_with_all_target_code_in_view": [
+        12,
+        13,
+        16,
+        17
+      ],
+      "reserve_only": {
+        "extra_calls_tight": 5,
+        "extra_calls_no_reserve": 7
+      },
+      "memory_only": {
+        "useful_calls": 7,
+        "tokens": 15829,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 7,
+        "calls_left": 6,
+        "largest_request_bytes": 16166
+      },
+      "both": {
+        "useful_calls": 7,
+        "tokens": 15829,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 7,
+        "calls_left": 11,
+        "largest_request_bytes": 16166
+      }
+    },
+    "M05_solo": {
+      "calls": 20,
+      "tokens": 44798,
+      "calls_returning_something_new": 6,
+      "invalid_replies": 0,
+      "reference_edits": 2,
+      "minimum_repair_calls": 4,
+      "calls_after_target_code_seen": 17,
+      "control_extra_calls_v3_reserve": 0,
+      "target_code_seen_by_one_role_at_call": 3,
+      "requests_with_all_target_code_in_view": [
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "reserve_only": {
+        "extra_calls_tight": 5,
+        "extra_calls_no_reserve": 6
+      },
+      "memory_only": {
+        "useful_calls": 6,
+        "tokens": 13192,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 3,
+        "calls_left": 10,
+        "largest_request_bytes": 12653
+      },
+      "both": {
+        "useful_calls": 6,
+        "tokens": 13192,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 3,
+        "calls_left": 16,
+        "largest_request_bytes": 12653
+      }
+    },
+    "M05_team": {
+      "calls": 21,
+      "tokens": 43683,
+      "calls_returning_something_new": 15,
+      "invalid_replies": 1,
+      "reference_edits": 2,
+      "minimum_repair_calls": 4,
+      "calls_after_target_code_seen": 14,
+      "control_extra_calls_v3_reserve": 0,
+      "target_code_seen_by_one_role_at_call": 7,
+      "requests_with_all_target_code_in_view": [
+        10,
+        11,
+        15,
+        20
+      ],
+      "reserve_only": {
+        "extra_calls_tight": 6,
+        "extra_calls_no_reserve": 7
+      },
+      "memory_only": {
+        "useful_calls": 16,
+        "tokens": 32179,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 7,
+        "calls_left": 3,
+        "largest_request_bytes": 12507
+      },
+      "both": {
+        "useful_calls": 16,
+        "tokens": 32179,
+        "stopped_before_end_of_log": false,
+        "target_code_seen_at_call": 7,
+        "calls_left": 9,
+        "largest_request_bytes": 12507
+      }
+    }
+  }
+}
