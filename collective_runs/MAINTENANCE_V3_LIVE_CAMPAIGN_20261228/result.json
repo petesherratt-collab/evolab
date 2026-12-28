@@ -1,0 +1,244 @@
+{
+  "mode": "paid",
+  "status": "complete",
+  "error": null,
+  "billing": {
+    "known_settled_usd": "1.0130459",
+    "unresolved": null,
+    "attempts": {
+      "M01_solo": {
+        "spent": "0.1079332",
+        "tokens": 44155,
+        "calls": 19,
+        "tools": 19,
+        "elapsed_seconds": 56.17503317599767
+      },
+      "M01_team": {
+        "spent": "0.0858865",
+        "tokens": 41905,
+        "calls": 19,
+        "tools": 19,
+        "elapsed_seconds": 60.92903644402395
+      },
+      "M02_team": {
+        "spent": "0.0919767",
+        "tokens": 43047,
+        "calls": 20,
+        "tools": 20,
+        "elapsed_seconds": 63.37470154699986
+      },
+      "M02_solo": {
+        "spent": "0.1065996",
+        "tokens": 43152,
+        "calls": 19,
+        "tools": 19,
+        "elapsed_seconds": 55.02582814800553
+      },
+      "M03_solo": {
+        "spent": "0.1162674",
+        "tokens": 44955,
+        "calls": 21,
+        "tools": 21,
+        "elapsed_seconds": 82.2583659189986
+      },
+      "M03_team": {
+        "spent": "0.0933495",
+        "tokens": 43794,
+        "calls": 22,
+        "tools": 22,
+        "elapsed_seconds": 59.062148380995495
+      },
+      "M04_team": {
+        "spent": "0.0914586",
+        "tokens": 43791,
+        "calls": 21,
+        "tools": 21,
+        "elapsed_seconds": 56.84815114698722
+      },
+      "M04_solo": {
+        "spent": "0.1069564",
+        "tokens": 43777,
+        "calls": 20,
+        "tools": 20,
+        "elapsed_seconds": 54.31045373401139
+      },
+      "M05_solo": {
+        "spent": "0.1171442",
+        "tokens": 44798,
+        "calls": 20,
+        "tools": 20,
+        "elapsed_seconds": 85.87878890198772
+      },
+      "M05_team": {
+        "spent": "0.0954738",
+        "tokens": 43683,
+        "calls": 21,
+        "tools": 21,
+        "elapsed_seconds": 72.0266358210065
+      }
+    }
+  },
+  "accepted_by_condition": {
+    "solo": 0,
+    "team": 0
+  },
+  "secondary_diagnostics": [
+    {
+      "attempt": "M01_solo",
+      "status": "no_edits",
+      "accepted": false
+    },
+    {
+      "attempt": "M01_team",
+      "status": "no_edits",
+      "accepted": false
+    },
+    {
+      "attempt": "M02_team",
+      "status": "no_edits",
+      "accepted": false
+    },
+    {
+      "attempt": "M02_solo",
+      "status": "no_edits",
+      "accepted": false
+    },
+    {
+      "attempt": "M03_solo",
+      "status": "no_edits",
+      "accepted": false
+    },
+    {
+      "attempt": "M03_team",
+      "status": "no_edits",
+      "accepted": false
+    },
+    {
+      "attempt": "M04_team",
+      "status": "no_edits",
+      "accepted": false
+    },
+    {
+      "attempt": "M04_solo",
+      "status": "no_edits",
+      "accepted": false
+    },
+    {
+      "attempt": "M05_solo",
+      "status": "no_edits",
+      "accepted": false
+    },
+    {
+      "attempt": "M05_team",
+      "status": "no_edits",
+      "accepted": false
+    }
+  ],
+  "secondary_changes_primary_score": false,
+  "outcomes": [
+    {
+      "attempt": "M01_solo",
+      "status": "stopped",
+      "error": "ValueError: CONTEXT_CANNOT_FIT_WITH_REQUIRED_EVIDENCE",
+      "score": {
+        "accepted": false,
+        "status": "not_submitted"
+      },
+      "scoring_seconds": 0.012009166006464511
+    },
+    {
+      "attempt": "M01_team",
+      "status": "stopped",
+      "error": "ValueError: CONTEXT_CANNOT_FIT_WITH_REQUIRED_EVIDENCE",
+      "score": {
+        "accepted": false,
+        "status": "not_submitted"
+      },
+      "scoring_seconds": 0.014614933985285461
+    },
+    {
+      "attempt": "M02_team",
+      "status": "stopped",
+      "error": "ValueError: CONTEXT_CANNOT_FIT_WITH_REQUIRED_EVIDENCE",
+      "score": {
+        "accepted": false,
+        "status": "not_submitted"
+      },
+      "scoring_seconds": 0.01972442798432894
+    },
+    {
+      "attempt": "M02_solo",
+      "status": "stopped",
+      "error": "ValueError: CONTEXT_CANNOT_FIT_WITH_REQUIRED_EVIDENCE",
+      "score": {
+        "accepted": false,
+        "status": "not_submitted"
+      },
+      "scoring_seconds": 0.01983784101321362
+    },
+    {
+      "attempt": "M03_solo",
+      "status": "stopped",
+      "error": "ValueError: CONTEXT_CANNOT_FIT_WITH_REQUIRED_EVIDENCE",
+      "score": {
+        "accepted": false,
+        "status": "not_submitted"
+      },
+      "scoring_seconds": 0.019412333000218496
+    },
+    {
+      "attempt": "M03_team",
+      "status": "stopped",
+      "error": "ValueError: CONTEXT_CANNOT_FIT_WITH_REQUIRED_EVIDENCE",
+      "score": {
+        "accepted": false,
+        "status": "not_submitted"
+      },
+      "scoring_seconds": 0.02505446400027722
+    },
+    {
+      "attempt": "M04_team",
+      "status": "stopped",
+      "error": "ValueError: CONTEXT_CANNOT_FIT_WITH_REQUIRED_EVIDENCE",
+      "score": {
+        "accepted": false,
+        "status": "not_submitted"
+      },
+      "scoring_seconds": 0.025905634014634416
+    },
+    {
+      "attempt": "M04_solo",
+      "status": "stopped",
+      "error": "ValueError: CONTEXT_CANNOT_FIT_WITH_REQUIRED_EVIDENCE",
+      "score": {
+        "accepted": false,
+        "status": "not_submitted"
+      },
+      "scoring_seconds": 0.02473933101282455
+    },
+    {
+      "attempt": "M05_solo",
+      "status": "stopped",
+      "error": "ValueError: CONTEXT_CANNOT_FIT_WITH_REQUIRED_EVIDENCE",
+      "score": {
+        "accepted": false,
+        "status": "not_submitted"
+      },
+      "scoring_seconds": 0.02399552598944865
+    },
+    {
+      "attempt": "M05_team",
+      "status": "stopped",
+      "error": "ValueError: CONTEXT_CANNOT_FIT_WITH_REQUIRED_EVIDENCE",
+      "score": {
+        "accepted": false,
+        "status": "not_submitted"
+      },
+      "scoring_seconds": 0.024188483017496765
+    }
+  ],
+  "not_started": [],
+  "model_attempts": 10,
+  "new_paid_requests": 202,
+  "simulated_model_requests": 0
+}
