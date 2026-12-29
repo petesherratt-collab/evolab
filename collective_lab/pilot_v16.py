@@ -151,6 +151,35 @@ class DurableLedger(ExclusiveRunLedger):
         return [json.loads(line)["payload"] for line in self.path.read_text().splitlines() if line.strip()]
 
 
+def receipt_problem(identity, known):
+    """Explain why a provider receipt ID cannot settle a charge, or return None."""
+    if not isinstance(identity, str) or not identity.strip():
+        return "INVALID_RECEIPT_IDENTITY"
+    return "DUPLICATE_RECEIPT_IDENTITY" if identity in known else None
+
+
+def response_problems(body, *, model, input_bound, max_tokens):
+    """List the parts of a paid response that stop it counting as a completion.
+
+    This says nothing about the charge, which is verified separately. Execution
+    and replay share these rules so that both reach the same conclusion.
+    """
+    usage = body.get("usage")
+    usage = usage if isinstance(usage, dict) else {}
+    problems = [field for field in ("prompt_tokens", "completion_tokens", "total_tokens")
+                if type(usage.get(field)) is not int or usage[field] < 0]
+    if (("prompt_tokens" not in problems and usage["prompt_tokens"] > input_bound) or
+            ("completion_tokens" not in problems and usage["completion_tokens"] > max_tokens)):
+        problems.append("token_bound")
+    choices = body.get("choices")
+    if (not isinstance(choices, list) or not choices or not isinstance(choices[0], dict)
+            or not isinstance(choices[0].get("message"), dict)):
+        problems.append("choices")
+    if body.get("model") != model:
+        problems.append("model")
+    return problems
+
+
 class Wallet:
     def __init__(self, ledger, *, ceiling_usd, max_requests):
         self.ledger = ledger
@@ -159,6 +188,7 @@ class Wallet:
         self.spent = Decimal(0)
         self.pending = {}
         self.requests = 0
+        self.receipt_ids = set()
         for row in ledger.records():
             if row["kind"] == "request_reserved":
                 if row["request_number"] in self.pending:
@@ -169,6 +199,10 @@ class Wallet:
                 number = row["request_number"]
                 if number not in self.pending or money(row["cost_usd"]) > self.pending[number]:
                     raise PilotStop("INVALID_SETTLEMENT")
+                problem = receipt_problem(row.get("request_id"), self.receipt_ids)
+                if problem:
+                    raise PilotStop(problem)
+                self.receipt_ids.add(row["request_id"])
                 self.spent += money(row["cost_usd"])
                 del self.pending[number]
         if self.pending:
@@ -189,7 +223,15 @@ class Wallet:
         self.requests = number
         return number
 
-    def settle(self, number, cost, request_id):
+    def settle(self, number, cost, request_id, *, response=None):
+        problem = receipt_problem(request_id, self.receipt_ids)
+        if problem:
+            # Keep the evidence and leave the reservation pending, which blocks
+            # further requests and any resume until the charge is reconciled.
+            self.ledger.append({"kind": "receipt_rejected", "request_number": number, "reason": problem,
+                                "reported_cost_usd": None if cost is None else str(cost),
+                                "request_id": request_id, "response": response})
+            raise PilotStop(problem)
         cost = money(cost)
         if cost > self.pending[number]:
             self.ledger.append({"kind": "charge_exceeded_reservation", "request_number": number,
@@ -197,6 +239,7 @@ class Wallet:
             raise PilotStop("CHARGE_EXCEEDED_RESERVATION")
         self.ledger.append({"kind": "request_settled", "request_number": number,
                             "cost_usd": str(cost), "request_id": request_id})
+        self.receipt_ids.add(request_id)
         self.spent += cost
         del self.pending[number]
 
@@ -282,13 +325,16 @@ class BoundedClient:
         body = self.transport.request("chat/completions", payload)
         usage = body.get("usage", {})
         # Missing/invalid costs leave the reservation unresolved and halt the run.
-        self.wallet.settle(number, usage.get("cost"), str(body.get("id", "")))
-        if money(usage.get("prompt_tokens")) > input_bound or money(usage.get("completion_tokens")) > max_tokens:
+        self.wallet.settle(number, usage.get("cost"), body.get("id"), response=body)
+        problems = response_problems(body, model=self.model, input_bound=input_bound, max_tokens=max_tokens)
+        if "token_bound" in problems:
             raise PilotStop("TOKEN_BOUND_VIOLATED")
-        choice = body["choices"][0]
-        if body.get("model") != self.model:
+        if problems == ["model"]:
             raise PilotStop("MODEL_CHANGED")
-        return Completion(str(body["id"]), body["model"], body.get("provider"),
+        if problems:
+            raise PilotStop("INVALID_RESPONSE:" + ",".join(problems))
+        choice = body["choices"][0]
+        return Completion(body["id"], body["model"], body.get("provider"),
                           choice["message"], usage, choice.get("finish_reason"))
 
 

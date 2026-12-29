@@ -20,7 +20,7 @@ from .distributed_information_v1 import worlds, packet, solve
 from .acquisition_pilot_v2 import controls as prior_controls, digest, require
 from .acquisition_repair_v16 import RecordingTransport
 from .openrouter import Completion
-from .pilot_v16 import (DurableLedger, Wallet, Transport, within_root, money,
+from .pilot_v16 import (DurableLedger, response_problems, Wallet, Transport, within_root, money,
                        check_sources, verified_document, write_signed, _sha256_file)
 from .pilot_v16_local_cap import LocalCapClient
 from .protocol_v16 import source_hashes
@@ -176,8 +176,12 @@ def analyze(plan):
     require(len(reserves)-len(receipts)<=1 and len(completed)-len(outputs)<=1,'INVALID_INTERRUPTION')
     require(len(reserves)==len(wires) and len(responses)<=len(wires) and len(completed)<=len(responses),'INVALID_WIRE_COUNTS')
     require(len(reserves)<=len(starts)<=len(reserves)+1,'INVALID_START_COUNTS')
+    require(all(isinstance(r['request_id'],str) and r['request_id'].strip() for r in receipts),'INVALID_RECEIPT_IDENTITY')
     require(len({r['request_id'] for r in receipts})==len(receipts),'DUPLICATE_RECEIPT')
-    spent=Decimal(0)
+    rejected=kinds('receipt_rejected')
+    require(all(r['request_number']==len(receipts)+1==len(reserves)==len(responses)
+                and r['response']==responses[-1] for r in rejected) and len(rejected)<=1,'REJECTED_RECEIPT_CHANGED')
+    spent=Decimal(0); response_validation_errors=[]
     for i,reservation in enumerate(reserves):
         require(reservation['request_number']==i+1 and money(reservation['confirmed_spent_usd'])==spent,'RESERVATION_ORDER_CHANGED')
         req=starts[i]['request']
@@ -193,14 +197,19 @@ def analyze(plan):
         if i<len(receipts):
             receipt=receipts[i]; body=responses[i]
             require(receipt['request_number']==i+1 and money(receipt['cost_usd'])<=expected
-                    and receipt['request_id']==body['id'] and money(receipt['cost_usd'])==money(body['usage']['cost']),'RECEIPT_CHANGED')
-            require(money(body['usage']['prompt_tokens'])<=bound and money(body['usage']['completion_tokens'])<=1800,'TOKEN_BOUND_CHANGED')
+                    and receipt['request_id']==body.get('id') and money(receipt['cost_usd'])==money(body['usage']['cost']),'RECEIPT_CHANGED')
+            # A verified charge is not a verified completion: report the bad fields,
+            # but never let the run have used such a response as an answer.
+            problems=response_problems(body,model=plan['model'],input_bound=bound,max_tokens=1800)
+            if problems:
+                require(i>=len(completed),'INVALID_RESPONSE_ACCEPTED_AS_COMPLETION')
+                response_validation_errors.append({'request_number':i+1,'invalid_fields':problems})
             spent+=money(receipt['cost_usd'])
         if i<len(completed):
             c=completed[i]['completion'];body=responses[i]
             require(c['request_id']==body['id'] and c['usage']==body['usage'] and c['model']==body['model']
-                    and c['provider']==body['provider'] and c['message']==body['choices'][0]['message']
-                    and c['finish_reason']==body['choices'][0]['finish_reason'],'COMPLETION_CHANGED')
+                    and c['provider']==body.get('provider') and c['message']==body['choices'][0]['message']
+                    and c['finish_reason']==body['choices'][0].get('finish_reason'),'COMPLETION_CHANGED')
     table=[]; position=0
     for task in plan['tasks']:
         prior={}; stage_results={}
@@ -231,6 +240,8 @@ def analyze(plan):
                 and rows[-1]['requests']==63 and money(rows[-1]['cost_usd'])==spent,'INCOMPLETE_TERMINAL_RECORD')
     return {'schema':'distributed-information-results-v1','complete':complete,'cost_usd':str(spent),
             'settled_requests':len(receipts),'unresolved_requests':len(reserves)-len(receipts),
+            'response_validation_errors':response_validation_errors,
+            'rejected_receipts':[{k:r[k] for k in ('request_number','reason','reported_cost_usd')} for r in rejected],
             'ledger_verification':chain,'ledger_sha256':_sha256_file(path),'plan_sha256':digest(plan),'cases':table,
             'mean_S3_minus_D3':sum(r['S3_minus_D3'] for r in table)/9,
             'mean_S1_minus_D3':sum(r['S1_minus_D3'] for r in table)/9}
